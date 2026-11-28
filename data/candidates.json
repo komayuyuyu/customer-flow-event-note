@@ -7554,5 +7554,92 @@
         "url": "https://www.jsports.co.jp/rugby/japan/schedule/"
       }
     ]
+  },
+  {
+    "id": "jlpga-tour-championship-ricoh-cup-2026-final",
+    "title": "ゴルフ JLPGAツアーチャンピオンシップリコーカップ2026 最終日",
+    "startAt": "2026-11-29T08:00:00+09:00",
+    "endAt": "2026-11-29T16:25:00+09:00",
+    "broadcast": "日テレジータスで生中継、JLPGA公式配信でライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・宮崎",
+    "inPersonEvent": true,
+    "liveReason": "国内女子ゴルフの2026年シーズン最終戦・最終日。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "JLPGA公式で11月26日〜29日の国内最終戦、日テレジータス番組表で最終日8:00〜12:45の生中継、JLPGA公式で全日ライブ配信を確認。終了時刻は地上波放送枠の目安。",
+    "sources": [
+      {
+        "title": "JLPGA 2026トーナメントスケジュール",
+        "url": "https://www.lpga.or.jp/tournament/schedule/2026/"
+      },
+      {
+        "title": "JLPGA公式インターネット配信",
+        "url": "https://www.lpga.or.jp/broadcast/official-stream"
+      }
+    ]
+  },
+  {
+    "id": "ldh-live-expo-2026-perfect-year-best-day2",
+    "title": "音楽 LDH LIVE-EXPO 2026 -PERFECT YEAR BEST- 東京公演DAY2",
+    "startAt": "2026-11-29T17:00:00+09:00",
+    "endAt": "2026-11-29T22:00:00+09:00",
+    "broadcast": "WOWOWプライムで完全生中継、WOWOWオンデマンドでライブ配信",
+    "category": "音楽中継・現地イベント",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "EXILE、三代目 J SOUL BROTHERS、GENERATIONSなどLDH所属20組が国立競技場に集結する2026年の集大成公演。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "WOWOW公式で11月29日17:00から開演〜終演の完全生中継・ライブ配信を確認。終了時刻は番組表の22:00を目安とした。LDH公式で会場物販は11:00〜終演後約1時間。",
+    "sources": [
+      {
+        "title": "WOWOW 生中継！LDH LIVE-EXPO 2026 -PERFECT YEAR BEST-",
+        "url": "https://www.wowow.co.jp/detail/207973"
+      },
+      {
+        "title": "LDH LIVE SCHEDULE 会場物販",
+        "url": "https://www.ldh-liveschedule.jp/sys/ldh-live-expo-2026_goods/"
+      }
+    ]
+  },
+  {
+    "id": "motogp-2026-valencia-gp-final",
+    "title": "MotoGP ロードレース世界選手権2026 最終戦バレンシアGP 決勝",
+    "startAt": "2026-11-29T22:00:00+09:00",
+    "endAt": "2026-11-29T23:15:00+09:00",
+    "broadcast": "日テレジータス・MotoGP VideoPassで生中継",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・スペイン",
+    "inPersonEvent": true,
+    "liveReason": "ロードレース世界選手権MotoGPクラスの2026年シーズン最終戦。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "MotoGP公式で11月29日22:00に27周の決勝開始を確認。終了時刻はレース時間の目安。営業時間外を理由に除外しない。",
+    "sources": [
+      {
+        "title": "MotoGP公式 最終戦バレンシアGPタイムスケジュール",
+        "url": "https://www.motogp.com/ja/news/2026/11/25/zeitplan-motul-grand-prix-von-valencia/1268060"
+      },
+      {
+        "title": "日本テレビ MotoGP",
+        "url": "https://www.ntv.co.jp/motogp/"
+      }
+    ]
   }
 ]
