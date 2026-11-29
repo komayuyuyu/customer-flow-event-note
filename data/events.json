@@ -11981,7 +11981,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・宮崎",
     "inPersonEvent": true,
-    "liveReason": "国内女子ゴルフの2026年シーズン最終戦・最終日。",
+    "liveReason": "鈴木愛がプレーオフを制し、国内女子ゴルフの2026年シーズン最終戦で優勝した。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -11989,7 +11989,7 @@
     "significance": 3,
     "impactLevelOverride": "中",
     "officialConfirmed": true,
-    "internalNote": "JLPGA公式で11月26日〜29日の国内最終戦、日テレジータス番組表で最終日8:00〜12:45の生中継、JLPGA公式で全日ライブ配信を確認。終了時刻は地上波放送枠の目安。",
+    "internalNote": "JLPGA公式で11月26日〜29日の国内最終戦、日テレジータス番組表で最終日8:00〜12:45の生中継、JLPGA公式で全日ライブ配信を確認。鈴木愛が通算16アンダーで岩井千怜とのプレーオフを制した最終結果を確認。終了時刻は地上波放送枠の目安。",
     "sources": [
       {
         "title": "JLPGA 2026トーナメントスケジュール",
@@ -11998,6 +11998,10 @@
       {
         "title": "JLPGA公式インターネット配信",
         "url": "https://www.lpga.or.jp/broadcast/official-stream"
+      },
+      {
+        "title": "JLPGAツアーチャンピオンシップリコーカップ2026 最終結果",
+        "url": "https://www.lpga.or.jp/tournament/jlpgatour/2026/0033/leaderboard/4"
       }
     ],
     "impactScore": 20,
@@ -12060,7 +12064,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・広島",
     "inPersonEvent": true,
-    "liveReason": "なでしこジャパンがFIFAランキング7位のブラジル女子代表と国内で対戦する第1戦。",
+    "liveReason": "なでしこジャパンがブラジル女子代表と2対2で引き分けた国内2連戦の第1戦。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -12068,6 +12072,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
+    "internalNote": "JFA公式マッチレポートで日本2対2ブラジルの試合結果を確認。",
     "sources": [
       {
         "title": "JFA MIZUHO BLUE CHALLENGE NADESHIKO 2026 開催概要・放送",
@@ -12076,6 +12081,10 @@
       {
         "title": "テレビ朝日 なでしこジャパンのブラジル2連戦メンバー発表",
         "url": "https://news.tv-asahi.co.jp/news_sports/articles/900204798.html"
+      },
+      {
+        "title": "JFA MIZUHO BLUE CHALLENGE NADESHIKO 2026 JPN対BRA 広島戦 試合結果",
+        "url": "https://www.jfa.jp/national_team/nadeshikojapan/20261129/schedule_result/pdf/m01.pdf"
       }
     ],
     "impactScore": 24,
@@ -12099,7 +12108,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・東京",
     "inPersonEvent": true,
-    "liveReason": "国内外の有力馬が東京競馬場で争う国際招待GⅠ。",
+    "liveReason": "オンブズマンが国内外の有力馬が争う国際招待GⅠを制した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -12107,6 +12116,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
+    "internalNote": "JRA公式でオンブズマンが2分22秒7で優勝した結果を確認。",
     "sources": [
       {
         "title": "JRA 第46回ジャパンカップ",
@@ -12119,6 +12129,10 @@
       {
         "title": "JRA 東京競馬場指定席抽選申込状況",
         "url": "https://www.jra.go.jp/ticket/seat/status/2026tokyo.html"
+      },
+      {
+        "title": "JRA 第46回ジャパンカップ レース結果",
+        "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605081220261129/D8"
       }
     ],
     "impactScore": 24,
@@ -12182,7 +12196,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・スペイン",
     "inPersonEvent": true,
-    "liveReason": "ロードレース世界選手権MotoGPクラスの2026年シーズン最終戦。",
+    "liveReason": "ラウル・フェルナンデスが優勝したロードレース世界選手権MotoGPクラスの2026年シーズン最終戦。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -12190,7 +12204,7 @@
     "significance": 3,
     "impactLevelOverride": "中",
     "officialConfirmed": true,
-    "internalNote": "MotoGP公式で11月29日22:00に27周の決勝開始を確認。終了時刻はレース時間の目安。営業時間外を理由に除外しない。",
+    "internalNote": "MotoGP公式で11月29日22:00に27周の決勝開始と、ラウル・フェルナンデスの優勝結果を確認。終了時刻はレース時間の目安。営業時間外を理由に除外しない。",
     "sources": [
       {
         "title": "MotoGP公式 最終戦バレンシアGPタイムスケジュール",
@@ -12199,6 +12213,10 @@
       {
         "title": "日本テレビ MotoGP",
         "url": "https://www.ntv.co.jp/motogp/"
+      },
+      {
+        "title": "MotoGP公式 2026年バレンシアGP決勝結果",
+        "url": "https://stats.motogp.com/en/gp-results"
       }
     ],
     "impactScore": 20,
@@ -12212,6 +12230,46 @@
         "end": "23:15"
       }
     ]
+  },
+  {
+    "id": "jra-reorganized-racing-20261130",
+    "title": "競馬 JRA再編競馬 2026年11月30日東京開催",
+    "startAt": "2026-11-30T09:00:00+09:00",
+    "endAt": "2026-11-30T16:30:00+09:00",
+    "broadcast": "グリーンチャンネル無料放送、JRA公式YouTube・JRAアプリ・グリーンチャンネルWebで無料ライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "通常開催と異なる月曜日に東京競馬12競走を実施し、全国向けに無料放送・無料ライブ配信する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "JRA公式で11月30日の再編競馬、東京競馬場フリーパス、9:00〜16:30の全国無料放送・無料ライブ配信を確認。重賞競走はないため影響中。",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-11-30",
+        "start": "09:00",
+        "end": "16:30"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JRA 11月30日（月曜）の再編競馬",
+        "url": "https://www.jra.go.jp/news/202611/112301.html"
+      },
+      {
+        "title": "JRA 11月30日（月曜）のテレビ・ラジオ中継およびインターネット配信",
+        "url": "https://www.jra.go.jp/news/202611/112103.html"
+      }
+    ],
+    "impactScore": 21,
+    "impactLevel": "中",
+    "confidence": "高"
   },
   {
     "id": "fns-music-festival-2026-night-1",
