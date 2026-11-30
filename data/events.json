@@ -12272,6 +12272,49 @@
     "confidence": "高"
   },
   {
+    "id": "ittf-mixed-team-world-cup-2026-jpn-svk",
+    "title": "卓球 ITTF混合団体ワールドカップ2026 第1ステージ JPN対SVK",
+    "startAt": "2026-12-01T18:25:00+09:00",
+    "endAt": "2026-12-01T20:40:00+09:00",
+    "broadcast": "テレビ東京系で生中継、U-NEXTで日本戦をライブ配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "ロサンゼルス五輪の新種目となる男女混合団体で、日本代表がスロバキア代表と対戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "テレビ東京公式番組情報で12月1日18:25〜20:40のスロバキア戦生中継を確認。U-NEXT公式でDAY3を12:10からライブ配信、テレビ東京大会公式で日本戦全試合のライブ配信を確認。終了時刻はテレビ東京の放送枠。",
+    "sources": [
+      {
+        "title": "テレビ東京 卓球 ITTF混合団体ワールドカップ2026 JPN対SVK",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28234_202612011825.html"
+      },
+      {
+        "title": "テレビ東京 ITTF混合団体ワールドカップ2026 放送・配信スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/ittf_mixedteam_worldcup_2026/broadcast/"
+      },
+      {
+        "title": "日本卓球協会 混合団体ワールドカップ2026",
+        "url": "https://jtta.or.jp/tour/38216"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-01",
+        "start": "18:25",
+        "end": "20:40"
+      }
+    ]
+  },
+  {
     "id": "fns-music-festival-2026-night-1",
     "title": "音楽 2026FNS歌謡祭 第1夜",
     "startAt": "2026-12-02T18:30:00+09:00",
