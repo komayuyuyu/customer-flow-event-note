@@ -12439,6 +12439,46 @@
     ]
   },
   {
+    "id": "eikichi-yazawa-just-keep-going-budokan-2026-day1",
+    "title": "音楽 矢沢永吉 CONCERT TOUR 2026「Just keep going ～ロックの軌跡～」日本武道館公演DAY1",
+    "startAt": "2026-12-03T17:00:00+09:00",
+    "endAt": "2026-12-03T21:00:00+09:00",
+    "broadcast": "WOWOWライブで生中継、WOWOWオンデマンド・Leminoでライブ配信",
+    "category": "音楽中継・現地イベント",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "日本武道館6DAYS初日で、国内最年長かつ最多公演記録を更新する全公演完売のライブを生中継・配信する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "矢沢永吉公式で12月3日17:00からWOWOWとLeminoの生中継・ライブ配信を確認。WOWOW公式で開催場所、日本武道館6DAYS初日、全公演完売、国内最年長かつ最多公演記録更新を確認。終了時刻は番組表の放送枠を基にした目安。",
+    "sources": [
+      {
+        "title": "矢沢永吉公式 日本武道館公演生中継・配信案内",
+        "url": "https://www.eikichiyazawa.com/news/detail/eikichi-yazawa-concert-tour-2026%E3%80%8Cjust-keep-going-%EF%BD%9E%E3%83%AD%E3%83%83%E3%82%AF%E3%81%AE%E8%BB%8C%E8%B7%A1%EF%BD%9E%E3%80%8D%E6%97%A5%E6%9C%AC%E6%AD%A6%E9%81%93%E9%A4%A8%E5%85%AC/"
+      },
+      {
+        "title": "WOWOW 矢沢永吉 CONCERT TOUR 2026 生中継",
+        "url": "https://www.wowow.co.jp/detail/207978"
+      }
+    ],
+    "impactScore": 23,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-03",
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
     "id": "judo-grand-slam-tokyo-2026-day1",
     "title": "柔道 グランドスラム東京2026 第1日",
     "startAt": "2026-12-05T09:00:00+09:00",
