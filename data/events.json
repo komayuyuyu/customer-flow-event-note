@@ -12479,6 +12479,88 @@
     ]
   },
   {
+    "id": "ittf-mixed-team-world-cup-2026-jpn-usa",
+    "title": "卓球 ITTF混合団体ワールドカップ2026 第1ステージ JPN対USA",
+    "startAt": "2026-12-03T20:30:00+09:00",
+    "endAt": "2026-12-03T22:00:00+09:00",
+    "broadcast": "テレビ東京系で20:30から放送、U-NEXTで日本戦をライブ配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "ロサンゼルス五輪の新種目となる男女混合団体で、日本代表がアメリカ代表に8対2で勝利した。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "日本卓球協会公式結果で12月3日の日本8対2アメリカを確認。開始時刻はITTF公式日程の成都現地19:30を日本時間20:30へ換算し、終了時刻は団体戦の目安。テレビ東京大会公式で12月3日20:30からの放送とU-NEXTの日本戦全試合ライブ配信を確認。",
+    "sources": [
+      {
+        "title": "日本卓球協会 混合団体ワールドカップ2026 結果",
+        "url": "https://jtta.or.jp/tour/38216"
+      },
+      {
+        "title": "テレビ東京 ITTF混合団体ワールドカップ2026 放送・配信スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/ittf_mixedteam_worldcup_2026/broadcast/"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-03",
+        "start": "20:30",
+        "end": "22:00"
+      }
+    ]
+  },
+  {
+    "id": "ittf-mixed-team-world-cup-2026-jpn-aus",
+    "title": "卓球 ITTF混合団体ワールドカップ2026 第1ステージ JPN対AUS",
+    "startAt": "2026-12-04T18:30:00+09:00",
+    "endAt": "2026-12-04T21:54:00+09:00",
+    "broadcast": "テレビ東京系で19:28〜21:54放送、U-NEXTで日本戦をライブ配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "ロサンゼルス五輪の新種目となる男女混合団体で、日本代表がグループリーグ最終戦としてオーストラリア代表と対戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "ITTF公式日程の9:30 UTCを日本時間18:30へ換算。テレビ東京公式番組情報でJPN対AUSと19:28〜21:54の放送枠を確認し、大会公式でU-NEXTの日本戦全試合ライブ配信を確認。試合終了時刻は放送枠の終了時刻。",
+    "sources": [
+      {
+        "title": "テレビ東京 卓球 ITTF混合団体ワールドカップ2026 JPN対AUS",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28234_202612041928.html"
+      },
+      {
+        "title": "テレビ東京 ITTF混合団体ワールドカップ2026 放送・配信スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/ittf_mixedteam_worldcup_2026/broadcast/"
+      },
+      {
+        "title": "ITTF Mixed Team World Cup Chengdu 2026",
+        "url": "https://www.ittf.com/tournament/3378/"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-04",
+        "start": "18:30",
+        "end": "21:54"
+      }
+    ]
+  },
+  {
     "id": "judo-grand-slam-tokyo-2026-day1",
     "title": "柔道 グランドスラム東京2026 第1日",
     "startAt": "2026-12-05T09:00:00+09:00",
