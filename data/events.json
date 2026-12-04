@@ -12525,7 +12525,7 @@
     "broadcast": "テレビ東京系で19:28〜21:54放送、U-NEXTで日本戦をライブ配信",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "ロサンゼルス五輪の新種目となる男女混合団体で、日本代表がグループリーグ最終戦としてオーストラリア代表と対戦する。",
+    "liveReason": "ロサンゼルス五輪の新種目となる男女混合団体で、日本代表がオーストラリア代表に8対1で勝利し、9戦全勝で準決勝へ進出した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -12533,7 +12533,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "ITTF公式日程の9:30 UTCを日本時間18:30へ換算。テレビ東京公式番組情報でJPN対AUSと19:28〜21:54の放送枠を確認し、大会公式でU-NEXTの日本戦全試合ライブ配信を確認。試合終了時刻は放送枠の終了時刻。",
+    "internalNote": "日本卓球協会公式結果で12月4日の日本8対1オーストラリアを確認。開始時刻はITTF公式日程の9:30 UTCを日本時間18:30へ換算し、終了時刻はテレビ東京の放送枠。",
     "sources": [
       {
         "title": "テレビ東京 卓球 ITTF混合団体ワールドカップ2026 JPN対AUS",
@@ -12544,8 +12544,8 @@
         "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/ittf_mixedteam_worldcup_2026/broadcast/"
       },
       {
-        "title": "ITTF Mixed Team World Cup Chengdu 2026",
-        "url": "https://www.ittf.com/tournament/3378/"
+        "title": "日本卓球協会 混合団体ワールドカップ2026 結果",
+        "url": "https://jtta.or.jp/tour/38216"
       }
     ],
     "impactScore": 24,
@@ -12600,6 +12600,46 @@
     "confidence": "高"
   },
   {
+    "id": "all-japan-artistic-gymnastics-team-championship-2026-final",
+    "title": "体操 第80回全日本体操団体選手権 決勝",
+    "startAt": "2026-12-05T14:45:00+09:00",
+    "endAt": "2026-12-05T18:30:00+09:00",
+    "broadcast": "GAORA SPORTSで生中継",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・三重",
+    "inPersonEvent": true,
+    "liveReason": "男女の団体日本一を決める決勝を生中継する。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "日本体操協会の大会要項で12月5日の男子・女子団体決勝を確認。GAORA公式で14:45〜18:30の生中継を確認。",
+    "sources": [
+      {
+        "title": "日本体操協会 第80回全日本体操団体選手権 大会要項",
+        "url": "https://jpn-gym.or.jp/wp-content/uploads/2026/11/AG_80th_-alljapan_team_directeive_1105.pdf"
+      },
+      {
+        "title": "GAORA 第80回全日本体操団体選手権 決勝",
+        "url": "https://www.gaora.co.jp/andmore/4431140"
+      }
+    ],
+    "impactScore": 18,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-05",
+        "start": "14:45",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
     "id": "nadeshiko-mizuho-blue-challenge-2026-okayama-jpn-bra",
     "title": "サッカー MIZUHO BLUE CHALLENGE NADESHIKO 2026 JPN対BRA 岡山戦",
     "startAt": "2026-12-05T15:00:00+09:00",
@@ -12640,6 +12680,47 @@
     ]
   },
   {
+    "id": "bunkle-the-last-game-2026-amagasaki",
+    "title": "プロ野球 BUNKLE presents THE LAST GAME 2026",
+    "startAt": "2026-12-05T17:00:00+09:00",
+    "endAt": "2026-12-05T20:00:00+09:00",
+    "broadcast": "スカイAで生中継",
+    "category": "スポーツ中継・現地イベント",
+    "area": "兵庫・尼崎／全国",
+    "inPersonEvent": true,
+    "liveReason": "引退試合やセレモニーの機会がなかったプロ野球選手へ最後の花道を贈る特別試合を、関西で初開催する。",
+    "trafficReason": "日鉄鋼板SGLスタジアム尼崎で16:00開場、17:00開始。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "大会公式で関西初開催、尼崎市共催、17:00開始を確認。スカイA公式で17:00〜20:00の生中継を確認。",
+    "sources": [
+      {
+        "title": "THE LAST GAME 2026 公式",
+        "url": "https://sky-a.asahi.co.jp/lastgame/"
+      },
+      {
+        "title": "スカイA THE LAST GAME 2026 生中継案内",
+        "url": "https://sky-a.asahi.co.jp/news/1969/"
+      }
+    ],
+    "impactScore": 16,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-05",
+        "start": "17:00",
+        "end": "20:00"
+      }
+    ]
+  },
+  {
     "id": "kobe-weekend-fireworks-20261205",
     "title": "花火 神戸港ウィークエンド花火 2026年12月5日",
     "startAt": "2026-12-05T18:00:00+09:00",
@@ -12676,6 +12757,49 @@
         "date": "2026-12-05",
         "start": "18:00",
         "end": "18:05"
+      }
+    ]
+  },
+  {
+    "id": "ittf-mixed-team-world-cup-2026-semifinal-jpn-kor",
+    "title": "卓球 ITTF混合団体ワールドカップ2026 準決勝 JPN対KOR",
+    "startAt": "2026-12-05T18:30:00+09:00",
+    "endAt": "2026-12-05T21:55:00+09:00",
+    "broadcast": "テレビ東京系で18:30〜21:55放送、U-NEXTで日本戦をライブ配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "9戦全勝で第1ステージを首位通過した日本代表が、決勝進出を懸けて韓国代表と対戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "テレビ東京公式で日本の準決勝相手が韓国に決定したことと、12月5日18:30〜21:55の放送枠を確認。U-NEXTは日本戦全試合をライブ配信。",
+    "sources": [
+      {
+        "title": "テレビ東京 日本の準決勝相手は韓国に決定",
+        "url": "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/12/044390.html"
+      },
+      {
+        "title": "テレビ東京 卓球 ITTF混合団体ワールドカップ2026 12月5日放送",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28234_202612051830.html"
+      },
+      {
+        "title": "テレビ東京 ITTF混合団体ワールドカップ2026 放送・配信スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/ittf_mixedteam_worldcup_2026/broadcast/"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-05",
+        "start": "18:30",
+        "end": "21:55"
       }
     ]
   },
