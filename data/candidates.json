@@ -8160,7 +8160,7 @@
     "broadcast": "テレビ東京系で20:00〜21:54放送、U-NEXTで日本戦をライブ配信",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "日本代表が大会3連覇中の中国代表と世界一を懸けて対戦する。",
+    "liveReason": "日本代表は大会3連覇中の中国代表と決勝で対戦し、1対8で敗れて準優勝となった。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -8168,7 +8168,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "日本卓球協会公式で日本の決勝進出を確認。テレビ東京公式で12月6日20:00〜21:54の決勝放送、U-NEXTの日本戦全試合ライブ配信を確認。対戦相手は同公式結果の決勝組合せに基づく。",
+    "internalNote": "日本卓球協会公式で12月6日の決勝結果（日本1対8中国）と日本の準優勝を確認。テレビ東京公式で12月6日20:00〜21:54の決勝放送、U-NEXTの日本戦全試合ライブ配信を確認。",
     "sources": [
       { "title": "日本卓球協会 混合団体ワールドカップ2026 結果", "url": "https://jtta.or.jp/tour/38216" },
       { "title": "テレビ東京 ITTF混合団体ワールドカップ2026 決勝", "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/28234_202612062000.html" },
@@ -8180,12 +8180,13 @@
     "title": "陸上 福岡国際マラソン2026",
     "startAt": "2026-12-06T12:10:00+09:00",
     "endAt": "2026-12-06T14:26:00+09:00",
-    "broadcast": "テレビ朝日系列24局ネットで12:00〜14:26生中継",
+    "broadcast": "大会中止のため、テレビ朝日系列24局ネットの放送枠は前年大会を中心とした内容へ変更",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・福岡",
     "inPersonEvent": true,
-    "liveReason": "2028年ロサンゼルス五輪代表選考につながるMGC出場権を懸け、国内外の有力選手が走る。",
-    "trafficReason": "福岡市内のコース周辺で12:00〜15:00頃に交通規制、路線バスの運休・迂回運行がある。",
+    "liveReason": "大雨、雷、コース周辺の冠水などにより安全確保が困難となり、大会は当日に中止された。",
+    "trafficReason": "大雨による公共交通機関の運休・遅延や道路冠水が発生した。",
+    "status": "中止",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -8193,8 +8194,10 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
+    "internalNote": "大会公式が12月6日に中止と経緯を発表。大会史上初の中止として公開SNS・ニュースでも急上昇したため、履歴を削除せず状態と放送内容を更新。",
     "sources": [
-      { "title": "福岡国際マラソン2026 公式", "url": "https://www.fukuoka-international-marathon.jp/" },
+      { "title": "福岡国際マラソン2026 中止の経緯", "url": "https://www.fukuoka-international-marathon.jp/?p=4593" },
+      { "title": "福岡国際マラソン2026 中止のお知らせ", "url": "https://www.fukuoka-international-marathon.jp/?p=4591" },
       { "title": "KBC 福岡国際マラソン2026 放送案内", "url": "https://cdn.kbc.co.jp/f-marathon/" },
       { "title": "西鉄 福岡国際マラソン2026 交通規制", "url": "https://www.nishitetsu.jp/userfiles/page_contents/add80ac174f1b1e0b64c74341bd3c476.pdf" }
     ]
@@ -8405,6 +8408,51 @@
       { "title": "ABCテレビ M-1グランプリ2026 放送時間・TVer配信", "url": "https://abc-magazine.asahi.co.jp/post-92976/" },
       { "title": "テレビ朝日 M-1グランプリ2026 決勝進出者", "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900205138.html" },
       { "title": "M-1グランプリ公式YouTube 決勝進出者発表", "url": "https://www.youtube.com/watch?v=BFWQkMFl8u0" }
+    ]
+  },
+  {
+    "id": "f1-2026-abu-dhabi-gp-final",
+    "title": "モータースポーツ F1 2026 第23戦 アブダビGP 決勝",
+    "startAt": "2026-12-06T22:00:00+09:00",
+    "endAt": "2026-12-06T23:45:00+09:00",
+    "broadcast": "フジテレビNEXT・FODで生中継・ライブ配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "2026年シーズン最終戦はマックス・フェルスタッペンが終盤に逆転優勝し、オスカー・ピアストリが2位、アンドレア・キミ・アントネッリが3位となった。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "F1公式で12月6日13:00（日本時間22:00）開始と決勝結果を確認。12月7日未明の公開Xトレンドでフェルスタッペン、ピアストリ、マクラーレンなど関連語が上位に入り、前夜深夜の急上昇イベントとして追加。終了時刻は公式リザルトの走行時間とレース後進行を基にした表示上の目安。",
+    "sources": [
+      { "title": "F1公式 2026アブダビGP決勝結果", "url": "https://www.formula1.com/en/results/2026/races/1302/united-arab-emirates/race-result" },
+      { "title": "F1公式 2026アブダビGP レースレポート", "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW" },
+      { "title": "フジテレビ F1 2026シーズン放送・配信案内", "url": "https://news.fod.fujitv.co.jp/motor/f1schedule/" }
+    ]
+  },
+  {
+    "id": "doberman-infinity-present-stream-20261207",
+    "title": "音楽 DOBERMAN INFINITY LIVE TOUR 2026 “PRESENT” 千葉公演",
+    "startAt": "2026-12-07T19:00:00+09:00",
+    "endAt": "2026-12-07T21:30:00+09:00",
+    "broadcast": "U-NEXTで19:00から独占ライブ配信",
+    "category": "音楽配信",
+    "area": "全国",
+    "liveReason": "DOBERMAN INFINITYが6都市7公演を巡った最新ツアーから、9月9日の千葉公演を独占ライブ配信する。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "U-NEXT公式とアーティスト公式で12月7日19:00からの独占ライブ配信を確認。収録公演の配信で見逃し配信もあるため、リアルタイム性と影響度は中とした。公式終了時刻は未記載のため21:30を表示上の目安とした。",
+    "sources": [
+      { "title": "U-NEXT DOBERMAN INFINITY最新ツアー独占ライブ配信", "url": "https://www.unext.co.jp/ja/press-room/dobermaninfinity-live-2026-10-15" },
+      { "title": "DOBERMAN INFINITY公式 12月7日ライブ配信案内", "url": "https://dobermaninfinity-ldh.jp/news/" }
     ]
   }
 ]
