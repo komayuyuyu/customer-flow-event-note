@@ -8454,5 +8454,50 @@
       { "title": "U-NEXT DOBERMAN INFINITY最新ツアー独占ライブ配信", "url": "https://www.unext.co.jp/ja/press-room/dobermaninfinity-live-2026-10-15" },
       { "title": "DOBERMAN INFINITY公式 12月7日ライブ配信案内", "url": "https://dobermaninfinity-ldh.jp/news/" }
     ]
+  },
+  {
+    "id": "fifa-u17-world-cup-2026-quarterfinal-jpn-fra",
+    "title": "サッカー FIFA U-17ワールドカップカタール2026 準々決勝 JPN対FRA",
+    "startAt": "2026-12-07T22:00:00+09:00",
+    "endAt": "2026-12-07T23:50:00+09:00",
+    "broadcast": "DAZNでライブ配信",
+    "category": "スポーツ配信",
+    "area": "全国",
+    "liveReason": "U-17日本代表はフランス代表に0対1で敗れ、初のベスト4進出を逃した。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "JFA公式で12月7日22:00開始、FIFA公式で日本0対1フランスの試合結果を確認。DAZN公式ハイライトでも同結果を照合した。終了時刻は試合時間の目安。",
+    "sources": [
+      { "title": "JFA U-17日本代表 2026年スケジュール", "url": "https://www.jfa.jp/national_team/u17/schedule_result/2026.html" },
+      { "title": "FIFA FIFA U-17ワールドカップカタール2026 準々決勝 JPN対FRA試合結果", "url": "https://www.fifa.com/ja/articles/japan-france-quarter-final-match-report-u17-world-cup-2026" },
+      { "title": "DAZN FIFA U-17ワールドカップカタール2026 JPN対FRAハイライト", "url": "https://www.youtube.com/watch?v=08LLNkPQ0tg" }
+    ]
+  },
+  {
+    "id": "luv-one-man-tour-2026-by-stream",
+    "title": "音楽 luv one man tour 2026 “by” 東京公演",
+    "startAt": "2026-12-08T19:00:00+09:00",
+    "endAt": "2026-12-08T21:30:00+09:00",
+    "broadcast": "U-NEXTで19:00から独占ライブ配信",
+    "category": "音楽配信",
+    "area": "全国",
+    "liveReason": "関西発のバンドluvによる過去最大規模のワンマンライブを、Zepp DiverCityから独占ライブ配信する。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "U-NEXT公式で12月8日19:00から公演終了までの独占ライブ配信と、12月22日23:59までの見逃し配信を確認。公式終了時刻は未記載のため21:30を表示上の目安とした。",
+    "sources": [
+      { "title": "U-NEXT luv one man tour 2026 “by” 独占ライブ配信案内", "url": "https://help.unext.jp/info-video/detail/info196c" },
+      { "title": "U-NEXT luv one man tour 2026 “by” 配信ページ", "url": "https://www.video.unext.jp/livedetail/LIV0000017175" }
+    ]
   }
 ]
