@@ -1,5 +1,37 @@
 [
   {
+    "id": "wtt-finals-hong-kong-2026-day-1",
+    "title": "卓球 WTTファイナルズ香港2026 1回戦 日本勢4試合",
+    "startAt": "2026-12-09T13:40:00+09:00",
+    "endAt": "2026-12-09T21:30:00+09:00",
+    "broadcast": "日本勢の全試合をU-NEXTで独占ライブ配信。BSテレ東で20:00〜21:00放送",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "年間王者決定戦が開幕し、戸上隼輔、佐藤瞳、張本美和、大藤沙月、張本智和が1回戦に出場する。19:40頃には張本美和と大藤沙月の日本勢対決が行われる。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "テレ東公式で12月8日に日本勢の対戦カード、12月9日の試合予定、U-NEXT独占ライブ配信、BSテレ東20:00〜21:00放送を確認。開始は戸上隼輔戦の予定時刻、終了は張本智和戦の試合枠を含む表示上の目安。",
+    "sources": [
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 ライブ配信・大会概要",
+        "url": "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/12/044424.html"
+      },
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 放送スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/broadcast/"
+      },
+      {
+        "title": "日本卓球協会 2026WTTファイナルズ香港",
+        "url": "https://jtta.or.jp/tour/36673"
+      }
+    ]
+  },
+  {
     "id": "bshop-ongakusai-2026",
     "title": "ビショップ音楽祭2026",
     "startAt": "2026-10-03T11:00:00+09:00",
