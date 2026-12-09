@@ -1,5 +1,55 @@
 [
   {
+    "id": "wtt-finals-hong-kong-2026-day-2",
+    "title": "卓球 WTTファイナルズ香港2026 1回戦 橋本帆乃香対ザビーネ・ヴィンター",
+    "startAt": "2026-12-10T19:40:00+09:00",
+    "endAt": "2026-12-10T21:30:00+09:00",
+    "broadcast": "U-NEXTでライブ配信。BSテレ東で19:00から放送",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "年間王者決定戦の女子シングルス1回戦に橋本帆乃香が出場する。前日の日本勢は張本智和、戸上隼輔、張本美和が準々決勝へ進出した。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "テレ東公式で12月10日19:00からのBSテレ東放送と日本勢全試合のU-NEXT独占ライブ配信を確認。橋本帆乃香戦の19:40開始予定は大会日程情報で照合。終了は試合枠を含む表示上の目安。",
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-10", "start": "19:00", "end": "21:30" }
+    ],
+    "sources": [
+      { "title": "テレ東 WTTファイナルズ香港2026 放送スケジュール", "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/broadcast/" },
+      { "title": "日本卓球協会 2026WTTファイナルズ香港", "url": "https://jtta.or.jp/tour/36673" },
+      { "title": "テレ東 WTTファイナルズ香港2026 大会概要", "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/" }
+    ]
+  },
+  {
+    "id": "emperors-cup-2026-round16-vissel-shimizu",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 ラウンド16 ヴィッセル神戸対清水エスパルス",
+    "startAt": "2026-12-09T19:00:00+09:00",
+    "endAt": "2026-12-09T21:45:00+09:00",
+    "broadcast": "スポーツライブ＋2、スカパー！動画ストアでライブ中継・配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "神戸・全国",
+    "liveReason": "ノエビアスタジアム神戸で行われたラウンド16は1対1で延長を終え、ヴィッセル神戸がPK戦2対3で敗退した。",
+    "trafficReason": "観客5,266人。神戸市内の会場周辺で試合前後の人流が発生した。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "JFA公式記録で19:03開始、延長後1対1、PK2対3、観客5,266人を確認。前夜結果として追加。",
+    "sources": [
+      { "title": "JFA 天皇杯ラウンド16 ヴィッセル神戸対清水エスパルス公式記録", "url": "https://www.jfa.jp/match/emperorscup_2026/match_page/m73.html" },
+      { "title": "JFA 天皇杯 日程・結果", "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/" },
+      { "title": "JFA 天皇杯 TV放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html" }
+    ]
+  },
+  {
     "id": "wtt-finals-hong-kong-2026-day-1",
     "title": "卓球 WTTファイナルズ香港2026 1回戦 日本勢4試合",
     "startAt": "2026-12-09T13:40:00+09:00",
@@ -7,7 +57,7 @@
     "broadcast": "日本勢の全試合をU-NEXTで独占ライブ配信。BSテレ東で20:00〜21:00放送",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "年間王者決定戦が開幕し、戸上隼輔、佐藤瞳、張本美和、大藤沙月、張本智和が1回戦に出場する。19:40頃には張本美和と大藤沙月の日本勢対決が行われる。",
+    "liveReason": "年間王者決定戦が開幕し、張本智和、戸上隼輔、張本美和が準々決勝へ進出。佐藤瞳は1回戦で敗退した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -15,7 +65,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "テレ東公式で12月8日に日本勢の対戦カード、12月9日の試合予定、U-NEXT独占ライブ配信、BSテレ東20:00〜21:00放送を確認。開始は戸上隼輔戦の予定時刻、終了は張本智和戦の試合枠を含む表示上の目安。",
+    "internalNote": "日本卓球協会公式で12月9日の結果を確認。張本智和4対3、戸上隼輔4対1、張本美和4対3で勝利し、佐藤瞳は2対4で敗退。",
     "sources": [
       {
         "title": "テレ東 WTTファイナルズ香港2026 ライブ配信・大会概要",
