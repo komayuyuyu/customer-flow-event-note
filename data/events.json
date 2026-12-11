@@ -13449,7 +13449,7 @@
     "broadcast": "U-NEXTでライブ配信。BSテレ東で20:00から放送",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "年間王者決定戦の女子シングルス1回戦に早田ひなが出場し、世界上位の王曼昱と対戦する。",
+    "liveReason": "年間王者決定戦の女子シングルス1回戦で早田ひなが王曼昱に4対3で勝利し、準々決勝へ進出した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -13457,7 +13457,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "テレ東公式の試合JSONで12月11日13:40開始予定を確認。U-NEXTは日本勢全試合を独占ライブ配信し、BSテレ東は20:00から放送。終了は試合枠を含む表示上の目安。",
+    "internalNote": "日本卓球協会とテレ東公式で早田ひなが王曼昱に4対3で勝利した結果を確認。U-NEXTのライブ配信とBSテレ東20:00放送も照合。",
     "predictedWindows": [
       {
         "label": "リアルタイム視聴",
@@ -13492,7 +13492,7 @@
     "broadcast": "U-NEXTでライブ配信。BSテレ東で20:00から放送",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "年間王者決定戦の男子シングルス1回戦に世界ランキング1位の松島輝空が出場する。",
+    "liveReason": "年間王者決定戦の男子シングルス1回戦で松島輝空がダルコ・ヨルギッチに4対3で勝利し、準々決勝へ進出した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -13500,7 +13500,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "テレ東公式の試合JSONで12月11日19:40開始予定を確認。U-NEXTは日本勢全試合を独占ライブ配信し、BSテレ東は20:00から放送。終了は試合枠を含む表示上の目安。",
+    "internalNote": "日本卓球協会とテレ東公式で松島輝空がダルコ・ヨルギッチに4対3で勝利した結果を確認。U-NEXTのライブ配信とBSテレ東20:00放送も照合。",
     "predictedWindows": [
       {
         "label": "リアルタイム視聴",
@@ -13609,6 +13609,221 @@
         "end": "18:30"
       }
     ]
+  },
+  {
+    "id": "wtt-finals-hong-kong-2026-qf-harimoto-miwa-shi",
+    "title": "卓球 WTTファイナルズ香港2026 女子シングルス準々決勝 張本美和対石洵瑶",
+    "startAt": "2026-12-12T12:00:00+09:00",
+    "endAt": "2026-12-12T13:35:00+09:00",
+    "broadcast": "U-NEXTでライブ配信。BSテレ東で21:00から放送",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "年間王者決定戦の女子シングルス準々決勝に張本美和が出場し、石洵瑶と対戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "大会ドローとテレ東公式配信予定で12月12日12:00開始予定を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は21:00から放送。終了は試合枠を含む目安。",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-12",
+        "start": "12:00",
+        "end": "13:35"
+      }
+    ],
+    "sources": [
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 試合日程・結果",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/games/"
+      },
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 放送スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/broadcast/"
+      },
+      {
+        "title": "日本卓球協会 2026WTTファイナルズ香港",
+        "url": "https://jtta.or.jp/tour/36673"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
+    "id": "wtt-finals-hong-kong-2026-qf-harimoto-togami",
+    "title": "卓球 WTTファイナルズ香港2026 男子シングルス準々決勝 張本智和対戸上隼輔",
+    "startAt": "2026-12-12T12:50:00+09:00",
+    "endAt": "2026-12-12T14:25:00+09:00",
+    "broadcast": "U-NEXTでライブ配信。BSテレ東で21:00から放送",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "年間王者決定戦の男子シングルス準々決勝で張本智和と戸上隼輔が対戦し、日本勢の準決勝進出が決まる。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "大会ドローで12月12日12:50開始予定を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は21:00から放送。終了は試合枠を含む目安。",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-12",
+        "start": "12:50",
+        "end": "14:25"
+      }
+    ],
+    "sources": [
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 試合日程・結果",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/games/"
+      },
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 放送スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/broadcast/"
+      },
+      {
+        "title": "日本卓球協会 2026WTTファイナルズ香港",
+        "url": "https://jtta.or.jp/tour/36673"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
+    "id": "wtt-finals-hong-kong-2026-qf-hashimoto-sun",
+    "title": "卓球 WTTファイナルズ香港2026 女子シングルス準々決勝 橋本帆乃香対孫穎莎",
+    "startAt": "2026-12-12T13:40:00+09:00",
+    "endAt": "2026-12-12T15:15:00+09:00",
+    "broadcast": "U-NEXTでライブ配信。BSテレ東で21:00から放送",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "年間王者決定戦の女子シングルス準々決勝に橋本帆乃香が出場し、孫穎莎と対戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "大会ドローで12月12日13:40開始予定を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は21:00から放送。終了は試合枠を含む目安。",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-12",
+        "start": "13:40",
+        "end": "15:15"
+      }
+    ],
+    "sources": [
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 試合日程・結果",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/games/"
+      },
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 放送スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/broadcast/"
+      },
+      {
+        "title": "日本卓球協会 2026WTTファイナルズ香港",
+        "url": "https://jtta.or.jp/tour/36673"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
+    "id": "wtt-finals-hong-kong-2026-qf-matsushima-calderano",
+    "title": "卓球 WTTファイナルズ香港2026 男子シングルス準々決勝 松島輝空対ウーゴ・カルデラノ",
+    "startAt": "2026-12-12T19:00:00+09:00",
+    "endAt": "2026-12-12T20:35:00+09:00",
+    "broadcast": "U-NEXTでライブ配信。BSテレ東で21:00から放送",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "年間王者決定戦の男子シングルス準々決勝に世界ランキング1位の松島輝空が出場し、ウーゴ・カルデラノと対戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "大会ドローとテレ東公式配信予定で12月12日19:00開始予定を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は21:00から放送。終了は試合枠を含む目安。",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-12",
+        "start": "19:00",
+        "end": "20:35"
+      }
+    ],
+    "sources": [
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 試合日程・結果",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/games/"
+      },
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 放送スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/broadcast/"
+      },
+      {
+        "title": "日本卓球協会 2026WTTファイナルズ香港",
+        "url": "https://jtta.or.jp/tour/36673"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
+    "id": "wtt-finals-hong-kong-2026-qf-hayata-wang-yidi",
+    "title": "卓球 WTTファイナルズ香港2026 女子シングルス準々決勝 早田ひな対王芸迪",
+    "startAt": "2026-12-12T19:50:00+09:00",
+    "endAt": "2026-12-12T21:25:00+09:00",
+    "broadcast": "U-NEXTでライブ配信。BSテレ東で21:00から放送",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "年間王者決定戦の女子シングルス準々決勝に早田ひなが出場し、王芸迪と対戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "大会ドローで12月12日19:50開始予定を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は21:00から放送。終了は試合枠を含む目安。",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-12",
+        "start": "19:50",
+        "end": "21:25"
+      }
+    ],
+    "sources": [
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 試合日程・結果",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/games/"
+      },
+      {
+        "title": "テレ東 WTTファイナルズ香港2026 放送スケジュール",
+        "url": "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_finals_hongkong_2026/broadcast/"
+      },
+      {
+        "title": "日本卓球協会 2026WTTファイナルズ香港",
+        "url": "https://jtta.or.jp/tour/36673"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高"
   },
   {
     "id": "figure-gp-final-2026-women-free",
