@@ -137,7 +137,7 @@
     "broadcast": "U-NEXTでライブ配信。BSテレ東で翌2:35から放送",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "年間王者決定戦の女子シングルス準決勝に張本美和が出場し、王芸迪と対戦する。",
+    "liveReason": "年間王者決定戦の女子シングルス準決勝で、張本美和は王芸迪に1対4で敗れ、3位となった。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -145,7 +145,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "WTT公式連携の試合日程で12月13日12:50開始予定を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は翌2:35から放送。終了は試合枠を含む目安。",
+    "internalNote": "日本卓球協会公式で12月13日の確定結果を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は翌2:35から放送。終了は試合枠を含む目安。",
     "predictedWindows": [
       { "label": "リアルタイム視聴", "date": "2026-12-13", "start": "12:50", "end": "14:25" }
     ],
@@ -163,7 +163,7 @@
     "broadcast": "U-NEXTでライブ配信。BSテレ東で翌2:35から放送",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "年間王者決定戦の男子シングルス準決勝に戸上隼輔が出場し、トルルス・モーレゴードと対戦する。",
+    "liveReason": "年間王者決定戦の男子シングルス準決勝で、戸上隼輔がトルルス・モーレゴードに4対1で勝利し、決勝へ進出した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -171,7 +171,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "WTT公式連携の試合日程で12月13日14:30開始予定を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は翌2:35から放送。終了は試合枠を含む目安。",
+    "internalNote": "日本卓球協会公式で12月13日の確定結果を確認。U-NEXTは日本勢全試合をライブ配信し、BSテレ東は翌2:35から放送。終了は試合枠を含む目安。",
     "predictedWindows": [
       { "label": "リアルタイム視聴", "date": "2026-12-13", "start": "14:30", "end": "16:05" }
     ],
@@ -189,7 +189,7 @@
     "broadcast": "日本勢進出時はU-NEXTでライブ配信。BSテレ東で翌2:35から放送",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "WTTツアー年間王者を決める女子シングルス決勝。張本美和が準決勝に進出している。",
+    "liveReason": "WTTツアー年間王者を決める女子シングルス決勝で、孫穎莎が王芸迪に4対3で勝利して優勝した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -197,7 +197,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "WTT公式連携の試合日程で12月13日21:00開始予定を確認。対戦カードは準決勝終了後に確定。終了は試合枠を含む目安。",
+    "internalNote": "日本卓球協会公式で12月13日の確定結果を確認。終了は試合枠を含む目安。",
     "predictedWindows": [
       { "label": "リアルタイム視聴", "date": "2026-12-13", "start": "21:00", "end": "22:35" }
     ],
@@ -214,7 +214,7 @@
     "broadcast": "日本勢進出時はU-NEXTでライブ配信。BSテレ東で翌2:35から放送",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "WTTツアー年間王者を決める男子シングルス決勝。戸上隼輔が準決勝に進出している。",
+    "liveReason": "WTTツアー年間王者を決める男子シングルス決勝で、戸上隼輔はウーゴ・カルデラノに3対4で敗れ、準優勝となった。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -222,7 +222,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "WTT公式連携の試合日程で12月13日22:00開始予定を確認。対戦カードは準決勝終了後に確定。終了は試合枠を含む目安。",
+    "internalNote": "日本卓球協会公式で12月13日の確定結果を確認。終了は試合枠を含む目安。",
     "predictedWindows": [
       { "label": "リアルタイム視聴", "date": "2026-12-13", "start": "22:00", "end": "23:35" }
     ],
@@ -8173,7 +8173,7 @@
     "category": "スポーツ配信・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "男子は大阪ブルテオン対東京グレートベアーズ、ジェイテクトSTINGS愛知対サントリーサンバーズ大阪、女子はSAGA久光スプリングス対東レアローズ滋賀、PFUブルーキャッツ石川かほく対大阪マーヴェラスの準決勝を開催する。",
+    "liveReason": "男子は大阪ブルテオンとサントリーサンバーズ大阪、女子はSAGA久光スプリングスとPFUブルーキャッツ石川かほくが準決勝を勝ち、2027年3月の決勝へ進出した。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -8181,9 +8181,10 @@
     "significance": 3,
     "impactLevelOverride": "中",
     "officialConfirmed": true,
-    "internalNote": "JVA公式日程と12月12日の準々決勝結果で対戦カードを確認。男女とも12:00、15:00開始。終了時刻は5セットマッチ2試合を踏まえた目安。決勝は2027年3月開催。",
+    "internalNote": "JVA公式で12月13日の準決勝4試合の確定結果を確認。男子は大阪ブルテオン3対0東京グレートベアーズ、サントリーサンバーズ大阪3対1ジェイテクトSTINGS愛知。女子はSAGA久光スプリングス3対0東レアローズ滋賀、PFUブルーキャッツ石川かほく3対2大阪マーヴェラス。決勝は2027年3月開催。",
     "sources": [
       { "title": "JVA ファイナルラウンド日程・組合せ", "url": "https://www.jva.or.jp/topics/20261020-2/" },
+      { "title": "JVA 準決勝結果・決勝進出チーム", "url": "https://www.jva.or.jp/topics/20261213-2/" },
       { "title": "JVA U-NEXT配信情報", "url": "https://www.jva.or.jp/domestic/2026/6alljapan/?entry=streaming" }
     ]
   },
@@ -8197,7 +8198,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・東京",
     "inPersonEvent": true,
-    "liveReason": "個人組手と団体形の日本一を決める全日本選手権の決勝戦を日本武道館で開催する。",
+    "liveReason": "個人形・個人組手と団体形の計6種目で日本一が決まり、女子団体形と男子団体形は前回優勝チームが連覇した。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -8205,10 +8206,10 @@
     "significance": 3,
     "impactLevelOverride": "中",
     "officialConfirmed": true,
-    "internalNote": "公式要項で12月13日の決勝戦とNHK Eテレ放送を確認。開始・終了時刻は公式公開資料で確認できないため目安。",
+    "internalNote": "全日本空手道連盟の結果速報で12月13日の6種目の確定結果を確認。開始・終了時刻は公式公開資料で確認できないため目安。",
     "sources": [
       { "title": "全日本空手道連盟 第54回全日本空手道選手権大会案内", "url": "https://www.jkf.ne.jp/info/competition/20261028/38361" },
-      { "title": "全日本空手道連盟 2026年度主要行事予定", "url": "https://www.jkf.ne.jp/info/other/20251106/33932" }
+      { "title": "全日本空手道連盟 全日本選手権結果速報", "url": "https://prtimes.jp/main/html/rd/p/000000100.000046272.html" }
     ]
   },
   {
@@ -8220,7 +8221,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・兵庫",
     "inPersonEvent": true,
-    "liveReason": "2歳牝馬が阪神競馬場の芝1600メートルで争うGⅠ。",
+    "liveReason": "2歳牝馬が阪神競馬場の芝1600メートルで争うGⅠで、1番人気のジーティーマイカが1分33秒3で優勝した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -8229,7 +8230,7 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "sources": [
-      { "title": "JRA 第78回阪神ジュベナイルフィリーズ", "url": "https://www.jra.go.jp/keiba/g1/hjf.html" },
+      { "title": "JRA 第78回阪神ジュベナイルフィリーズ結果", "url": "https://www.jra.go.jp/datafile/seiseki/g1/hjf/result/hjf2026.html" },
       { "title": "JRA 2026年12月13日競馬番組", "url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html" },
       { "title": "JRA テレビ・ラジオ中継", "url": "https://www.jra.go.jp/tvradio/" }
     ]
@@ -8866,6 +8867,33 @@
     "sources": [
       { "title": "U-NEXT luv one man tour 2026 “by” 独占ライブ配信案内", "url": "https://help.unext.jp/info-video/detail/info196c" },
       { "title": "U-NEXT luv one man tour 2026 “by” 配信ページ", "url": "https://www.video.unext.jp/livedetail/LIV0000017175" }
+    ]
+  },
+  {
+    "id": "kanji-of-the-year-2026",
+    "title": "発表 今年の漢字® 2026",
+    "startAt": "2026-12-14T14:00:00+09:00",
+    "endAt": "2026-12-14T14:30:00+09:00",
+    "broadcast": "日本漢字能力検定協会公式YouTubeで生中継、公式サイト・公式Xで14:30頃に結果発表",
+    "category": "発表・現地イベント",
+    "area": "全国・京都",
+    "inPersonEvent": true,
+    "liveReason": "2026年の世相を表す一字を京都・清水寺で発表し、森清範貫主が大書する年末恒例行事。",
+    "trafficReason": "清水寺奥の院は12:30〜15:30に参拝へ一部影響する場合がある。発表場所は関係者・報道各社向け。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-14", "start": "14:00", "end": "14:30" }
+    ],
+    "sources": [
+      { "title": "日本漢字能力検定協会 今年の漢字® 2026", "url": "https://www.kanken.or.jp/kotoshinokanji/" },
+      { "title": "日本漢字能力検定協会 今年の漢字® 2026 発表生中継", "url": "https://www.youtube.com/watch?v=cSSYu2kzQVI" },
+      { "title": "清水寺 今年の漢字発表に伴う拝観案内", "url": "https://www.kiyomizudera.or.jp/news/attention-kanji.php" }
     ]
   },
   {
