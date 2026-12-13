@@ -8867,5 +8867,245 @@
       { "title": "U-NEXT luv one man tour 2026 “by” 独占ライブ配信案内", "url": "https://help.unext.jp/info-video/detail/info196c" },
       { "title": "U-NEXT luv one man tour 2026 “by” 配信ページ", "url": "https://www.video.unext.jp/livedetail/LIV0000017175" }
     ]
+  },
+  {
+    "id": "cdtv-christmas-love-song-fes-2026",
+    "title": "音楽 CDTVライブ！ライブ！クリスマス LOVE SONG Fes.",
+    "startAt": "2026-12-14T18:30:00+09:00",
+    "endAt": "2026-12-14T21:30:00+09:00",
+    "broadcast": "TBS系で18:30から3時間生放送、TBS FREE・TVerでリアルタイム配信",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "Mrs. GREEN APPLE、HANA、King & Princeなどが出演するクリスマス特別編を3時間生放送する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-14", "start": "18:30", "end": "21:30" }
+    ],
+    "sources": [
+      { "title": "TBS CDTVライブ！ライブ！クリスマス LOVE SONG Fes. 放送・配信情報", "url": "https://www.tbs.co.jp/tv/20261214_C95A.html" },
+      { "title": "CDTV公式YouTube 3大Fes.開催告知", "url": "https://www.youtube.com/watch?v=_SBzyL8hbfs" }
+    ]
+  },
+  {
+    "id": "cdtv-christmas-ranking-fes-2026",
+    "title": "音楽 CDTVライブ！ライブ！クリスマス年間ランキングFes.",
+    "startAt": "2026-12-21T18:00:00+09:00",
+    "endAt": "2026-12-21T22:00:00+09:00",
+    "broadcast": "TBS系で18:00から4時間生放送",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "2026年の年間ランキングを軸に、King & Prince、なにわ男子、BE:FIRSTなどが出演するクリスマス特別編。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-21", "start": "18:00", "end": "22:00" }
+    ],
+    "sources": [
+      { "title": "TBS CDTVライブ！ライブ！公式 出演者情報", "url": "https://www.tbs.co.jp/cdtv_livelive/?s=09" },
+      { "title": "CDTV公式YouTube 3大Fes.開催告知", "url": "https://www.youtube.com/watch?v=_SBzyL8hbfs" }
+    ]
+  },
+  {
+    "id": "music-station-super-live-2026",
+    "title": "音楽 ミュージックステーション SUPER LIVE 2026",
+    "startAt": "2026-12-25T16:30:00+09:00",
+    "endAt": "2026-12-25T23:10:00+09:00",
+    "broadcast": "テレビ朝日系24局で16:30〜23:10生放送",
+    "category": "音楽特番・現地イベント",
+    "area": "全国・千葉",
+    "inPersonEvent": true,
+    "liveReason": "2026年を代表する54組以上のアーティストが幕張メッセに集結する年末恒例の6時間40分生放送。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-25", "start": "16:30", "end": "23:10" }
+    ],
+    "sources": [
+      { "title": "テレビ朝日 ミュージックステーション SUPER LIVE 2026", "url": "https://www.tv-asahi.co.jp/music/superlive2026/" },
+      { "title": "テレビ朝日 SUPER LIVE 2026 開催・放送時間", "url": "https://www.tv-asahi.co.jp/music/superlive2026/kanran.html" }
+    ]
+  },
+  {
+    "id": "all-japan-figure-skating-2026-short-programs",
+    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会 女子ショート・男子ショート",
+    "startAt": "2026-12-25T12:30:00+09:00",
+    "endAt": "2026-12-25T21:52:00+09:00",
+    "broadcast": "フジテレビ系19:00〜21:52、BS・CS・TVer、FODで全競技ライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "inPersonEvent": true,
+    "liveReason": "日本一を決める全日本選手権の男女ショート。FODでは女子12:30、男子17:00から全競技をライブ配信する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-25", "start": "12:30", "end": "21:52" }
+    ],
+    "sources": [
+      { "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会", "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419" },
+      { "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール", "url": "https://www.fujitv.co.jp/sports/skate/timetable.html" }
+    ]
+  },
+  {
+    "id": "all-japan-figure-skating-2026-womens-free",
+    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会 女子フリー",
+    "startAt": "2026-12-26T16:40:00+09:00",
+    "endAt": "2026-12-26T21:00:00+09:00",
+    "broadcast": "フジテレビ系19:00〜21:00、BS・CS・TVer、FODで16:40から表彰式終了までライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "inPersonEvent": true,
+    "liveReason": "日本一が決まる女子フリーを地上波全国ネットと複数配信で中継する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-26", "start": "16:40", "end": "21:00" }
+    ],
+    "sources": [
+      { "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会", "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419" },
+      { "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール", "url": "https://www.fujitv.co.jp/sports/skate/timetable.html" }
+    ]
+  },
+  {
+    "id": "all-japan-figure-skating-2026-mens-free",
+    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会 男子フリー",
+    "startAt": "2026-12-27T16:45:00+09:00",
+    "endAt": "2026-12-27T21:00:00+09:00",
+    "broadcast": "フジテレビ系19:00〜21:00、BS・CS・TVer、FODで16:45から表彰式終了までライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "inPersonEvent": true,
+    "liveReason": "日本一が決まる男子フリーを地上波全国ネットと複数配信で中継する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-27", "start": "16:45", "end": "21:00" }
+    ],
+    "sources": [
+      { "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会", "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419" },
+      { "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール", "url": "https://www.fujitv.co.jp/sports/skate/timetable.html" }
+    ]
+  },
+  {
+    "id": "jra-hopeful-stakes-2026",
+    "title": "競馬 第43回ホープフルステークス（GⅠ）",
+    "startAt": "2026-12-26T15:45:00+09:00",
+    "endAt": "2026-12-26T16:05:00+09:00",
+    "broadcast": "テレビ・ラジオ・JRA公式競馬中継",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・千葉",
+    "inPersonEvent": true,
+    "liveReason": "2歳中距離王者を決める年末の中央競馬GⅠ。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      { "title": "JRA 第43回ホープフルステークス", "url": "https://www.jra.go.jp/keiba/g1/hopeful.html" },
+      { "title": "JRA 2026年12月26日競馬番組", "url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html" },
+      { "title": "JRA テレビ・ラジオ中継", "url": "https://www.jra.go.jp/tvradio/" }
+    ]
+  },
+  {
+    "id": "jra-arima-kinen-2026",
+    "title": "競馬 第71回有馬記念（GⅠ）",
+    "startAt": "2026-12-27T15:40:00+09:00",
+    "endAt": "2026-12-27T16:00:00+09:00",
+    "broadcast": "テレビ・ラジオ・JRA公式競馬中継",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・千葉",
+    "inPersonEvent": true,
+    "liveReason": "ファン投票で選ばれた有力馬が集う中央競馬の年末グランプリ。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      { "title": "JRA 第71回有馬記念", "url": "https://jra.jp/keiba/g1/arima.html" },
+      { "title": "JRA 2026年12月27日競馬番組", "url": "https://jra.jp/keiba/calendar2026/2026/12/1227.html" },
+      { "title": "JRA テレビ・ラジオ中継", "url": "https://www.jra.go.jp/tvradio/" }
+    ]
+  },
+  {
+    "id": "emperors-cup-2026-semifinal-85",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 マッチNo.85",
+    "startAt": "2026-12-27T15:05:00+09:00",
+    "endAt": "2026-12-27T17:15:00+09:00",
+    "broadcast": "NHK Eテレ15:00〜、NHK ONEで同時・見逃し配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・千葉",
+    "inPersonEvent": true,
+    "liveReason": "元日決勝への進出を争う天皇杯準決勝を全国放送・配信する。対戦カードは12月23日の準々決勝後に確定する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "No.81の勝者対No.82の勝者。準々決勝後に対戦カードを更新する。終了時刻は延長・PK戦を含まない目安。",
+    "sources": [
+      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037007/" },
+      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 日程・結果", "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/" }
+    ]
+  },
+  {
+    "id": "emperors-cup-2026-semifinal-86",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 マッチNo.86",
+    "startAt": "2026-12-27T13:10:00+09:00",
+    "endAt": "2026-12-27T15:20:00+09:00",
+    "broadcast": "NHK総合13:05〜、NHK ONEで同時・見逃し配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・埼玉",
+    "inPersonEvent": true,
+    "liveReason": "元日決勝への進出を争う天皇杯準決勝を全国放送・配信する。対戦カードは12月23日の準々決勝後に確定する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "No.83の勝者対No.84の勝者。準々決勝後に対戦カードを更新する。終了時刻は延長・PK戦を含まない目安。",
+    "sources": [
+      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037007/" },
+      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 日程・結果", "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/" }
+    ]
   }
 ]
