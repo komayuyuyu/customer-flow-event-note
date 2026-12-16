@@ -8945,6 +8945,30 @@
     ]
   },
   {
+    "id": "star-two-hour-special-2026-12-17",
+    "title": "音楽 STAR 2時間スペシャル",
+    "startAt": "2026-12-17T19:00:00+09:00",
+    "endAt": "2026-12-17T20:54:00+09:00",
+    "broadcast": "フジテレビ系で19:00〜20:54生放送",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "中島美嘉、BoA、KEY TO LITなど7組が出演し、冬の名曲や最新曲を披露する年末の2時間スペシャル。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      { "label": "リアルタイム視聴", "date": "2026-12-17", "start": "19:00", "end": "20:54" }
+    ],
+    "sources": [
+      { "title": "フジテレビ STAR 12月17日2時間スペシャル 出演者・放送情報", "url": "https://www.fujitv.co.jp/fujitv/news/20261215.html" },
+      { "title": "フジテレビ 12月17日番組表", "url": "https://www.fujitv.co.jp/bangumi/" }
+    ]
+  },
+  {
     "id": "music-station-super-live-2026",
     "title": "音楽 ミュージックステーション SUPER LIVE 2026",
     "startAt": "2026-12-25T16:30:00+09:00",
