@@ -14334,6 +14334,82 @@
     "confidence": "高"
   },
   {
+    "id": "nogizaka46-43rd-under-live-2026-12-18",
+    "title": "音楽 乃木坂46 43rdSGアンダーライブ 伊藤理々杏 卒業セレモニー",
+    "startAt": "2026-12-18T18:30:00+09:00",
+    "endAt": "2026-12-18T22:00:00+09:00",
+    "broadcast": "ABEMA、Stagecrowdなど複数プラットフォームで17:30配信開始・18:30開演の有料生配信",
+    "category": "音楽ライブ・現地イベント",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "日本武道館公演を複数プラットフォームで生配信し、本編終了後に伊藤理々杏の卒業セレモニーを実施する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "公式は終演時刻を記載していないため、22:00は表示上の目安。12月18日朝時点で中止・延期・時刻変更の告知なし。",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-18",
+        "start": "18:30",
+        "end": "22:00"
+      }
+    ],
+    "sources": [
+      {
+        "title": "乃木坂46 43rdSGアンダーライブ 公演日程",
+        "url": "https://www.nogizaka46.com/s/n46/page/underlive"
+      },
+      {
+        "title": "乃木坂46 43rdSGアンダーライブ 配信決定",
+        "url": "https://www.nogizaka46.com/s/n46/news/detail/102472"
+      }
+    ],
+    "impactScore": 23,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
+    "id": "kbs-song-festival-global-festival-korea-2026",
+    "title": "音楽 2026 KBS 歌謡祭 GLOBAL FESTIVAL IN KOREA",
+    "startAt": "2026-12-18T20:30:00+09:00",
+    "endAt": "2026-12-18T23:30:00+09:00",
+    "broadcast": "KBS Worldで20:30〜23:30韓国から日韓同時生放送",
+    "category": "音楽特番・現地イベント",
+    "area": "全国・韓国",
+    "inPersonEvent": true,
+    "liveReason": "ジェジュン、CL、MAMAMOO、TOMORROW X TOGETHER、NMIXXなどが出演するKBSの年末大型音楽祭を日韓同時生放送する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 1,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "internalNote": "有料専門チャンネル放送のため視聴経路は限定的。12月18日朝時点で中止・延期・放送時刻変更の告知なし。",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-18",
+        "start": "20:30",
+        "end": "23:30"
+      }
+    ],
+    "sources": [
+      {
+        "title": "スカパー！ 2026 KBS 歌謡祭 放送概要",
+        "url": "https://prtimes.jp/a/?c=158612&f=d158612-145-bedc1f3c3625fe9efaf91f15040dc9e3.pdf&r=145"
+      }
+    ],
+    "impactScore": 22,
+    "impactLevel": "中",
+    "confidence": "中"
+  },
+  {
     "id": "all-japan-high-school-ekiden-2026",
     "title": "陸上 男子第77回・女子第38回全国高等学校駅伝競走大会",
     "startAt": "2026-12-20T10:05:00+09:00",
