@@ -14410,6 +14410,129 @@
     "confidence": "中"
   },
   {
+    "id": "show-wa-matsuri-akaao-utagassen-2026",
+    "title": "音楽 ぽかぽか presents SHOW-WA＆MATSURI 赤青歌合戦2026 年イチMATSURIだ！わっしょい！全力で盛り上がりまSHOW-WAウー！アラフォーだらけの大運動会",
+    "startAt": "2026-12-19T17:00:00+09:00",
+    "endAt": "2026-12-19T20:00:00+09:00",
+    "broadcast": "FOD PPVで16:30配信開始・17:00ライブ配信",
+    "category": "音楽ライブ・配信",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "フジテレビ「ぽかぽか」発のSHOW-WAとMATSURIによる年末イベント。初めて東京体育館で開催し、歌合戦と運動会をライブ配信する。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-19",
+        "start": "17:00",
+        "end": "20:00"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SHOW-WA / MATSURI 公式 開催案内",
+        "url": "https://www.show-wa-matsuri.com/schedule/detail.php?id=1119683"
+      },
+      {
+        "title": "FOD SHOW-WA＆MATSURI 赤青歌合戦2026 ライブ配信案内",
+        "url": "https://news.fod.fujitv.co.jp/article/15752"
+      }
+    ],
+    "impactScore": 18,
+    "impactLevel": "中",
+    "confidence": "高"
+  },
+  {
+    "id": "nogizaka46-appreciation-festival-2026",
+    "title": "音楽 乃木坂46 大感謝祭2026",
+    "startAt": "2026-12-19T17:30:00+09:00",
+    "endAt": "2026-12-19T21:00:00+09:00",
+    "broadcast": "ABEMA PPVほかで16:30配信開始・17:30生配信、JOYSOUND「みるハコ」でも生配信",
+    "category": "音楽ライブ・配信",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "乃木坂46が2年ぶりに開催する大感謝祭。2027年のデビュー15周年へ向けた企画発表、ミニライブ、抽選企画を予定する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "終了時刻はJOYSOUNDが案内する予約推奨時間3時間半を基にした目安。",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-19",
+        "start": "17:30",
+        "end": "21:00"
+      }
+    ],
+    "sources": [
+      {
+        "title": "乃木坂46 12月16日〜19日 日本武道館4公演 配信案内",
+        "url": "https://www.nogizaka46.com/s/n46/news/detail/102472"
+      },
+      {
+        "title": "ABEMA 乃木坂46 大感謝祭2026 生放送案内",
+        "url": "https://prtimes.jp/main/html/rd/p/000004380.000064643.html"
+      },
+      {
+        "title": "JOYSOUND 乃木坂46 日本武道館4公演 生配信案内",
+        "url": "https://prtimes.jp/main/html/rd/p/000002959.000004747.html"
+      }
+    ],
+    "impactScore": 23,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
+    "id": "nijisanji-girls-idol-festival-2026-iris-stage",
+    "title": "VTuber にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Iris Stage",
+    "startAt": "2026-12-19T18:00:00+09:00",
+    "endAt": "2026-12-19T21:00:00+09:00",
+    "broadcast": "ニコニコ生放送で18:00から有料生配信、17:00からYouTube・ニコニコで無料直前放送",
+    "category": "配信・現地イベント",
+    "area": "全国・大阪",
+    "inPersonEvent": true,
+    "liveReason": "にじさんじ初の女性ライバーによる大型アイドルフェス。DAY1は8名がインテックス大阪に出演し、冒頭を無料配信する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "公式に終演時刻の記載がないため21:00は表示上の目安。",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-19",
+        "start": "18:00",
+        "end": "21:00"
+      }
+    ],
+    "sources": [
+      {
+        "title": "にじさんじ Girls Idol Festival 公式特設サイト",
+        "url": "https://www.nijisanji.jp/events/nijikimi/"
+      },
+      {
+        "title": "ニコニコ にじさんじ Girls Idol Festival 生配信案内",
+        "url": "https://prtimes.jp/main/html/rd/p/000001028.000096446.html"
+      }
+    ],
+    "impactScore": 23,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
     "id": "all-japan-high-school-ekiden-2026",
     "title": "陸上 男子第77回・女子第38回全国高等学校駅伝競走大会",
     "startAt": "2026-12-20T10:05:00+09:00",
