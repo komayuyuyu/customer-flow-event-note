@@ -798,7 +798,7 @@
     "startAt": "2026-12-31T10:00:00+09:00",
     "endAt": "2026-12-31T18:00:00+09:00",
     "impactLevel": "中",
-    "confidence": "中",
+    "confidence": "高",
     "category": "館イベント",
     "area": "勤務先館内",
     "displayOrder": 10,
@@ -813,10 +813,15 @@
     ],
     "sources": [
       {
-        "title": "2026年末年始の店舗連絡画像（2026-11-16共有）"
+        "title": "三井アウトレットパーク マリンピア神戸 年末年始特別営業時間のお知らせ",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/information/"
+      },
+      {
+        "title": "三井アウトレットパーク マリンピア神戸 営業時間・休館日",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
       }
     ],
-    "internalNote": "共有画像に基づく仮登録。営業時間の対象範囲と時刻は館公式発表およびシフト発行後に再確認する。"
+    "internalNote": "既存仮登録を館公式の年末年始特別営業時間画像で確認。ショップ10:00〜18:00と通常ショップ営業時間10:00〜20:00との差分のみ掲載。"
   },
   {
     "id": "store-special-hours-20270101",
@@ -824,7 +829,7 @@
     "startAt": "2027-01-01T09:30:00+09:00",
     "endAt": "2027-01-03T20:00:00+09:00",
     "impactLevel": "中",
-    "confidence": "中",
+    "confidence": "高",
     "category": "館イベント",
     "area": "勤務先館内",
     "displayOrder": 10,
@@ -851,10 +856,15 @@
     ],
     "sources": [
       {
-        "title": "2026年末年始の店舗連絡画像（2026-11-16共有）"
+        "title": "三井アウトレットパーク マリンピア神戸 年末年始特別営業時間のお知らせ",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/information/"
+      },
+      {
+        "title": "三井アウトレットパーク マリンピア神戸 営業時間・休館日",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
       }
     ],
-    "internalNote": "共有画像に基づく仮登録。営業時間の対象範囲と時刻は館公式発表およびシフト発行後に再確認する。",
+    "internalNote": "既存仮登録を館公式の年末年始特別営業時間画像で確認。1月1日〜3日のショップ9:30〜20:00と通常ショップ営業時間10:00〜20:00との差分のみ掲載。",
     "showEachDay": true
   },
   {
