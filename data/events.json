@@ -14533,46 +14533,6 @@
     "confidence": "高"
   },
   {
-    "id": "all-japan-high-school-ekiden-2026",
-    "title": "陸上 男子第77回・女子第38回全国高等学校駅伝競走大会",
-    "startAt": "2026-12-20T10:05:00+09:00",
-    "endAt": "2026-12-20T14:55:00+09:00",
-    "broadcast": "NHK総合で女子10:05〜、男子12:15〜生中継",
-    "category": "スポーツ中継・現地イベント",
-    "area": "全国・京都",
-    "inPersonEvent": true,
-    "liveReason": "男女の都道府県代表校などが京都の都大路で高校駅伝日本一を争う全国大会。",
-    "nationalReach": 3,
-    "liveUrgency": 3,
-    "accessibility": 3,
-    "buzz": 2,
-    "significance": 3,
-    "impactLevelOverride": "中",
-    "officialConfirmed": true,
-    "internalNote": "全国高等学校体育連盟公式で女子10:20、男子12:30スタートを確認。放送枠はNHKの公開番組情報に基づく。",
-    "sources": [
-      {
-        "title": "全国高等学校体育連盟 男子第77回・女子第38回全国高等学校駅伝競走大会",
-        "url": "https://www.zen-koutairen.com/inhigh/info-r8/"
-      },
-      {
-        "title": "毎日新聞 全国高校駅伝",
-        "url": "https://mainichi.jp/koukouekiden/"
-      }
-    ],
-    "impactScore": 23,
-    "impactLevel": "中",
-    "confidence": "高",
-    "predictedWindows": [
-      {
-        "label": "イベント開催中",
-        "date": "2026-12-20",
-        "start": "10:05",
-        "end": "14:55"
-      }
-    ]
-  },
-  {
     "id": "national-high-school-ekiden-2026",
     "title": "陸上 男子第77回・女子第38回全国高等学校駅伝競走大会",
     "startAt": "2026-12-20T10:05:00+09:00",
@@ -14581,7 +14541,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・京都",
     "inPersonEvent": true,
-    "liveReason": "都道府県代表の高校が京都・西京極を舞台に競う全国大会。女子と男子を続けて全国生中継する。",
+    "liveReason": "女子は長野東が1時間5分57秒の大会新記録で3連覇、男子は埼玉栄が2時間1分26秒で39年ぶり2度目の優勝を果たした。",
     "trafficReason": "たけびしスタジアム京都を発着するため、西京極周辺で午前から午後にかけて来場・交通規制・帰宅動線への影響が見込まれる。",
     "nationalReach": 3,
     "liveUrgency": 3,
@@ -14590,7 +14550,7 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "日本陸連公式で2026年12月20日開催、NHK番組案内で女子10:05・男子12:15の生中継を確認。終了時刻は男子中継枠の目安。",
+    "internalNote": "12月20日夜の結果を確認。日本陸連公式で開催日、NHK番組案内で女子10:05・男子12:15の生中継を確認。終了時刻は男子中継枠の目安。重複していたall-japan-high-school-ekiden-2026は本IDへ統合した。",
     "sources": [
       {
         "title": "日本陸上競技連盟 男子第77回・女子第38回全国高等学校駅伝競走大会",
@@ -14599,6 +14559,14 @@
       {
         "title": "NHK 全国高校駅伝 放送案内",
         "url": "https://www.nhk.jp/p/ts/1X7Z8L26N1/"
+      },
+      {
+        "title": "月陸Online 第38回全国高校駅伝女子結果",
+        "url": "https://www.rikujyokyogi.co.jp/archives/225776"
+      },
+      {
+        "title": "スポーティングニュース 全国高校駅伝男女結果",
+        "url": "https://www.sportingnews.com/jp/athletics/news/20261220-high-school0-ekiden-result/b8cb02f9c1bd4f69f60ef43f"
       }
     ],
     "impactScore": 24,
@@ -14622,7 +14590,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "関西・大阪",
     "inPersonEvent": true,
-    "liveReason": "全国大学ラグビー選手権の準々決勝。関西大学Aリーグ勢の京都産業大学が東海大学と対戦する。",
+    "liveReason": "全国大学ラグビー選手権の準々決勝で、京都産業大学が東海大学に24対7で勝利し準決勝へ進出した。",
     "trafficReason": "ヤンマースタジアム長居で同日に準々決勝2試合を開催し、長居公園周辺で午前から夕方にかけて来場・帰宅動線への影響が見込まれる。",
     "nationalReach": 2,
     "liveUrgency": 3,
@@ -14631,6 +14599,7 @@
     "significance": 3,
     "impactLevelOverride": "中",
     "officialConfirmed": true,
+    "internalNote": "12月20日夜に試合結果を確認。",
     "sources": [
       {
         "title": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会",
@@ -14662,7 +14631,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "関西・大阪",
     "inPersonEvent": true,
-    "liveReason": "全国大学ラグビー選手権の準々決勝。関西大学Aリーグ1位の天理大学が早稲田大学と対戦する。",
+    "liveReason": "全国大学ラグビー選手権の準々決勝で、早稲田大学が天理大学に34対0で勝利し準決勝へ進出した。",
     "trafficReason": "ヤンマースタジアム長居で同日に準々決勝2試合を開催し、第2試合終了後は長居公園周辺の帰宅動線への影響が見込まれる。",
     "nationalReach": 2,
     "liveUrgency": 3,
@@ -14671,6 +14640,7 @@
     "significance": 3,
     "impactLevelOverride": "中",
     "officialConfirmed": true,
+    "internalNote": "12月20日夜に試合結果を確認。",
     "sources": [
       {
         "title": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会",
@@ -14701,7 +14671,7 @@
     "broadcast": "ABCテレビ・テレビ朝日系全国ネットで15:00〜22:10生放送、TVerライブ配信",
     "category": "大型特番",
     "area": "全国",
-    "liveReason": "過去最多12,663組から漫才日本一を決める年末の大型特番を、敗者復活戦から決勝戦まで約7時間生放送する。",
+    "liveReason": "豪快キャプテンが過去最多12,663組の頂点に立ち、第22代王者となった。敗者復活戦から決勝戦まで約7時間生放送・ライブ配信された。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -14733,6 +14703,10 @@
       {
         "title": "M-1グランプリ公式YouTube 決勝進出者発表",
         "url": "https://www.youtube.com/watch?v=BFWQkMFl8u0"
+      },
+      {
+        "title": "ORICON NEWS M-1グランプリ2026 豪快キャプテン優勝",
+        "url": "https://www.oricon.co.jp/news/2501162/full/"
       }
     ],
     "impactScore": 24,
