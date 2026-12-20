@@ -15137,5 +15137,281 @@
     "impactScore": 24,
     "impactLevel": "大",
     "confidence": "高"
+  },
+  {
+    "id": "tokyo-daishoten-2026",
+    "title": "競馬 第72回東京大賞典（GⅠ）",
+    "startAt": "2026-12-29T15:40:00+09:00",
+    "endAt": "2026-12-29T16:00:00+09:00",
+    "broadcast": "フジテレビ系列9局・BSフジで14:45〜生中継、TCK公式YouTube等でライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "年末最後のGⅠとして全国のダート実績馬が集まり、当日生中継・無料ライブ配信がある。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "東京シティ競馬 第72回東京大賞典",
+        "url": "https://www.tokyocitykeiba.com/race/grade_race/2026-12-29/"
+      },
+      {
+        "title": "東京シティ競馬 東京大賞典当日の放送・WEB中継案内",
+        "url": "https://www.tokyocitykeiba.com/news/74416/"
+      },
+      {
+        "title": "TCK公式YouTube 東京大賞典ライブ配信告知",
+        "url": "https://www.youtube.com/channel/UCPSZn8iMXln9o89SpmeJ6wg"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-29",
+        "start": "15:40",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "japan-record-awards-2026",
+    "title": "音楽 第68回 輝く！日本レコード大賞",
+    "startAt": "2026-12-30T17:30:00+09:00",
+    "endAt": "2026-12-30T22:00:00+09:00",
+    "broadcast": "TBS系列で17:30〜22:00生放送",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "大賞と最優秀新人賞が生放送内で決定する年末恒例の音楽賞。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本作曲家協会 第68回日本レコード大賞",
+        "url": "https://www.jacompa.or.jp/record/68.php"
+      },
+      {
+        "title": "TBS 第68回 輝く！日本レコード大賞 放送案内",
+        "url": "https://topics.tbs.co.jp/article/detail/?id=23314"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "17:30",
+        "end": "22:00"
+      }
+    ]
+  },
+  {
+    "id": "nhk-kohaku-2026",
+    "title": "音楽 第77回NHK紅白歌合戦",
+    "startAt": "2026-12-31T19:20:00+09:00",
+    "endAt": "2026-12-31T23:45:00+09:00",
+    "broadcast": "NHK総合・BSP4K・BS8K・ラジオ第1、NHK ONEで同時・見逃し配信",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "大みそかの全国生放送で、出演歌手発表時から公式SNSへ多数の反応が集まっている。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "NHK 第77回NHK紅白歌合戦 開催・放送予定",
+        "url": "https://www.event.nhk.or.jp/e-portal/detail.html?id=4664"
+      },
+      {
+        "title": "NHK MUSIC公式YouTube 第77回NHK紅白歌合戦告知",
+        "url": "https://www.youtube.com/watch?v=WF5KX9W0mpo"
+      },
+      {
+        "title": "産経 emogram 紅白公式X反応分析",
+        "url": "https://emogram.sankei.com/120420"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-31",
+        "start": "19:20",
+        "end": "23:45"
+      }
+    ]
+  },
+  {
+    "id": "new-year-ekiden-2027",
+    "title": "陸上 第71回全日本実業団対抗駅伝競走大会 ニューイヤー駅伝2027",
+    "startAt": "2027-01-01T08:30:00+09:00",
+    "endAt": "2027-01-01T14:30:00+09:00",
+    "broadcast": "TBS系列で8:30〜生中継（一部地域は7:30〜）",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・群馬",
+    "inPersonEvent": true,
+    "liveReason": "全37チームが実業団駅伝日本一を争う元日の全国生中継。今大会からシード制が始まる。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS ニューイヤー駅伝2027",
+        "url": "https://www.tbs.co.jp/newyearekiden/"
+      },
+      {
+        "title": "TBS陸上ちゃんねる公式YouTube 大会告知",
+        "url": "https://www.youtube.com/watch?v=mTfbixHgG5w"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2027-01-01",
+        "start": "08:30",
+        "end": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "emperors-cup-2026-final",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 決勝",
+    "startAt": "2027-01-01T13:45:00+09:00",
+    "endAt": "2027-01-01T15:55:00+09:00",
+    "broadcast": "NHK総合・NHK-FMで13:30〜生放送、NHK ONE・らじる★らじるで同時配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・東京",
+    "inPersonEvent": true,
+    "liveReason": "元日にサッカー日本一を決める決勝を全国生放送・同時配信する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "対戦カードは12月27日の準決勝後に更新する。終了時刻は延長・PK戦を含まない目安。",
+    "sources": [
+      {
+        "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 決勝 放送・配信",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2027-01-01",
+        "start": "13:45",
+        "end": "15:55"
+      }
+    ]
+  },
+  {
+    "id": "hakone-ekiden-2027-outbound",
+    "title": "陸上 第103回東京箱根間往復大学駅伝競走 往路",
+    "startAt": "2027-01-02T08:00:00+09:00",
+    "endAt": "2027-01-02T14:05:00+09:00",
+    "broadcast": "日本テレビ系列6:45〜14:05生中継、TVerでライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・東京・神奈川",
+    "inPersonEvent": true,
+    "liveReason": "正月恒例の大学駅伝で、往路5区間を全国生中継・無料ライブ配信する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "箱根駅伝公式 メディア観戦情報",
+        "url": "https://www.hakone-ekiden.jp/spectators/index.php"
+      },
+      {
+        "title": "箱根駅伝公式 第103回大会",
+        "url": "https://www.hakone-ekiden.jp/"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2027-01-02",
+        "start": "08:00",
+        "end": "14:05"
+      }
+    ]
+  },
+  {
+    "id": "hakone-ekiden-2027-return",
+    "title": "陸上 第103回東京箱根間往復大学駅伝競走 復路",
+    "startAt": "2027-01-03T08:00:00+09:00",
+    "endAt": "2027-01-03T14:18:00+09:00",
+    "broadcast": "日本テレビ系列6:45〜14:18生中継、TVerでライブ配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・神奈川・東京",
+    "inPersonEvent": true,
+    "liveReason": "総合優勝と翌年のシード権が決まる復路5区間を全国生中継・無料ライブ配信する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "箱根駅伝公式 メディア観戦情報",
+        "url": "https://www.hakone-ekiden.jp/spectators/index.php"
+      },
+      {
+        "title": "箱根駅伝公式 第103回大会",
+        "url": "https://www.hakone-ekiden.jp/"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2027-01-03",
+        "start": "08:00",
+        "end": "14:18"
+      }
+    ]
   }
 ]
