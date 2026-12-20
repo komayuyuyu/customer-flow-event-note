@@ -9288,5 +9288,93 @@
       { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037007/" },
       { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 日程・結果", "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/" }
     ]
+  },
+  {
+    "id": "national-high-school-ekiden-2026",
+    "title": "陸上 男子第77回・女子第38回全国高等学校駅伝競走大会",
+    "startAt": "2026-12-20T10:05:00+09:00",
+    "endAt": "2026-12-20T14:45:00+09:00",
+    "broadcast": "NHK総合で女子10:05〜、男子12:15〜生中継",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・京都",
+    "inPersonEvent": true,
+    "liveReason": "都道府県代表の高校が京都・西京極を舞台に競う全国大会。女子と男子を続けて全国生中継する。",
+    "trafficReason": "たけびしスタジアム京都を発着するため、西京極周辺で午前から午後にかけて来場・交通規制・帰宅動線への影響が見込まれる。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "internalNote": "日本陸連公式で2026年12月20日開催、NHK番組案内で女子10:05・男子12:15の生中継を確認。終了時刻は男子中継枠の目安。",
+    "sources": [
+      {
+        "title": "日本陸上競技連盟 男子第77回・女子第38回全国高等学校駅伝競走大会",
+        "url": "https://www.jaaf.or.jp/competition/detail/2079/"
+      },
+      {
+        "title": "NHK 全国高校駅伝 放送案内",
+        "url": "https://www.nhk.jp/p/ts/1X7Z8L26N1/"
+      }
+    ]
+  },
+  {
+    "id": "university-rugby-2026-quarterfinal-kyoto-sangyo-tokai",
+    "title": "ラグビー 第63回全国大学ラグビーフットボール選手権大会 準々決勝 京都産業大学対東海大学",
+    "startAt": "2026-12-20T12:00:00+09:00",
+    "endAt": "2026-12-20T13:50:00+09:00",
+    "broadcast": "J SPORTS 1・J SPORTSオンデマンドで11:50〜生中継・生配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "関西・大阪",
+    "inPersonEvent": true,
+    "liveReason": "全国大学ラグビー選手権の準々決勝。関西大学Aリーグ勢の京都産業大学が東海大学と対戦する。",
+    "trafficReason": "ヤンマースタジアム長居で同日に準々決勝2試合を開催し、長居公園周辺で午前から夕方にかけて来場・帰宅動線への影響が見込まれる。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会",
+        "url": "https://www.rugby-japan.jp/tournament/8959"
+      },
+      {
+        "title": "日本ラグビーフットボール協会 準々決勝当日情報・放送予定",
+        "url": "https://www.rugby-japan.jp/news/54390"
+      }
+    ]
+  },
+  {
+    "id": "university-rugby-2026-quarterfinal-tenri-waseda",
+    "title": "ラグビー 第63回全国大学ラグビーフットボール選手権大会 準々決勝 天理大学対早稲田大学",
+    "startAt": "2026-12-20T14:30:00+09:00",
+    "endAt": "2026-12-20T16:20:00+09:00",
+    "broadcast": "J SPORTS 1・J SPORTSオンデマンドで14:20〜生中継・生配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "関西・大阪",
+    "inPersonEvent": true,
+    "liveReason": "全国大学ラグビー選手権の準々決勝。関西大学Aリーグ1位の天理大学が早稲田大学と対戦する。",
+    "trafficReason": "ヤンマースタジアム長居で同日に準々決勝2試合を開催し、第2試合終了後は長居公園周辺の帰宅動線への影響が見込まれる。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本ラグビーフットボール協会 第63回全国大学ラグビーフットボール選手権大会",
+        "url": "https://www.rugby-japan.jp/tournament/8959"
+      },
+      {
+        "title": "日本ラグビーフットボール協会 準々決勝当日情報・放送予定",
+        "url": "https://www.rugby-japan.jp/news/54390"
+      }
+    ]
   }
 ]
