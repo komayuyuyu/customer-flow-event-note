@@ -14834,6 +14834,129 @@
     "confidence": "高"
   },
   {
+    "id": "sasuke-2026-day1",
+    "title": "大型特番 SASUKE2026 第44回大会 DAY1",
+    "startAt": "2026-12-23T18:00:00+09:00",
+    "endAt": "2026-12-23T22:00:00+09:00",
+    "broadcast": "TBS系列で18:00〜22:00全国放送、放送連動のSASUKEファンミーティング2026をライブ配信",
+    "category": "テレビ特番・ライブ配信",
+    "area": "全国",
+    "inPersonEvent": true,
+    "liveReason": "第44回大会を史上初の2夜連続・計8時間で全国放送する初日。100人の挑戦と放送連動ファンミーティングを展開する。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-23",
+        "start": "18:00",
+        "end": "22:00"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TBS公式 SASUKE2026 DAY1 放送情報",
+        "url": "https://www.tbs.co.jp/tv/20261223_CAA7.html"
+      },
+      {
+        "title": "TBS公式 SASUKE2026 第44回大会",
+        "url": "https://www.tbs.co.jp/sasuke_rising/"
+      },
+      {
+        "title": "TBSチケット公式 SASUKEファンミーティング2026",
+        "url": "https://tickets.tbs.co.jp/SASUKE2026/"
+      }
+    ],
+    "impactScore": 24,
+    "impactLevel": "大",
+    "confidence": "高"
+  },
+  {
+    "id": "goldenbomber-christmas-live-2026-1223",
+    "title": "音楽 ゴールデンボンバークリスマスライブ ～埼京線大爆破～",
+    "startAt": "2026-12-23T18:30:00+09:00",
+    "endAt": "2026-12-23T21:00:00+09:00",
+    "broadcast": "ニコニコ生放送で18:30から独占生中継。冒頭約20分無料、全編はニコニコプレミアム対象",
+    "category": "音楽ライブ・配信",
+    "area": "全国・埼玉",
+    "inPersonEvent": true,
+    "liveReason": "3年ぶりのクリスマスライブ2日目を全曲ノーカットで独占生中継する。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-23",
+        "start": "18:30",
+        "end": "21:00"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ゴールデンボンバー公式 公演情報",
+        "url": "https://pc.goldenbomber.jp/contents/1113122"
+      },
+      {
+        "title": "ゴールデンボンバー公式 生配信情報",
+        "url": "https://pc.goldenbomber.jp/contents/1139408"
+      },
+      {
+        "title": "ドワンゴ公式 独占生中継情報",
+        "url": "https://prtimes.jp/main/html/rd/p/000001470.000056982.html"
+      }
+    ],
+    "internalNote": "終演時刻は公式未記載のため21:00を表示上の仮置き。",
+    "impactScore": 18,
+    "impactLevel": "中",
+    "confidence": "高"
+  },
+  {
+    "id": "hinatazaka46-hinakuri-2026-1223",
+    "title": "音楽 日向坂46 ARENA TOUR「ひなくり2026」12月23日公演",
+    "startAt": "2026-12-23T18:30:00+09:00",
+    "endAt": "2026-12-23T21:00:00+09:00",
+    "broadcast": "公式配信メディアで17:30配信開始、18:30開演。12月29日20:00からリピート配信",
+    "category": "音楽ライブ・配信",
+    "area": "全国・愛知",
+    "inPersonEvent": true,
+    "liveReason": "ARENA TOURのクリスマス公演を複数の公式配信メディアで生配信する。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 2,
+    "impactLevelOverride": "大",
+    "officialConfirmed": true,
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-23",
+        "start": "18:30",
+        "end": "21:00"
+      }
+    ],
+    "sources": [
+      {
+        "title": "日向坂46公式 ひなくり2026生配信情報",
+        "url": "https://www.hinatazaka46.com/s/official/news/detail/E00938"
+      }
+    ],
+    "internalNote": "終演時刻は公式未記載のため21:00を表示上の仮置き。",
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "中"
+  },
+  {
     "id": "all-japan-figure-skating-2026-short-programs",
     "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会 女子ショート・男子ショート",
     "startAt": "2026-12-25T12:30:00+09:00",
