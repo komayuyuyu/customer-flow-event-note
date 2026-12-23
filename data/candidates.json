@@ -9102,14 +9102,14 @@
   },
   {
     "id": "all-japan-figure-skating-2026-short-programs",
-    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会 女子ショート・男子ショート",
+    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
     "startAt": "2026-12-25T12:30:00+09:00",
     "endAt": "2026-12-25T21:52:00+09:00",
     "broadcast": "フジテレビ系19:00〜21:52、BS・CS・TVer、FODで全競技ライブ配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "日本一を決める全日本選手権の男女ショート。FODでは女子12:30、男子17:00から全競技をライブ配信する。",
+    "liveReason": "女子ショート・男子ショート。 日本一を決める全日本選手権の男女ショート。FODでは女子12:30、男子17:00から全競技をライブ配信する。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9118,23 +9118,34 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "predictedWindows": [
-      { "label": "リアルタイム視聴", "date": "2026-12-25", "start": "12:30", "end": "21:52" }
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-25",
+        "start": "12:30",
+        "end": "21:52"
+      }
     ],
     "sources": [
-      { "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会", "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419" },
-      { "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール", "url": "https://www.fujitv.co.jp/sports/skate/timetable.html" }
+      {
+        "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会",
+        "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419"
+      },
+      {
+        "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール",
+        "url": "https://www.fujitv.co.jp/sports/skate/timetable.html"
+      }
     ]
   },
   {
     "id": "all-japan-figure-skating-2026-womens-free",
-    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会 女子フリー",
+    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
     "startAt": "2026-12-26T16:40:00+09:00",
     "endAt": "2026-12-26T21:00:00+09:00",
     "broadcast": "フジテレビ系19:00〜21:00、BS・CS・TVer、FODで16:40から表彰式終了までライブ配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "日本一が決まる女子フリーを地上波全国ネットと複数配信で中継する。",
+    "liveReason": "女子フリー。 日本一が決まる女子フリーを地上波全国ネットと複数配信で中継する。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9143,23 +9154,34 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "predictedWindows": [
-      { "label": "リアルタイム視聴", "date": "2026-12-26", "start": "16:40", "end": "21:00" }
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-26",
+        "start": "16:40",
+        "end": "21:00"
+      }
     ],
     "sources": [
-      { "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会", "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419" },
-      { "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール", "url": "https://www.fujitv.co.jp/sports/skate/timetable.html" }
+      {
+        "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会",
+        "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419"
+      },
+      {
+        "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール",
+        "url": "https://www.fujitv.co.jp/sports/skate/timetable.html"
+      }
     ]
   },
   {
     "id": "all-japan-figure-skating-2026-mens-free",
-    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会 男子フリー",
+    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
     "startAt": "2026-12-27T16:45:00+09:00",
     "endAt": "2026-12-27T21:00:00+09:00",
     "broadcast": "フジテレビ系19:00〜21:00、BS・CS・TVer、FODで16:45から表彰式終了までライブ配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "日本一が決まる男子フリーを地上波全国ネットと複数配信で中継する。",
+    "liveReason": "男子フリー。 日本一が決まる男子フリーを地上波全国ネットと複数配信で中継する。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9168,11 +9190,22 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "predictedWindows": [
-      { "label": "リアルタイム視聴", "date": "2026-12-27", "start": "16:45", "end": "21:00" }
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-27",
+        "start": "16:45",
+        "end": "21:00"
+      }
     ],
     "sources": [
-      { "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会", "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419" },
-      { "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール", "url": "https://www.fujitv.co.jp/sports/skate/timetable.html" }
+      {
+        "title": "日本スケート連盟 第95回全日本フィギュアスケート選手権大会",
+        "url": "https://www.skatingjapan.or.jp/figure/event/detail.php?id=2419"
+      },
+      {
+        "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール",
+        "url": "https://www.fujitv.co.jp/sports/skate/timetable.html"
+      }
     ]
   },
   {
@@ -9547,14 +9580,14 @@
   },
   {
     "id": "sasuke-2026-day1",
-    "title": "大型特番 SASUKE2026 第44回大会 DAY1",
+    "title": "大型特番 SASUKE2026 第44回大会",
     "startAt": "2026-12-23T18:00:00+09:00",
     "endAt": "2026-12-23T22:00:00+09:00",
     "broadcast": "TBS系列で18:00〜22:00全国放送、放送連動のSASUKEファンミーティング2026をライブ配信",
     "category": "テレビ特番・ライブ配信",
     "area": "全国",
     "inPersonEvent": true,
-    "liveReason": "第44回大会を史上初の2夜連続・計8時間で全国放送する初日。100人の挑戦と放送連動ファンミーティングを展開する。",
+    "liveReason": "第1夜で日本勢18人が第2ステージに進出。日置琉青が第1ステージの史上最年少クリアを達成。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9563,12 +9596,30 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "predictedWindows": [
-      { "label": "リアルタイム視聴", "date": "2026-12-23", "start": "18:00", "end": "22:00" }
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-23",
+        "start": "18:00",
+        "end": "22:00"
+      }
     ],
     "sources": [
-      { "title": "TBS公式 SASUKE2026 DAY1 放送情報", "url": "https://www.tbs.co.jp/tv/20261223_CAA7.html" },
-      { "title": "TBS公式 SASUKE2026 第44回大会", "url": "https://www.tbs.co.jp/sasuke_rising/" },
-      { "title": "TBSチケット公式 SASUKEファンミーティング2026", "url": "https://tickets.tbs.co.jp/SASUKE2026/" }
+      {
+        "title": "TBS公式 SASUKE2026 DAY1 放送情報",
+        "url": "https://www.tbs.co.jp/tv/20261223_CAA7.html"
+      },
+      {
+        "title": "TBS公式 SASUKE2026 第44回大会",
+        "url": "https://www.tbs.co.jp/sasuke_rising/"
+      },
+      {
+        "title": "TBSチケット公式 SASUKEファンミーティング2026",
+        "url": "https://tickets.tbs.co.jp/SASUKE2026/"
+      },
+      {
+        "title": "TBS 第44回大会第2夜の案内",
+        "url": "https://topics.tbs.co.jp/article/detail/?id=23339"
+      }
     ]
   },
   {
@@ -9600,14 +9651,14 @@
   },
   {
     "id": "hinatazaka46-hinakuri-2026-1223",
-    "title": "音楽 日向坂46 ARENA TOUR「ひなくり2026」12月23日公演",
+    "title": "音楽 日向坂46 ARENA TOUR「ひなくり2026」",
     "startAt": "2026-12-23T18:30:00+09:00",
     "endAt": "2026-12-23T21:00:00+09:00",
     "broadcast": "公式配信メディアで17:30配信開始、18:30開演。12月29日20:00からリピート配信",
     "category": "音楽ライブ・配信",
     "area": "全国・愛知",
     "inPersonEvent": true,
-    "liveReason": "ARENA TOURのクリスマス公演を複数の公式配信メディアで生配信する。",
+    "liveReason": "愛知公演を複数の公式配信メディアで生配信。佐藤優羽は欠席。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -9616,11 +9667,285 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "predictedWindows": [
-      { "label": "リアルタイム視聴", "date": "2026-12-23", "start": "18:30", "end": "21:00" }
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-23",
+        "start": "18:30",
+        "end": "21:00"
+      }
     ],
     "sources": [
-      { "title": "日向坂46公式 ひなくり2026生配信情報", "url": "https://www.hinatazaka46.com/s/official/news/detail/E00938" }
+      {
+        "title": "日向坂46公式 ひなくり2026生配信情報",
+        "url": "https://www.hinatazaka46.com/s/official/news/detail/E00938"
+      },
+      {
+        "title": "日向坂46公式 佐藤優羽の欠席について",
+        "url": "https://www.hinatazaka46.com/s/official/news/detail/E00946"
+      }
     ],
     "internalNote": "終演時刻は公式未記載のため21:00を表示上の仮置き。"
+  },
+  {
+    "id": "wednesday-downtown-detective-tsuda-20261223",
+    "title": "大型特番 水曜日のダウンタウンSP 名探偵津田 第5話完結編",
+    "startAt": "2026-12-23T22:00:00+09:00",
+    "endAt": "2026-12-24T00:00:00+09:00",
+    "broadcast": "TBS系列で22:00〜24:00放送、TBS系リアルタイム配信・TBS FREE見逃し配信",
+    "category": "テレビ特番・ライブ配信",
+    "area": "全国",
+    "liveReason": "第5話の事件が解決。放送後も「名探偵津田」が日本のXトレンド上位に入った。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBSテレビ番組表",
+        "url": "https://www.tbs.co.jp/tv/"
+      },
+      {
+        "title": "TBS FREE 12月23日放送分",
+        "url": "https://cu.tbs.co.jp/"
+      },
+      {
+        "title": "12月24日4時の日本のXトレンド",
+        "url": "https://twittrend.jp/time/23424856"
+      }
+    ]
+  },
+  {
+    "id": "kobe-meriken-christmas-2026",
+    "title": "神戸メリケンクリスマス ～未来への灯と港の光～",
+    "startAt": "2026-12-19T16:00:00+09:00",
+    "endAt": "2026-12-25T21:00:00+09:00",
+    "broadcast": "",
+    "category": "イルミネーション・ドローンショー",
+    "area": "神戸・メリケンパーク",
+    "liveReason": "500機のドローンショー。12月24日は18:00と20:00、12月25日は20:00頃に花火も予定。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "神戸メリケンクリスマス公式",
+        "url": "https://kobemerikenxmas.com/"
+      },
+      {
+        "title": "神戸公式観光サイト 開催概要",
+        "url": "https://www.feel-kobe.jp/event/38672/"
+      },
+      {
+        "title": "神姫バス運行情報",
+        "url": "https://shinkibus.co.jp/sys/lines/index"
+      }
+    ],
+    "showEachDay": true,
+    "inPersonEvent": true,
+    "trafficReason": "12月24・25日は神戸中心部のポートループ・シティループが夕方から一部運休。"
+  },
+  {
+    "id": "sasuke-2026-day2",
+    "title": "大型特番 SASUKE2026 第44回大会",
+    "startAt": "2026-12-24T18:00:00+09:00",
+    "endAt": "2026-12-24T22:00:00+09:00",
+    "broadcast": "TBS系列で18:00〜22:00放送、TBS系リアルタイム配信",
+    "category": "テレビ特番・ライブ配信",
+    "area": "全国",
+    "liveReason": "第2夜で最終決着。日本勢18人が第2ステージに進出し、海外勢によるワールドラウンドも行われる。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBSテレビ番組表",
+        "url": "https://www.tbs.co.jp/tv/"
+      },
+      {
+        "title": "TBS 第44回大会第2夜の案内",
+        "url": "https://topics.tbs.co.jp/article/detail/?id=23339"
+      }
+    ]
+  },
+  {
+    "id": "hinatazaka46-hinakuri-2026-1224",
+    "title": "音楽 日向坂46 ARENA TOUR「ひなくり2026」",
+    "startAt": "2026-12-24T18:30:00+09:00",
+    "endAt": "2026-12-24T21:00:00+09:00",
+    "broadcast": "公式配信メディアで17:30配信開始、18:30開演。12月30日14:00からリピート配信",
+    "category": "音楽ライブ・配信",
+    "area": "全国・愛知",
+    "liveReason": "愛知最終公演を生配信。佐藤優羽は欠席。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 3,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日向坂46公式 生配信情報",
+        "url": "https://www.hinatazaka46.com/s/official/news/detail/E00938"
+      },
+      {
+        "title": "日向坂46公式 佐藤優羽の欠席について",
+        "url": "https://www.hinatazaka46.com/s/official/news/detail/E00946"
+      }
+    ],
+    "inPersonEvent": true,
+    "internalNote": "終演時刻は公式未記載のため21:00を表示上の仮置き。"
+  },
+  {
+    "id": "all-japan-figure-skating-2026-opening",
+    "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
+    "startAt": "2026-12-24T18:30:00+09:00",
+    "endAt": "2026-12-24T19:30:00+09:00",
+    "broadcast": "FODで開会式・滑走順抽選を18:30〜19:30に無料ライブ配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "開会式で翌日からの競技の滑走順が決まる。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 1,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "フジテレビ 全日本フィギュア放送・配信概要",
+        "url": "https://www.fujitv.co.jp/fujitv/news/20261283.html"
+      },
+      {
+        "title": "日本スケート連盟 大会日程",
+        "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/12-11_schedule.pdf"
+      }
+    ]
+  },
+  {
+    "id": "not-equal-me-grand-concert-20261224",
+    "title": "音楽 ≠ME GRAND CONCERT",
+    "startAt": "2026-12-24T18:00:00+09:00",
+    "endAt": "2026-12-24T19:00:00+09:00",
+    "broadcast": "公演と19:00開始予定の公式YouTube特別生配信は中止",
+    "category": "音楽ライブ・配信",
+    "area": "全国・東京",
+    "liveReason": "主催者がメンバーの体調不良に伴う開催中止を発表。",
+    "nationalReach": 2,
+    "liveUrgency": 0,
+    "accessibility": 0,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "≠ME公式 公演中止のお知らせ",
+        "url": "https://not-equal-me.jp/pages/specialsite_grandconcert"
+      },
+      {
+        "title": "≠ME公式 特別生配信枠",
+        "url": "https://www.youtube.com/watch?v=RoD9Dw0eGDc"
+      }
+    ],
+    "status": "中止",
+    "impactLevelOverride": "小",
+    "inPersonEvent": true,
+    "internalNote": "公演の公式終演時刻は未公表。endAtには中止となった配信の開始予定時刻を記録。"
+  },
+  {
+    "id": "akashi-ya-santa-2026",
+    "title": "大型特番 明石家サンタの史上最大のクリスマスプレゼントショー2026",
+    "startAt": "2026-12-25T00:25:00+09:00",
+    "endAt": "2026-12-25T02:25:00+09:00",
+    "broadcast": "フジテレビで12月24日深夜24:25〜26:25生放送",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "年に一度のクリスマス生放送。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "フジテレビ 明石家サンタ公式",
+        "url": "https://www.fujitv.co.jp/santa/"
+      },
+      {
+        "title": "WEBザテレビジョン 12月24日番組表",
+        "url": "https://thetv.jp/program/selection/201/"
+      }
+    ],
+    "impactLevelOverride": "中"
+  },
+  {
+    "id": "kobe-weekend-fireworks-20261225",
+    "title": "花火 神戸港ウィークエンド花火",
+    "startAt": "2026-12-25T20:00:00+09:00",
+    "endAt": "2026-12-25T20:05:00+09:00",
+    "broadcast": "",
+    "category": "花火",
+    "area": "神戸港・メリケンパーク",
+    "liveReason": "神戸港で約5分間の打ち上げ。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 1,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "神戸港ウィークエンド花火公式",
+        "url": "https://kobe-minatonoyoru.com/"
+      },
+      {
+        "title": "神戸市 12月港周辺イベント案内",
+        "url": "https://www.city.kobe.lg.jp/documents/5869/20261124195847.pdf"
+      },
+      {
+        "title": "神戸ポートタワー 打上時刻案内",
+        "url": "https://www.portterrace.jp/topics/detail.php?id=25"
+      }
+    ],
+    "inPersonEvent": true
+  },
+  {
+    "id": "kobe-weekend-fireworks-20261226",
+    "title": "花火 神戸港ウィークエンド花火",
+    "startAt": "2026-12-26T17:15:00+09:00",
+    "endAt": "2026-12-26T17:20:00+09:00",
+    "broadcast": "",
+    "category": "花火",
+    "area": "神戸港・メリケンパーク",
+    "liveReason": "神戸港で約5分間の打ち上げ。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 1,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "神戸港ウィークエンド花火公式",
+        "url": "https://kobe-minatonoyoru.com/"
+      },
+      {
+        "title": "神戸市 12月港周辺イベント案内",
+        "url": "https://www.city.kobe.lg.jp/documents/5869/20261124195847.pdf"
+      },
+      {
+        "title": "神戸ポートタワー 打上時刻案内",
+        "url": "https://www.portterrace.jp/topics/detail.php?id=25"
+      }
+    ],
+    "inPersonEvent": true
   }
 ]
