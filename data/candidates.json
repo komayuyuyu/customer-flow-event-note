@@ -389,13 +389,13 @@
   },
   {
     "id": "emperors-cup-2026-round16-vissel-shimizu",
-    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 ラウンド16 ヴィッセル神戸対清水エスパルス",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会",
     "startAt": "2026-12-09T19:00:00+09:00",
     "endAt": "2026-12-09T21:45:00+09:00",
     "broadcast": "スポーツライブ＋2、スカパー！動画ストアでライブ中継・配信",
     "category": "スポーツ中継・現地イベント",
     "area": "神戸・全国",
-    "liveReason": "ノエビアスタジアム神戸で行われたラウンド16は1対1で延長を終え、ヴィッセル神戸がPK戦2対3で敗退した。",
+    "liveReason": "ラウンド16 ヴィッセル神戸対清水エスパルス。ノエビアスタジアム神戸で行われたラウンド16は1対1で延長を終え、ヴィッセル神戸がPK戦2対3で敗退した。",
     "trafficReason": "観客5,266人。神戸市内の会場周辺で試合前後の人流が発生した。",
     "nationalReach": 2,
     "liveUrgency": 2,
@@ -406,9 +406,18 @@
     "officialConfirmed": true,
     "internalNote": "JFA公式記録で19:03開始、延長後1対1、PK2対3、観客5,266人を確認。前夜結果として追加。",
     "sources": [
-      { "title": "JFA 天皇杯ラウンド16 ヴィッセル神戸対清水エスパルス公式記録", "url": "https://www.jfa.jp/match/emperorscup_2026/match_page/m73.html" },
-      { "title": "JFA 天皇杯 日程・結果", "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/" },
-      { "title": "JFA 天皇杯 TV放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html" }
+      {
+        "title": "JFA 天皇杯ラウンド16 ヴィッセル神戸対清水エスパルス公式記録",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/match_page/m73.html"
+      },
+      {
+        "title": "JFA 天皇杯 日程・結果",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/"
+      },
+      {
+        "title": "JFA 天皇杯 TV放送・配信",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html"
+      }
     ]
   },
   {
@@ -9084,7 +9093,7 @@
     "category": "音楽特番・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "2026年を代表する54組以上のアーティストが幕張メッセに集結する年末恒例の6時間40分生放送。",
+    "liveReason": "幕張メッセから6時間40分の生放送。中森明菜の出演やクリスマスメドレーが発表されている。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9093,11 +9102,26 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "predictedWindows": [
-      { "label": "リアルタイム視聴", "date": "2026-12-25", "start": "16:30", "end": "23:10" }
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-25",
+        "start": "16:30",
+        "end": "23:10"
+      }
     ],
     "sources": [
-      { "title": "テレビ朝日 ミュージックステーション SUPER LIVE 2026", "url": "https://www.tv-asahi.co.jp/music/superlive2026/" },
-      { "title": "テレビ朝日 SUPER LIVE 2026 開催・放送時間", "url": "https://www.tv-asahi.co.jp/music/superlive2026/kanran.html" }
+      {
+        "title": "テレビ朝日 ミュージックステーション SUPER LIVE 2026",
+        "url": "https://www.tv-asahi.co.jp/music/superlive2026/"
+      },
+      {
+        "title": "テレビ朝日 SUPER LIVE 2026 開催・放送時間",
+        "url": "https://www.tv-asahi.co.jp/music/superlive2026/kanran.html"
+      },
+      {
+        "title": "Gガイド 番組表 ミュージックステーション SUPER LIVE 2026",
+        "url": "https://bangumi.org/tv_events/AmeAQoGSsAM?overwrite_area=27"
+      }
     ]
   },
   {
@@ -9105,7 +9129,7 @@
     "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
     "startAt": "2026-12-25T12:30:00+09:00",
     "endAt": "2026-12-25T21:52:00+09:00",
-    "broadcast": "フジテレビ系19:00〜21:52、BS・CS・TVer、FODで全競技ライブ配信",
+    "broadcast": "女子ショート12:30・男子ショート17:00からCSフジテレビ・FODプレミアム。BSフジ18:00〜19:00、フジテレビ系・TVer19:00〜21:52。",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
@@ -9139,13 +9163,13 @@
   {
     "id": "all-japan-figure-skating-2026-womens-free",
     "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
-    "startAt": "2026-12-26T16:40:00+09:00",
+    "startAt": "2026-12-26T14:30:00+09:00",
     "endAt": "2026-12-26T21:00:00+09:00",
-    "broadcast": "フジテレビ系19:00〜21:00、BS・CS・TVer、FODで16:40から表彰式終了までライブ配信",
+    "broadcast": "FODプレミアム・CSフジテレビ14:30から、フジテレビ系18:30〜21:00、女子フリーはTVer19:06〜21:00。",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "女子フリー。 日本一が決まる女子フリーを地上波全国ネットと複数配信で中継する。",
+    "liveReason": "リズムダンス・ペアショート・女子フリー。フリー演技で日本一が決まる。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9157,7 +9181,7 @@
       {
         "label": "リアルタイム視聴",
         "date": "2026-12-26",
-        "start": "16:40",
+        "start": "14:30",
         "end": "21:00"
       }
     ],
@@ -9175,13 +9199,13 @@
   {
     "id": "all-japan-figure-skating-2026-mens-free",
     "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
-    "startAt": "2026-12-27T16:45:00+09:00",
+    "startAt": "2026-12-27T14:15:00+09:00",
     "endAt": "2026-12-27T21:00:00+09:00",
-    "broadcast": "フジテレビ系19:00〜21:00、BS・CS・TVer、FODで16:45から表彰式終了までライブ配信",
+    "broadcast": "FODプレミアム・CSフジテレビ14:15から、フジテレビ系19:00〜21:00、TVer19:08〜21:00。",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "男子フリー。 日本一が決まる男子フリーを地上波全国ネットと複数配信で中継する。",
+    "liveReason": "フリーダンス・ペアフリー・男子フリー。フリー演技で日本一が決まる。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9193,7 +9217,7 @@
       {
         "label": "リアルタイム視聴",
         "date": "2026-12-27",
-        "start": "16:45",
+        "start": "14:15",
         "end": "21:00"
       }
     ],
@@ -9256,14 +9280,14 @@
   },
   {
     "id": "emperors-cup-2026-semifinal-85",
-    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 マッチNo.85",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会",
     "startAt": "2026-12-27T15:05:00+09:00",
     "endAt": "2026-12-27T17:15:00+09:00",
     "broadcast": "NHK Eテレ15:00〜、NHK ONEで同時・見逃し配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "元日決勝への進出を争う天皇杯準決勝を全国放送・配信する。対戦カードは12月23日の準々決勝後に確定する。",
+    "liveReason": "準決勝（マッチNo.85）は鹿島アントラーズ対横浜FC。元日決勝への進出を争う。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9271,22 +9295,32 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "No.81の勝者対No.82の勝者。準々決勝後に対戦カードを更新する。終了時刻は延長・PK戦を含まない目安。",
+    "internalNote": "終了時刻は延長・PK戦を含まない目安。",
     "sources": [
-      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037007/" },
-      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 日程・結果", "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/" }
+      {
+        "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 放送・配信",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037007/"
+      },
+      {
+        "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 日程・結果",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/"
+      },
+      {
+        "title": "Ｊリーグ公式 天皇杯準々決勝結果・準決勝対戦カード",
+        "url": "https://www.jleague.jp/news/article/35671/"
+      }
     ]
   },
   {
     "id": "emperors-cup-2026-semifinal-86",
-    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 マッチNo.86",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会",
     "startAt": "2026-12-27T13:10:00+09:00",
     "endAt": "2026-12-27T15:20:00+09:00",
     "broadcast": "NHK総合13:05〜、NHK ONEで同時・見逃し配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・埼玉",
     "inPersonEvent": true,
-    "liveReason": "元日決勝への進出を争う天皇杯準決勝を全国放送・配信する。対戦カードは12月23日の準々決勝後に確定する。",
+    "liveReason": "準決勝（マッチNo.86）は柏レイソル対ガンバ大阪。元日決勝への進出を争う。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9294,10 +9328,20 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "No.83の勝者対No.84の勝者。準々決勝後に対戦カードを更新する。終了時刻は延長・PK戦を含まない目安。",
+    "internalNote": "終了時刻は延長・PK戦を含まない目安。",
     "sources": [
-      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037007/" },
-      { "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 日程・結果", "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/" }
+      {
+        "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 準決勝 放送・配信",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037007/"
+      },
+      {
+        "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 日程・結果",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/"
+      },
+      {
+        "title": "Ｊリーグ公式 天皇杯準々決勝結果・準決勝対戦カード",
+        "url": "https://www.jleague.jp/news/article/35671/"
+      }
     ]
   },
   {
@@ -9488,14 +9532,14 @@
   },
   {
     "id": "emperors-cup-2026-final",
-    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会 決勝",
+    "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会",
     "startAt": "2027-01-01T13:45:00+09:00",
     "endAt": "2027-01-01T15:55:00+09:00",
     "broadcast": "NHK総合・NHK-FMで13:30〜生放送、NHK ONE・らじる★らじるで同時配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・東京",
     "inPersonEvent": true,
-    "liveReason": "元日にサッカー日本一を決める決勝を全国生放送・同時配信する。",
+    "liveReason": "決勝。元日にサッカー日本一を決める決勝を全国生放送・同時配信する。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9505,7 +9549,10 @@
     "officialConfirmed": true,
     "internalNote": "対戦カードは12月27日の準決勝後に更新する。終了時刻は延長・PK戦を含まない目安。",
     "sources": [
-      {"title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 決勝 放送・配信", "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html"}
+      {
+        "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 決勝 放送・配信",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html"
+      }
     ]
   },
   {
@@ -9867,11 +9914,11 @@
     "broadcast": "フジテレビで12月24日深夜24:25〜26:25生放送",
     "category": "テレビ特番",
     "area": "全国",
-    "liveReason": "年に一度のクリスマス生放送。",
+    "liveReason": "2年ぶりに復活したクリスマス深夜の生放送。放送後も公開Xトレンドに上がった。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 3,
-    "buzz": 2,
+    "buzz": 3,
     "significance": 2,
     "officialConfirmed": true,
     "sources": [
@@ -9882,6 +9929,10 @@
       {
         "title": "WEBザテレビジョン 12月24日番組表",
         "url": "https://thetv.jp/program/selection/201/"
+      },
+      {
+        "title": "Twittrend 12月25日5時の日本のトレンド",
+        "url": "https://twittrend.jp/time/23424856"
       }
     ],
     "impactLevelOverride": "中"
@@ -9947,5 +9998,35 @@
       }
     ],
     "inPersonEvent": true
+  },
+  {
+    "id": "gurunai-gochi-final-20261224",
+    "title": "大型特番 ぐるナイ ゴチになります！最終戦",
+    "startAt": "2026-12-24T18:30:00+09:00",
+    "endAt": "2026-12-24T22:54:00+09:00",
+    "broadcast": "日本テレビ系18:30〜22:54放送",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "年間順位とメンバー交代が決まる最終戦。倉科カナと増田貴久の降板が発表され、放送後も関連語が公開Xトレンドに上がった。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 字幕・解説放送スケジュール",
+        "url": "https://www.ntv.co.jp/jimaku/index.html"
+      },
+      {
+        "title": "BS11 オリコンニュース ゴチ最終戦の結果",
+        "url": "https://www.bs11.jp/oricon-news/sp/entertainment/"
+      },
+      {
+        "title": "トレンドカレンダー 12月24日のXトレンド",
+        "url": "https://jp.trend-calendar.com/trend/2026-12-24.html"
+      }
+    ]
   }
 ]
