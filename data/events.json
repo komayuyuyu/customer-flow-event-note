@@ -15307,7 +15307,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "女子ショート・男子ショート。 日本一を決める全日本選手権の男女ショート。FODでは女子12:30、男子17:00から全競技をライブ配信する。",
+    "liveReason": "ショートプログラムは女子が中井亜美（81.18点）、男子が三浦佳生（104.37点）で首位。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15331,6 +15331,14 @@
       {
         "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール",
         "url": "https://www.fujitv.co.jp/sports/skate/timetable.html"
+      },
+      {
+        "title": "日本スケート連盟 女子ショート結果",
+        "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/SEG003.htm"
+      },
+      {
+        "title": "日本スケート連盟 男子ショート結果",
+        "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/SEG001.htm"
       }
     ],
     "impactScore": 24,
@@ -15423,15 +15431,91 @@
     ]
   },
   {
+    "id": "40made-movie-special-20261226",
+    "title": "ドラマ 『40までにしたい10のこと』映画化記念！新作ドラマ＆見どころ大公開SP",
+    "startAt": "2026-12-26T00:42:00+09:00",
+    "endAt": "2026-12-26T01:53:00+09:00",
+    "broadcast": "テレビ東京・テレビ大阪で12月25日深夜24:42〜25:53",
+    "category": "特番",
+    "area": "全国",
+    "liveReason": "風間俊介・庄司浩平出演の新作ドラマと劇場版のメイキングを放送。",
+    "nationalReach": 2,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "impactLevelOverride": "小",
+    "sources": [
+      {
+        "title": "テレビ東京 公式番組発表",
+        "url": "https://www.tv-tokyo.co.jp/information/202612/5958.html"
+      }
+    ],
+    "impactScore": 14,
+    "impactLevel": "小",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-26",
+        "start": "00:42",
+        "end": "01:53"
+      },
+      {
+        "label": "深夜視聴の翌日",
+        "date": "2026-12-26",
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "countdown-japan-2627-20261226",
+    "title": "音楽 COUNTDOWN JAPAN 26/27",
+    "startAt": "2026-12-26T12:00:00+09:00",
+    "endAt": "2026-12-26T20:40:00+09:00",
+    "broadcast": "",
+    "category": "音楽ライブ",
+    "area": "千葉・幕張メッセ",
+    "liveReason": "Reolが出演を取りやめ、SKRYUの出演が決定。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 0,
+    "buzz": 3,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "COUNTDOWN JAPAN 26/27 公式",
+        "url": "https://countdownjapan.jp/"
+      }
+    ],
+    "inPersonEvent": true,
+    "impactLevelOverride": "小",
+    "internalNote": "全国的な話題性がある現地公演。公式の当日生配信告知は確認できず、神戸の客足への影響は小と判定。",
+    "impactScore": 17,
+    "impactLevel": "小",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-26",
+        "start": "12:00",
+        "end": "20:40"
+      }
+    ]
+  },
+  {
     "id": "all-japan-figure-skating-2026-womens-free",
     "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
     "startAt": "2026-12-26T14:30:00+09:00",
     "endAt": "2026-12-26T21:00:00+09:00",
-    "broadcast": "FODプレミアム・CSフジテレビ14:30から、フジテレビ系18:30〜21:00、女子フリーはTVer19:06〜21:00。",
+    "broadcast": "リズムダンスは地上波18:30〜19:00（一部地域）、女子フリーはフジテレビ系19:00〜21:00。FODで全競技生配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "リズムダンス・ペアショート・女子フリー。フリー演技で日本一が決まる。",
+    "liveReason": "リズムダンス14:30、ペアショート16:00、女子フリー16:40。女子ショート首位は中井亜美。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15455,6 +15539,10 @@
       {
         "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール",
         "url": "https://www.fujitv.co.jp/sports/skate/timetable.html"
+      },
+      {
+        "title": "フジテレビ 放送・配信日程",
+        "url": "https://www.fujitv.co.jp/sports/skate/japan/index.html"
       }
     ],
     "impactScore": 24,
@@ -15462,15 +15550,53 @@
     "confidence": "高"
   },
   {
+    "id": "jra-nakayama-daishogai-2026",
+    "title": "競馬 第149回農林水産省賞典 中山大障害（J・GⅠ）",
+    "startAt": "2026-12-26T15:00:00+09:00",
+    "endAt": "2026-12-26T15:15:00+09:00",
+    "broadcast": "BSテレ東14:30〜16:00、JRA公式競馬中継",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "オジュウチョウサンの顕彰馬選定を記念。前回覇者エコロデュエルが障害GⅠ4連勝に挑む。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JRA 12月26日開催番組",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html"
+      },
+      {
+        "title": "BSテレ東 ウイニング競馬",
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/15032_202612261430.html"
+      }
+    ],
+    "internalNote": "表示終了は発走から15分で仮置き。",
+    "impactScore": 21,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-26",
+        "start": "15:00",
+        "end": "15:15"
+      }
+    ]
+  },
+  {
     "id": "jra-hopeful-stakes-2026",
     "title": "競馬 第43回ホープフルステークス（GⅠ）",
     "startAt": "2026-12-26T15:45:00+09:00",
     "endAt": "2026-12-26T16:05:00+09:00",
-    "broadcast": "テレビ・ラジオ・JRA公式競馬中継",
+    "broadcast": "BSテレ東14:30〜16:00、テレ東系15:00〜、JRA公式競馬中継",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "2歳中距離王者を決める年末の中央競馬GⅠ。",
+    "liveReason": "武豊騎手がオンユアマークスでJRA平地GⅠ全制覇に挑む。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15490,6 +15616,14 @@
       {
         "title": "JRA テレビ・ラジオ中継",
         "url": "https://www.jra.go.jp/tvradio/"
+      },
+      {
+        "title": "JRA 12月26日開催番組",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html"
+      },
+      {
+        "title": "BSテレ東 ウイニング競馬",
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/15032_202612261430.html"
       }
     ],
     "impactScore": 24,
@@ -15547,6 +15681,42 @@
     ]
   },
   {
+    "id": "countdown-japan-2627-20261227",
+    "title": "音楽 COUNTDOWN JAPAN 26/27",
+    "startAt": "2026-12-27T12:00:00+09:00",
+    "endAt": "2026-12-27T20:40:00+09:00",
+    "broadcast": "",
+    "category": "音楽ライブ",
+    "area": "千葉・幕張メッセ",
+    "liveReason": "東京スカパラダイスオーケストラのステージに幾田りら、こやまたくや・ありぼぼが出演。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 0,
+    "buzz": 3,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "COUNTDOWN JAPAN 26/27 公式",
+        "url": "https://countdownjapan.jp/"
+      }
+    ],
+    "inPersonEvent": true,
+    "impactLevelOverride": "小",
+    "internalNote": "全国的な話題性がある現地公演。公式の当日生配信告知は確認できず、神戸の客足への影響は小と判定。",
+    "impactScore": 17,
+    "impactLevel": "小",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-27",
+        "start": "12:00",
+        "end": "20:40"
+      }
+    ]
+  },
+  {
     "id": "emperors-cup-2026-semifinal-86",
     "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会",
     "startAt": "2026-12-27T13:10:00+09:00",
@@ -15555,7 +15725,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・埼玉",
     "inPersonEvent": true,
-    "liveReason": "準決勝（マッチNo.86）は柏レイソル対ガンバ大阪。元日決勝への進出を争う。",
+    "liveReason": "準決勝 柏レイソル対ガンバ大阪。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15576,6 +15746,10 @@
       {
         "title": "Ｊリーグ公式 天皇杯準々決勝結果・準決勝対戦カード",
         "url": "https://www.jleague.jp/news/article/35671/"
+      },
+      {
+        "title": "JFA 公式トーナメント表",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/Tournament.pdf"
       }
     ],
     "impactScore": 24,
@@ -15595,11 +15769,11 @@
     "title": "フィギュアスケート 第95回全日本フィギュアスケート選手権大会",
     "startAt": "2026-12-27T14:15:00+09:00",
     "endAt": "2026-12-27T21:00:00+09:00",
-    "broadcast": "FODプレミアム・CSフジテレビ14:15から、フジテレビ系19:00〜21:00、TVer19:08〜21:00。",
+    "broadcast": "フリーダンス・男子フリーはフジテレビ系とTVerで19:00〜21:00。FODで全競技生配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "フリーダンス・ペアフリー・男子フリー。フリー演技で日本一が決まる。",
+    "liveReason": "フリーダンス14:15、ペアフリー15:50、男子フリー16:45。男子ショート首位は三浦佳生。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15623,6 +15797,10 @@
       {
         "title": "フジテレビ 全日本フィギュアスケート選手権2026 放送・配信スケジュール",
         "url": "https://www.fujitv.co.jp/sports/skate/timetable.html"
+      },
+      {
+        "title": "フジテレビ 放送・配信日程",
+        "url": "https://www.fujitv.co.jp/sports/skate/japan/index.html"
       }
     ],
     "impactScore": 24,
@@ -15638,7 +15816,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "準決勝（マッチNo.85）は鹿島アントラーズ対横浜FC。元日決勝への進出を争う。",
+    "liveReason": "準決勝 鹿島アントラーズ対横浜F・マリノス。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15659,6 +15837,10 @@
       {
         "title": "Ｊリーグ公式 天皇杯準々決勝結果・準決勝対戦カード",
         "url": "https://www.jleague.jp/news/article/35671/"
+      },
+      {
+        "title": "JFA 公式トーナメント表",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/Tournament.pdf"
       }
     ],
     "impactScore": 24,
@@ -15678,11 +15860,11 @@
     "title": "競馬 第71回有馬記念（GⅠ）",
     "startAt": "2026-12-27T15:40:00+09:00",
     "endAt": "2026-12-27T16:00:00+09:00",
-    "broadcast": "テレビ・ラジオ・JRA公式競馬中継",
+    "broadcast": "フジテレビ系14:40〜、NHK総合15:00〜、JRA公式で無料中継",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "ファン投票で選ばれた有力馬が集う中央競馬の年末グランプリ。",
+    "liveReason": "レガレイラの引退レース。フランスのゴリアットは外国調教馬として初の出走。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15702,6 +15884,10 @@
       {
         "title": "JRA テレビ・ラジオ中継",
         "url": "https://www.jra.go.jp/tvradio/"
+      },
+      {
+        "title": "BSフジ 有馬記念中継",
+        "url": "https://www.bsfuji.tv/bssuperkeiba/pub/index.html"
       }
     ],
     "impactScore": 24,
@@ -15713,6 +15899,118 @@
         "date": "2026-12-27",
         "start": "15:40",
         "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "winter-cup-2026-womens-final",
+    "title": "バスケットボール SoftBank ウインターカップ2026 令和8年度 第79回全国高等学校バスケットボール選手権大会",
+    "startAt": "2026-12-28T12:00:00+09:00",
+    "endAt": "2026-12-28T14:00:00+09:00",
+    "broadcast": "BS朝日12:00〜14:00生放送、バスケットLIVEで生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "女子決勝。ハーフタイムにRIIZEが大会公式応援ソングを披露。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "BS朝日 女子決勝の放送案内",
+        "url": "https://www.bs-asahi.co.jp/wintercup2026/"
+      },
+      {
+        "title": "SM ENTERTAINMENT JAPAN 出演案内",
+        "url": "https://smej.co.jp/topics/?p=1584"
+      }
+    ],
+    "impactScore": 20,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-28",
+        "start": "12:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "highschool-soccer-2026-opening",
+    "title": "サッカー 第105回全国高校サッカー選手権大会",
+    "startAt": "2026-12-28T14:30:00+09:00",
+    "endAt": "2026-12-28T16:15:00+09:00",
+    "broadcast": "TVer・SPORTS BULLで無料生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "開幕戦は堀越（東京B）対三重。会場はMUFGスタジアム（国立競技場）。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 公式トーナメント表",
+        "url": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result.pdf"
+      },
+      {
+        "title": "日本テレビ 無料ライブ配信案内",
+        "url": "https://www.ntv.co.jp/soc/105/news/6ug8h9ndplpu6ytb.html"
+      }
+    ],
+    "internalNote": "終了時刻は試合進行により変動。",
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-28",
+        "start": "14:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "medalists-on-ice-2026",
+    "title": "フィギュアスケート オールジャパン メダリスト・オン・アイス2026",
+    "startAt": "2026-12-28T15:00:00+09:00",
+    "endAt": "2026-12-28T17:45:00+09:00",
+    "broadcast": "FOD・フジテレビTWOで15:00から生中継、BSフジ16:00〜18:00",
+    "category": "スポーツ中継",
+    "area": "大阪・東和薬品RACTABドーム",
+    "liveReason": "全日本選手権などの上位選手が出演するエキシビション。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "主催者 開催概要",
+        "url": "https://onice.jp/overview.html"
+      },
+      {
+        "title": "BSフジ 放送案内",
+        "url": "https://www.bsfuji.tv/medalistonice2026/pub/index.html"
+      }
+    ],
+    "impactScore": 16,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-28",
+        "start": "15:00",
+        "end": "17:45"
       }
     ]
   },
