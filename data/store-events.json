@@ -873,7 +873,7 @@
     "startAt": "2027-01-10T09:30:00+09:00",
     "endAt": "2027-01-10T21:00:00+09:00",
     "impactLevel": "中",
-    "confidence": "中",
+    "confidence": "高",
     "category": "館イベント",
     "area": "勤務先館内",
     "displayOrder": 10,
@@ -888,9 +888,74 @@
     ],
     "sources": [
       {
-        "title": "2026年末年始の店舗連絡画像（2026-11-16共有）"
+        "title": "マリンピア神戸 公式の年末年始営業時間表",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/information/3395322/image1_1.jpg"
+      },
+      {
+        "title": "マリンピア神戸 営業時間・休館日",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
       }
     ],
-    "internalNote": "共有画像に基づく仮登録。営業時間の対象範囲と時刻は館公式発表およびシフト発行後に再確認する。"
+    "internalNote": "既存仮登録を公式の年末年始営業時間表で照合し、ショップ9:30〜21:00を確認。"
+  },
+  {
+    "id": "store-closure-20270201",
+    "title": "休館日（2/1）",
+    "startAt": "2027-02-01T00:00:00+09:00",
+    "endAt": "2027-02-01T23:59:00+09:00",
+    "impactLevel": "大",
+    "confidence": "高",
+    "category": "館イベント",
+    "area": "勤務先館内",
+    "displayOrder": 10,
+    "liveReason": "ショップは終日休業。",
+    "predictedWindows": [
+      {
+        "label": "終日休館",
+        "date": "2027-02-01",
+        "start": "00:00",
+        "end": "23:59"
+      }
+    ],
+    "sources": [
+      {
+        "title": "マリンピア神戸 公式の年末年始営業時間表",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/information/3395322/image1_1.jpg"
+      },
+      {
+        "title": "マリンピア神戸 営業時間・休館日",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
+      }
+    ]
+  },
+  {
+    "id": "store-closure-20270202",
+    "title": "休館日（2/2）",
+    "startAt": "2027-02-02T00:00:00+09:00",
+    "endAt": "2027-02-02T23:59:00+09:00",
+    "impactLevel": "大",
+    "confidence": "高",
+    "category": "館イベント",
+    "area": "勤務先館内",
+    "displayOrder": 10,
+    "liveReason": "ショップは終日休業。",
+    "predictedWindows": [
+      {
+        "label": "終日休館",
+        "date": "2027-02-02",
+        "start": "00:00",
+        "end": "23:59"
+      }
+    ],
+    "sources": [
+      {
+        "title": "マリンピア神戸 公式の年末年始営業時間表",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/information/3395322/image1_1.jpg"
+      },
+      {
+        "title": "マリンピア神戸 営業時間・休館日",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
+      }
+    ]
   }
 ]
