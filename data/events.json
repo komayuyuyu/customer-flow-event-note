@@ -15515,7 +15515,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "リズムダンス14:30、ペアショート16:00、女子フリー16:40。女子ショート首位は中井亜美。",
+    "liveReason": "女子は中井亜美が230.29点で初優勝。2位は住吉りをん、3位は島田麻央。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15543,6 +15543,10 @@
       {
         "title": "フジテレビ 放送・配信日程",
         "url": "https://www.fujitv.co.jp/sports/skate/japan/index.html"
+      },
+      {
+        "title": "フジテレビ 女子表彰式",
+        "url": "https://www.youtube.com/watch?v=Kse8R2PfwVM"
       }
     ],
     "impactScore": 24,
@@ -15552,12 +15556,12 @@
   {
     "id": "jra-nakayama-daishogai-2026",
     "title": "競馬 第149回農林水産省賞典 中山大障害（J・GⅠ）",
-    "startAt": "2026-12-26T15:00:00+09:00",
+    "startAt": "2026-12-26T15:01:00+09:00",
     "endAt": "2026-12-26T15:15:00+09:00",
     "broadcast": "BSテレ東14:30〜16:00、JRA公式競馬中継",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "オジュウチョウサンの顕彰馬選定を記念。前回覇者エコロデュエルが障害GⅠ4連勝に挑む。",
+    "liveReason": "15:01発走。スマイルスルーが優勝し、2着コレクテイニアに3馬身半差。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15572,9 +15576,13 @@
       {
         "title": "BSテレ東 ウイニング競馬",
         "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/15032_202612261430.html"
+      },
+      {
+        "title": "JRA 中山大障害の公式結果",
+        "url": "https://jra.jp/datafile/seiseki/g1/daishogai/result/daishogai2026.html"
       }
     ],
-    "internalNote": "表示終了は発走から15分で仮置き。",
+    "internalNote": "終了時刻は表示上の目安。",
     "impactScore": 21,
     "impactLevel": "大",
     "confidence": "高",
@@ -15582,7 +15590,7 @@
       {
         "label": "リアルタイム視聴",
         "date": "2026-12-26",
-        "start": "15:00",
+        "start": "15:01",
         "end": "15:15"
       }
     ]
@@ -15596,7 +15604,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "武豊騎手がオンユアマークスでJRA平地GⅠ全制覇に挑む。",
+    "liveReason": "スタースポットが無傷の3連勝でGⅠ初制覇。2着アゴルディーノ、3着オンユアマークス。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15624,6 +15632,10 @@
       {
         "title": "BSテレ東 ウイニング競馬",
         "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/15032_202612261430.html"
+      },
+      {
+        "title": "JRA 公式レース結果",
+        "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605071120261226%2F5F"
       }
     ],
     "impactScore": 24,
@@ -15681,6 +15693,127 @@
     ]
   },
   {
+    "id": "jaa-anta-marathon-20261227",
+    "title": "ドラマ 「じゃあ、あんたが作ってみろよ」一挙放送！そばもいいけど筑前煮もいいよSP",
+    "startAt": "2026-12-27T02:37:00+09:00",
+    "endAt": "2026-12-27T06:45:00+09:00",
+    "broadcast": "TBS 2:37〜3:50・4:00〜6:45",
+    "category": "テレビ特番",
+    "area": "TBS放送地域",
+    "inPersonEvent": false,
+    "liveReason": "夏帆・竹内涼真主演の年末一挙放送。",
+    "nationalReach": 1,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 一挙放送",
+        "url": "https://www.tbs.co.jp/tv/20261226_CB5B.html"
+      },
+      {
+        "title": "TBS 番組表",
+        "url": "https://www.tbs.co.jp/tv/index.html"
+      }
+    ],
+    "impactScore": 12,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-27",
+        "start": "02:37",
+        "end": "06:45"
+      },
+      {
+        "label": "深夜視聴の翌日",
+        "date": "2026-12-27",
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "houdou-no-hi-2026",
+    "title": "報道 TBS 報道の日2026",
+    "startAt": "2026-12-27T09:54:00+09:00",
+    "endAt": "2026-12-27T16:30:00+09:00",
+    "broadcast": "TBS系9:54〜16:30生放送",
+    "category": "テレビ特番",
+    "area": "全国",
+    "inPersonEvent": false,
+    "liveReason": "2026年の重大ニュースを振り返る年末特番。",
+    "nationalReach": 3,
+    "liveUrgency": 1,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 報道の日",
+        "url": "https://www.tbs.co.jp/houdounohi/"
+      }
+    ],
+    "impactScore": 18,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-27",
+        "start": "09:54",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "highschool-womens-soccer-2026-round2",
+    "title": "サッカー 第35回全日本高等学校女子サッカー選手権大会",
+    "startAt": "2026-12-27T11:00:00+09:00",
+    "endAt": "2026-12-27T16:00:00+09:00",
+    "broadcast": "TBSスポーツ公式YouTubeで一部試合をライブ配信",
+    "category": "スポーツ現地イベント",
+    "area": "兵庫",
+    "inPersonEvent": true,
+    "liveReason": "2回戦。神戸弘陵学園は11:00から三木総合防災公園で星槎国際湘南と対戦。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 1,
+    "buzz": 1,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 公式組み合わせ・試合時刻",
+        "url": "https://www.jfa.jp/match/highschool_womens_2026/schedule_result/pdf/Tournament.pdf"
+      },
+      {
+        "title": "JFA 放送・ライブ配信",
+        "url": "https://www.jfa.jp/match/highschool_womens_2026/tv.html"
+      },
+      {
+        "title": "JFA 神戸弘陵学園の試合情報",
+        "url": "https://www.jfa.jp/match/highschool_womens_2026/match_page/m28.html"
+      }
+    ],
+    "internalNote": "終了時刻は最後の試合開始時刻を基にした目安。",
+    "impactScore": 12,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-27",
+        "start": "11:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
     "id": "countdown-japan-2627-20261227",
     "title": "音楽 COUNTDOWN JAPAN 26/27",
     "startAt": "2026-12-27T12:00:00+09:00",
@@ -15713,6 +15846,45 @@
         "date": "2026-12-27",
         "start": "12:00",
         "end": "20:40"
+      }
+    ]
+  },
+  {
+    "id": "highschool-rugby-2026-opening",
+    "title": "ラグビー 第106回全国高等学校ラグビーフットボール大会",
+    "startAt": "2026-12-27T12:00:00+09:00",
+    "endAt": "2026-12-27T16:00:00+09:00",
+    "broadcast": "J SPORTS生中継、HANAZONO LIVEで無料生配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "inPersonEvent": true,
+    "liveReason": "花園開幕。1回戦9試合を開催。U18女子15人制は11:00開始。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本ラグビーフットボール協会 試合日程",
+        "url": "https://en.rugby-japan.jp/schedule/convention/9059/"
+      },
+      {
+        "title": "MBS HANAZONO LIVE",
+        "url": "https://www.mbs.jp/rugby/"
+      }
+    ],
+    "internalNote": "終了時刻は最後の試合開始時刻を基にした目安。",
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-27",
+        "start": "12:00",
+        "end": "16:00"
       }
     ]
   },
@@ -15773,7 +15945,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "フリーダンス14:15、ペアフリー15:50、男子フリー16:45。男子ショート首位は三浦佳生。",
+    "liveReason": "フリーダンス14:15、ペアフリー15:50、男子フリー16:45。ショート首位の三浦佳生は20:43頃に最終滑走予定。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15801,6 +15973,10 @@
       {
         "title": "フジテレビ 放送・配信日程",
         "url": "https://www.fujitv.co.jp/sports/skate/japan/index.html"
+      },
+      {
+        "title": "TVer フリーダンス・男子フリー",
+        "url": "https://tver.jp/live/simul/le6j5a9ymd"
       }
     ],
     "impactScore": 24,
@@ -15899,6 +16075,45 @@
         "date": "2026-12-27",
         "start": "15:40",
         "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "highschool-rugby-2026-round1-day2",
+    "title": "ラグビー 第106回全国高等学校ラグビーフットボール大会",
+    "startAt": "2026-12-28T09:30:00+09:00",
+    "endAt": "2026-12-28T15:00:00+09:00",
+    "broadcast": "J SPORTS生中継、HANAZONO LIVEで無料生配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "inPersonEvent": true,
+    "liveReason": "花園1回戦の残り10試合。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本ラグビーフットボール協会 試合日程",
+        "url": "https://en.rugby-japan.jp/schedule/convention/9059/"
+      },
+      {
+        "title": "MBS HANAZONO LIVE",
+        "url": "https://www.mbs.jp/rugby/"
+      }
+    ],
+    "internalNote": "終了時刻は最後の試合開始時刻を基にした目安。",
+    "impactScore": 16,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-28",
+        "start": "09:30",
+        "end": "15:00"
       }
     ]
   },
@@ -16011,6 +16226,87 @@
         "date": "2026-12-28",
         "start": "15:00",
         "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "highschool-womens-soccer-2026-round3",
+    "title": "サッカー 第35回全日本高等学校女子サッカー選手権大会",
+    "startAt": "2026-12-29T11:00:00+09:00",
+    "endAt": "2026-12-29T16:00:00+09:00",
+    "broadcast": "TBSスポーツ公式YouTubeで一部試合をライブ配信",
+    "category": "スポーツ現地イベント",
+    "area": "兵庫",
+    "inPersonEvent": true,
+    "liveReason": "3回戦。三木総合防災公園の4会場で開催。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 1,
+    "buzz": 1,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 公式組み合わせ・試合時刻",
+        "url": "https://www.jfa.jp/match/highschool_womens_2026/schedule_result/pdf/Tournament.pdf"
+      },
+      {
+        "title": "JFA 放送・ライブ配信",
+        "url": "https://www.jfa.jp/match/highschool_womens_2026/tv.html"
+      }
+    ],
+    "internalNote": "終了時刻は最後の試合開始時刻を基にした目安。",
+    "impactScore": 12,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-29",
+        "start": "11:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "winter-cup-2026-mens-final",
+    "title": "バスケットボール SoftBank ウインターカップ2026 令和8年度 第79回全国高等学校バスケットボール選手権大会",
+    "startAt": "2026-12-29T13:00:00+09:00",
+    "endAt": "2026-12-29T14:55:00+09:00",
+    "broadcast": "テレビ朝日系13:00〜14:55生放送、バスケットLIVEで生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "inPersonEvent": false,
+    "liveReason": "男子決勝。ハーフタイムにRIIZEが大会公式応援ソングを披露。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "テレビ朝日 ウインターカップ",
+        "url": "https://www.tv-asahi.co.jp/basketball/wintercup/2026/"
+      },
+      {
+        "title": "Gガイド 男子決勝の番組表",
+        "url": "https://bangumi.org/tv_events/seasons?season_id=1022079"
+      },
+      {
+        "title": "SM ENTERTAINMENT JAPAN 出演案内",
+        "url": "https://smej.co.jp/topics/?p=1584"
+      }
+    ],
+    "impactScore": 23,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "13:00",
+        "end": "14:55"
       }
     ]
   },
