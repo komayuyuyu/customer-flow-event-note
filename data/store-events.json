@@ -700,7 +700,7 @@
     "timeUnknown": true,
     "showEachDay": true,
     "impactLevel": "中",
-    "confidence": "中",
+    "confidence": "高",
     "category": "館イベント",
     "area": "勤務先館内",
     "predictedWindows": [
@@ -713,9 +713,12 @@
     "sources": [
       {
         "title": "2026年末年始の店舗連絡画像（2026-11-16共有）"
+      },
+      {
+        "title": "2027年1月勤務カレンダー"
       }
     ],
-    "internalNote": "共有画像に基づく仮登録。シフト発行後に期間・内容を再確認する。"
+    "internalNote": "年末年始の仮登録のうち、1月1日〜3日を1月勤務カレンダーで確認。12月26日からの開催期間を維持。"
   },
   {
     "id": "store-noritoku-20270109",
@@ -725,7 +728,7 @@
     "timeUnknown": true,
     "showEachDay": true,
     "impactLevel": "中",
-    "confidence": "中",
+    "confidence": "高",
     "category": "館イベント",
     "area": "勤務先館内",
     "predictedWindows": [
@@ -738,9 +741,12 @@
     "sources": [
       {
         "title": "2026年末年始の店舗連絡画像（2026-11-16共有）"
+      },
+      {
+        "title": "2027年1月勤務カレンダー"
       }
     ],
-    "internalNote": "共有画像に基づく仮登録。シフト発行後に期間・内容を再確認する。"
+    "internalNote": "店舗連絡画像で仮登録した日程と内容を1月勤務カレンダーで確認済み。"
   },
   {
     "id": "store-point-up-20270109",
@@ -750,7 +756,7 @@
     "timeUnknown": true,
     "showEachDay": true,
     "impactLevel": "中",
-    "confidence": "中",
+    "confidence": "高",
     "category": "館イベント",
     "area": "勤務先館内",
     "predictedWindows": [
@@ -763,9 +769,12 @@
     "sources": [
       {
         "title": "2026年末年始の店舗連絡画像（2026-11-16共有）"
+      },
+      {
+        "title": "2027年1月勤務カレンダー"
       }
     ],
-    "internalNote": "共有画像に基づく仮登録。シフト発行後に期間・内容を再確認する。"
+    "internalNote": "店舗連絡画像で仮登録した日程と内容を1月勤務カレンダーで確認済み。"
   },
   {
     "id": "store-point-up-20270116",
@@ -775,7 +784,7 @@
     "timeUnknown": true,
     "showEachDay": true,
     "impactLevel": "中",
-    "confidence": "中",
+    "confidence": "高",
     "category": "館イベント",
     "area": "勤務先館内",
     "predictedWindows": [
@@ -788,9 +797,12 @@
     "sources": [
       {
         "title": "2026年末年始の店舗連絡画像（2026-11-16共有）"
+      },
+      {
+        "title": "2027年1月勤務カレンダー"
       }
     ],
-    "internalNote": "共有画像に基づく仮登録。シフト発行後に期間・内容を再確認する。"
+    "internalNote": "店舗連絡画像で仮登録した日程と内容を1月勤務カレンダーで確認済み。"
   },
   {
     "id": "store-special-hours-20261231",
@@ -862,6 +874,9 @@
       {
         "title": "三井アウトレットパーク マリンピア神戸 営業時間・休館日",
         "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
+      },
+      {
+        "title": "2027年1月勤務カレンダー"
       }
     ],
     "internalNote": "既存仮登録を館公式の年末年始特別営業時間画像で確認。1月1日〜3日のショップ9:30〜20:00と通常ショップ営業時間10:00〜20:00との差分のみ掲載。",
@@ -894,6 +909,9 @@
       {
         "title": "マリンピア神戸 営業時間・休館日",
         "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
+      },
+      {
+        "title": "2027年1月勤務カレンダー"
       }
     ],
     "internalNote": "既存仮登録を公式の年末年始営業時間表で照合し、ショップ9:30〜21:00を確認。"
@@ -955,6 +973,100 @@
       {
         "title": "マリンピア神戸 営業時間・休館日",
         "url": "https://mitsui-shopping-park.com/mop/kobe/hour/"
+      }
+    ]
+  },
+  {
+    "id": "store-super-outlet-sale-20270101",
+    "title": "館 SUPER OUTLET SALE",
+    "startAt": "2027-01-01T00:00:00+09:00",
+    "endAt": "2027-01-17T23:59:00+09:00",
+    "timeUnknown": true,
+    "showEachDay": true,
+    "impactLevel": "大",
+    "confidence": "高",
+    "category": "館イベント",
+    "area": "勤務先館内",
+    "predictedWindows": [
+      {
+        "label": "実施期間",
+        "date": "2027-01-01",
+        "timeUnknown": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "2027年1月勤務カレンダー"
+      }
+    ]
+  },
+  {
+    "id": "store-price-change-20270107",
+    "title": "売価変更作業",
+    "startAt": "2027-01-07T00:00:00+09:00",
+    "endAt": "2027-01-07T23:59:00+09:00",
+    "timeUnknown": true,
+    "impactLevel": "小",
+    "confidence": "高",
+    "category": "店内作業",
+    "area": "勤務先ショップ",
+    "predictedWindows": [
+      {
+        "label": "実施日",
+        "date": "2027-01-07",
+        "timeUnknown": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "2027年1月勤務カレンダー"
+      }
+    ]
+  },
+  {
+    "id": "store-price-change-20270108",
+    "title": "売価変更作業",
+    "startAt": "2027-01-08T00:00:00+09:00",
+    "endAt": "2027-01-08T23:59:00+09:00",
+    "timeUnknown": true,
+    "impactLevel": "小",
+    "confidence": "高",
+    "category": "店内作業",
+    "area": "勤務先ショップ",
+    "predictedWindows": [
+      {
+        "label": "実施日",
+        "date": "2027-01-08",
+        "timeUnknown": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "2027年1月勤務カレンダー"
+      }
+    ]
+  },
+  {
+    "id": "store-inventory-20270131",
+    "title": "決算棚卸",
+    "startAt": "2027-01-31T00:00:00+09:00",
+    "endAt": "2027-01-31T23:59:00+09:00",
+    "timeUnknown": true,
+    "impactLevel": "小",
+    "confidence": "高",
+    "category": "店頭運営",
+    "area": "勤務先ショップ",
+    "recordLink": false,
+    "predictedWindows": [
+      {
+        "label": "実施日",
+        "date": "2027-01-31",
+        "timeUnknown": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "2027年1月勤務カレンダー"
       }
     ]
   }

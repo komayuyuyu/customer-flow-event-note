@@ -520,10 +520,21 @@ class StaticContractTest(unittest.TestCase):
         self.assertEqual(by_title["MORE PRICE DOWN 打ち出し"]["endAt"][:10], "2026-07-12")
         self.assertEqual(by_id["store-orcival-feature-20260717"]["startAt"][:10], "2026-07-17")
         self.assertEqual(by_id["store-orcival-feature-20260717"]["endAt"][:10], "2026-07-26")
-        self.assertEqual(by_title["館 SUPER OUTLET SALE"]["startAt"][:10], "2026-07-17")
-        self.assertEqual(by_title["館 SUPER OUTLET SALE"]["endAt"][:10], "2026-08-16")
-        self.assertTrue(by_title["館 SUPER OUTLET SALE"]["showEachDay"])
-        self.assertNotIn("trafficReason", by_title["館 SUPER OUTLET SALE"])
+        for start, end in (("2026-07-17", "2026-08-16"), ("2027-01-01", "2027-01-17")):
+            sale = by_id["store-super-outlet-sale-" + start.replace("-", "")]
+            self.assertEqual(sale["title"], "館 SUPER OUTLET SALE")
+            self.assertEqual(sale["startAt"][:10], start)
+            self.assertEqual(sale["endAt"][:10], end)
+            self.assertTrue(sale["showEachDay"])
+            self.assertNotIn("trafficReason", sale)
+        for day in ("07", "08"):
+            task = by_id["store-price-change-202701" + day]
+            self.assertEqual(task["title"], "売価変更作業")
+            self.assertEqual(task["startAt"][:10], "2027-01-" + day)
+            self.assertEqual(task["endAt"][:10], "2027-01-" + day)
+        inventory = by_id["store-inventory-20270131"]
+        self.assertEqual(inventory["startAt"][:10], "2027-01-31")
+        self.assertIs(inventory["recordLink"], False)
         self.assertEqual(by_title["営業時間延長"]["startAt"][:10], "2026-07-19")
         self.assertEqual(by_title["棚卸"].get("recordLink"), False)
         self.assertEqual(by_title["eunoia 打ち出し"]["startAt"][:10], "2026-09-04")
