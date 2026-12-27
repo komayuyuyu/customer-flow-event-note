@@ -16229,10 +16229,10 @@
     "title": "フィギュアスケート オールジャパン メダリスト・オン・アイス2026",
     "startAt": "2026-12-28T15:00:00+09:00",
     "endAt": "2026-12-28T17:45:00+09:00",
-    "broadcast": "FOD・フジテレビTWOで15:00から生中継、BSフジ16:00〜18:00",
+    "broadcast": "FOD・フジテレビTWOで15:00〜18:00、BSフジで16:00〜18:00生中継",
     "category": "スポーツ中継",
     "area": "大阪・東和薬品RACTABドーム",
-    "liveReason": "全日本選手権などの上位選手が出演するエキシビション。",
+    "liveReason": "全日本選手権優勝の三浦佳生、中井亜美、紀平梨花・西山真瑚組らが出演。",
     "nationalReach": 2,
     "liveUrgency": 2,
     "accessibility": 2,
@@ -16247,6 +16247,10 @@
       {
         "title": "BSフジ 放送案内",
         "url": "https://www.bsfuji.tv/medalistonice2026/pub/index.html"
+      },
+      {
+        "title": "公演公式 出演者・放送配信",
+        "url": "https://www.onice.jp/overview.html"
       }
     ],
     "impactScore": 16,
@@ -16703,6 +16707,50 @@
         "date": "2026-12-30",
         "start": "10:00",
         "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "highschool-rugby-2026-round2",
+    "title": "ラグビー 第106回全国高等学校ラグビーフットボール大会",
+    "startAt": "2026-12-30T09:30:00+09:00",
+    "endAt": "2026-12-30T16:00:00+09:00",
+    "broadcast": "J SPORTSで生中継、HANAZONO LIVEで全試合無料生配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "inPersonEvent": true,
+    "liveReason": "花園の2回戦。東福岡、桐蔭学園、大阪桐蔭などのシード校が登場。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "impactLevelOverride": "中",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "関西ラグビーフットボール協会 日程",
+        "url": "https://rugby-kansai.or.jp/106koukou/"
+      },
+      {
+        "title": "日本ラグビーフットボール協会 放送配信案内",
+        "url": "https://www.rugby-japan.jp/news/54349"
+      },
+      {
+        "title": "J SPORTS 放送配信日程",
+        "url": "https://www.jsports.co.jp/rugby/allhighschool/schedule/"
+      }
+    ],
+    "internalNote": "終了時刻は試合進行により変動。",
+    "impactScore": 17,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-30",
+        "start": "09:30",
+        "end": "16:00"
       }
     ]
   },
