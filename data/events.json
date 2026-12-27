@@ -15897,7 +15897,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・埼玉",
     "inPersonEvent": true,
-    "liveReason": "準決勝 柏レイソル対ガンバ大阪。",
+    "liveReason": "ガンバ大阪が柏レイソルに3対1で勝利し、決勝進出。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15922,6 +15922,10 @@
       {
         "title": "JFA 公式トーナメント表",
         "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/Tournament.pdf"
+      },
+      {
+        "title": "JFA 準決勝 公式記録",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m86.pdf"
       }
     ],
     "impactScore": 24,
@@ -15945,7 +15949,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
     "inPersonEvent": true,
-    "liveReason": "フリーダンス14:15、ペアフリー15:50、男子フリー16:45。ショート首位の三浦佳生は20:43頃に最終滑走予定。",
+    "liveReason": "男子は三浦佳生が294.39点で優勝。アイスダンスは紀平梨花・西山真瑚組が172.59点で優勝。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -15977,6 +15981,14 @@
       {
         "title": "TVer フリーダンス・男子フリー",
         "url": "https://tver.jp/live/simul/le6j5a9ymd"
+      },
+      {
+        "title": "日本スケート連盟 男子最終結果",
+        "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/CAT001RS.htm"
+      },
+      {
+        "title": "日本スケート連盟 アイスダンス最終結果",
+        "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/CAT004RS.htm"
       }
     ],
     "impactScore": 24,
@@ -15986,13 +15998,13 @@
   {
     "id": "emperors-cup-2026-semifinal-85",
     "title": "サッカー 天皇杯 JFA 第106回全日本サッカー選手権大会",
-    "startAt": "2026-12-27T15:05:00+09:00",
+    "startAt": "2026-12-27T15:07:00+09:00",
     "endAt": "2026-12-27T17:15:00+09:00",
     "broadcast": "NHK Eテレ15:00〜、NHK ONEで同時・見逃し配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "準決勝 鹿島アントラーズ対横浜F・マリノス。",
+    "liveReason": "鹿島アントラーズが横浜FCに1対0で勝利し、決勝進出。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -16017,6 +16029,14 @@
       {
         "title": "JFA 公式トーナメント表",
         "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/Tournament.pdf"
+      },
+      {
+        "title": "JFA 準決勝 試合情報",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/match_page/m85.html"
+      },
+      {
+        "title": "JFA 準決勝 公式記録",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m85.pdf"
       }
     ],
     "impactScore": 24,
@@ -16026,7 +16046,7 @@
       {
         "label": "イベント開催中",
         "date": "2026-12-27",
-        "start": "15:05",
+        "start": "15:07",
         "end": "17:15"
       }
     ]
@@ -16040,7 +16060,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・千葉",
     "inPersonEvent": true,
-    "liveReason": "レガレイラの引退レース。フランスのゴリアットは外国調教馬として初の出走。",
+    "liveReason": "クロワデュノールが優勝。2着バステール、3着ダノンデサイル。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -16064,6 +16084,10 @@
       {
         "title": "BSフジ 有馬記念中継",
         "url": "https://www.bsfuji.tv/bssuperkeiba/pub/index.html"
+      },
+      {
+        "title": "JRA 第71回有馬記念 結果",
+        "url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html"
       }
     ],
     "impactScore": 24,
@@ -16122,10 +16146,10 @@
     "title": "バスケットボール SoftBank ウインターカップ2026 令和8年度 第79回全国高等学校バスケットボール選手権大会",
     "startAt": "2026-12-28T12:00:00+09:00",
     "endAt": "2026-12-28T14:00:00+09:00",
-    "broadcast": "BS朝日12:00〜14:00生放送、バスケットLIVEで生配信",
+    "broadcast": "BS朝日12:00〜14:00生放送、バスケットLIVE・J SPORTSオンデマンドで生配信",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "女子決勝。ハーフタイムにRIIZEが大会公式応援ソングを披露。",
+    "liveReason": "女子決勝は桜花学園（愛知）対東海大学付属福岡（福岡）。ハーフタイムにRIIZEが大会公式応援ソングを披露。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -16140,6 +16164,10 @@
       {
         "title": "SM ENTERTAINMENT JAPAN 出演案内",
         "url": "https://smej.co.jp/topics/?p=1584"
+      },
+      {
+        "title": "J SPORTS 女子試合日程・結果",
+        "url": "https://www.jsports.co.jp/basketball/wintercup/women_schedule/"
       }
     ],
     "impactScore": 20,
@@ -16159,7 +16187,7 @@
     "title": "サッカー 第105回全国高校サッカー選手権大会",
     "startAt": "2026-12-28T14:30:00+09:00",
     "endAt": "2026-12-28T16:15:00+09:00",
-    "broadcast": "TVer・SPORTS BULLで無料生配信",
+    "broadcast": "日本テレビ系列で14:30〜16:20、TVer・SPORTS BULLで無料生配信",
     "category": "スポーツ中継",
     "area": "全国",
     "liveReason": "開幕戦は堀越（東京B）対三重。会場はMUFGスタジアム（国立競技場）。",
@@ -16177,6 +16205,10 @@
       {
         "title": "日本テレビ 無料ライブ配信案内",
         "url": "https://www.ntv.co.jp/soc/105/news/6ug8h9ndplpu6ytb.html"
+      },
+      {
+        "title": "日本テレビ 放送スケジュール",
+        "url": "https://www.ntv.co.jp/jimaku/?161215="
       }
     ],
     "internalNote": "終了時刻は試合進行により変動。",
@@ -16230,14 +16262,54 @@
     ]
   },
   {
+    "id": "illuminight-expo-winter-20261228",
+    "title": "イルミネーション イルミナイト万博〜2026 WINTER〜",
+    "startAt": "2026-12-28T17:00:00+09:00",
+    "endAt": "2026-12-28T21:00:00+09:00",
+    "broadcast": "",
+    "category": "イルミネーション",
+    "area": "大阪",
+    "liveReason": "",
+    "nationalReach": 1,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "万博記念公園 開催案内",
+        "url": "https://www.expo70-park.jp/event/78001/"
+      },
+      {
+        "title": "レッドクリフ ドローンショー時間変更案内",
+        "url": "https://illuminight-expo.redcliff-inc.co.jp/"
+      }
+    ],
+    "inPersonEvent": true,
+    "impactLevelOverride": "小",
+    "trafficReason": "万博記念公園は臨時開園。入園は中央口・日本庭園前ゲートのみで最終20:30。ドローンショー第2部は19:15開始。",
+    "impactScore": 12,
+    "impactLevel": "小",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-28",
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
     "id": "music-award-2026",
     "title": "音楽 発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜",
     "startAt": "2026-12-28T17:30:00+09:00",
     "endAt": "2026-12-28T22:54:00+09:00",
-    "broadcast": "日本テレビ系",
+    "broadcast": "日本テレビ系17:30〜22:54生放送、TVerでリアルタイム配信",
     "category": "音楽特番",
     "area": "全国",
-    "liveReason": "年間ヒット曲を集めた長時間特番。夕方の放送開始前に帰宅を早める可能性。",
+    "liveReason": "M!LK、ちゃんみな、timeleszらが出演。米津玄師のインタビューも放送。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -16252,6 +16324,18 @@
       {
         "title": "出演者公式発表",
         "url": "https://txt-official.jp/news/d4fa8e5bfe1b"
+      },
+      {
+        "title": "日本テレビ 出演者タイムテーブル",
+        "url": "https://www.ntv.co.jp/music-award/timetable/"
+      },
+      {
+        "title": "日本テレビ 放送スケジュール",
+        "url": "https://www.ntv.co.jp/jimaku/?161215="
+      },
+      {
+        "title": "TVer リアルタイム配信",
+        "url": "https://tver.jp/live/simul/lejx1sf8na"
       }
     ],
     "internalNote": "帰宅準備の目安は15:30〜17:30。",
@@ -16264,6 +16348,80 @@
         "date": "2026-12-28",
         "start": "17:30",
         "end": "22:54"
+      }
+    ]
+  },
+  {
+    "id": "iromonea-2026-year-end",
+    "title": "お笑い ザ・イロモネア2026年末SP",
+    "startAt": "2026-12-28T18:00:00+09:00",
+    "endAt": "2026-12-28T21:30:00+09:00",
+    "broadcast": "TBS系18:00〜21:30、TVerでリアルタイム配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "ジェラードン、錦鯉、ハナコら歴代賞レース王者が出演。TIMは18年ぶりに挑戦。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 番組公式",
+        "url": "https://www.tbs.co.jp/iromonea_tbs/"
+      },
+      {
+        "title": "TBS 放送予定",
+        "url": "https://www.tbs.co.jp/tv/20261228_CB78.html"
+      },
+      {
+        "title": "TVer リアルタイム配信",
+        "url": "https://tver.jp/live/simul/le8r9pku4j"
+      }
+    ],
+    "impactScore": 22,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-28",
+        "start": "18:00",
+        "end": "21:30"
+      }
+    ]
+  },
+  {
+    "id": "tv-mrs-year-end-2026",
+    "title": "音楽 テレビ×ミセス 年末コラボSP",
+    "startAt": "2026-12-28T21:30:00+09:00",
+    "endAt": "2026-12-28T23:00:00+09:00",
+    "broadcast": "TBS系、TVerでリアルタイム配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "Mrs. GREEN APPLEが和田アキ子と共演。今年の番組内コラボも紹介。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 放送予定",
+        "url": "https://www.tbs.co.jp/tv/20261228_CB7C.html"
+      }
+    ],
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-28",
+        "start": "21:30",
+        "end": "23:00"
       }
     ]
   },
@@ -16303,6 +16461,47 @@
         "date": "2026-12-29",
         "start": "11:00",
         "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "highschool-soccer-2026-round1-day2",
+    "title": "サッカー 第105回全国高校サッカー選手権大会",
+    "startAt": "2026-12-29T12:05:00+09:00",
+    "endAt": "2026-12-29T15:55:00+09:00",
+    "broadcast": "日本テレビ系列で注目試合、TVer・SPORTS BULLで全試合無料生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "1回戦。第1試合は12:05、第2試合は14:10開始。兵庫代表のAIE国際戦はサンテレビで11:00から録画放送。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 大会日程・組み合わせ",
+        "url": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result.pdf"
+      },
+      {
+        "title": "日本テレビ 放送スケジュール",
+        "url": "https://www.ntv.co.jp/jimaku/?161215="
+      },
+      {
+        "title": "サンテレビ 兵庫代表戦の放送日程",
+        "url": "https://www.sun-tv.co.jp/program/hs-soccer2026/"
+      }
+    ],
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "12:05",
+        "end": "15:55"
       }
     ]
   },
@@ -16392,6 +16591,199 @@
     ]
   },
   {
+    "id": "illuminight-expo-winter-20261229",
+    "title": "イルミネーション イルミナイト万博〜2026 WINTER〜",
+    "startAt": "2026-12-29T17:00:00+09:00",
+    "endAt": "2026-12-29T21:00:00+09:00",
+    "broadcast": "",
+    "category": "イルミネーション",
+    "area": "大阪",
+    "liveReason": "",
+    "nationalReach": 1,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "万博記念公園 開催案内",
+        "url": "https://www.expo70-park.jp/event/78001/"
+      },
+      {
+        "title": "レッドクリフ ドローンショー時間変更案内",
+        "url": "https://illuminight-expo.redcliff-inc.co.jp/"
+      }
+    ],
+    "inPersonEvent": true,
+    "impactLevelOverride": "小",
+    "trafficReason": "万博記念公園は臨時開園。入園は中央口・日本庭園前ゲートのみで最終20:30。ドローンショー第2部は19:15開始。",
+    "impactScore": 12,
+    "impactLevel": "小",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-29",
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "kenmin-star-awards-2026",
+    "title": "表彰 県民スター栄誉賞",
+    "startAt": "2026-12-29T18:00:00+09:00",
+    "endAt": "2026-12-29T22:30:00+09:00",
+    "broadcast": "日本テレビ系、TVerでリアルタイム配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "47都道府県の地元スターを県民調査で選出し、表彰する。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 番組公式",
+        "url": "https://www.ntv.co.jp/kenminstar/"
+      },
+      {
+        "title": "TVer リアルタイム配信",
+        "url": "https://tver.jp/live/simul/leqxca9cvt"
+      }
+    ],
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "18:00",
+        "end": "22:30"
+      }
+    ]
+  },
+  {
+    "id": "six-sixtones-finale-2026",
+    "title": "バラエティ ６ＳｉｘＴＯＮＥＳ 最終回 年末３時間ＳＰ",
+    "startAt": "2026-12-29T21:00:00+09:00",
+    "endAt": "2026-12-30T00:00:00+09:00",
+    "broadcast": "TBS系、TVerでリアルタイム配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "番組最終回の3時間特番。浜田雅功が出演する運試しツアーを放送。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 放送予定",
+        "url": "https://www.tbs.co.jp/tv/?mode=pc"
+      }
+    ],
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "21:00",
+        "end": "00:00"
+      },
+      {
+        "label": "深夜視聴の翌日",
+        "date": "2026-12-30",
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "fujisan-womens-ekiden-2026",
+    "title": "陸上 2026 全日本大学女子選抜駅伝競走（富士山女子駅伝）",
+    "startAt": "2026-12-30T09:50:00+09:00",
+    "endAt": "2026-12-30T12:40:00+09:00",
+    "broadcast": "フジテレビ系9:50〜12:40生中継",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "10:00に富士山本宮浅間大社前をスタート。23チームが7区間43.4kmをつなぐ。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "大会公式 開催要項",
+        "url": "https://www.fujisan-joshiekiden.jp/outline/"
+      },
+      {
+        "title": "フジテレビ 放送案内",
+        "url": "https://www.fujitv.co.jp/fujitv/news/20261288.html"
+      }
+    ],
+    "impactScore": 21,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "09:50",
+        "end": "12:40"
+      }
+    ]
+  },
+  {
+    "id": "illuminight-expo-winter-20261230",
+    "title": "イルミネーション イルミナイト万博〜2026 WINTER〜",
+    "startAt": "2026-12-30T17:00:00+09:00",
+    "endAt": "2026-12-30T21:00:00+09:00",
+    "broadcast": "",
+    "category": "イルミネーション",
+    "area": "大阪",
+    "liveReason": "",
+    "nationalReach": 1,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "万博記念公園 開催案内",
+        "url": "https://www.expo70-park.jp/event/78001/"
+      },
+      {
+        "title": "レッドクリフ ドローンショー時間変更案内",
+        "url": "https://illuminight-expo.redcliff-inc.co.jp/"
+      }
+    ],
+    "inPersonEvent": true,
+    "impactLevelOverride": "小",
+    "trafficReason": "万博記念公園は臨時開園。入園は中央口・日本庭園前ゲートのみで最終20:30。ドローンショー第2部は19:15開始。",
+    "impactScore": 12,
+    "impactLevel": "小",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-30",
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
     "id": "japan-record-awards-2026",
     "title": "音楽 第68回 輝く！日本レコード大賞",
     "startAt": "2026-12-30T17:30:00+09:00",
@@ -16426,6 +16818,39 @@
         "date": "2026-12-30",
         "start": "17:30",
         "end": "22:00"
+      }
+    ]
+  },
+  {
+    "id": "wednesday-downtown-electric-chair-2026",
+    "title": "バラエティ 水曜日のダウンタウン presents「電気イスゲーム」2026",
+    "startAt": "2026-12-30T22:00:00+09:00",
+    "endAt": "2026-12-30T23:30:00+09:00",
+    "broadcast": "TBS系、TVerでリアルタイム配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "水曜日のダウンタウンの企画を独立した年末特番として放送。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 放送予定",
+        "url": "https://www.tbs.co.jp/tv/"
+      }
+    ],
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "22:00",
+        "end": "23:30"
       }
     ]
   },
