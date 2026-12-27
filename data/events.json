@@ -16663,6 +16663,10 @@
         "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html"
       },
       {
+        "title": "JFA 決勝対戦カード",
+        "url": "https://www.jfa.jp/match/emperorscup_2026/match_page/m87.html"
+      },
+      {
         "title": "日刊スポーツ 準決勝結果",
         "url": "https://www.nikkansports.com/soccer/news/202612240002253.html"
       }
@@ -16960,7 +16964,7 @@
     "title": "アメリカンフットボール 第80回ライスボウル",
     "startAt": "2027-01-03T15:00:00+09:00",
     "endAt": "2027-01-03T18:15:00+09:00",
-    "broadcast": "NHK BS 14:50〜、XリーグTVで22:00頃からディレー配信",
+    "broadcast": "NHK BS 15:00予定〜、XリーグTVで22:00頃からディレー配信",
     "category": "スポーツ中継",
     "area": "全国",
     "liveReason": "パナソニック対富士通の日本選手権。午後から夕方にかけて観戦需要。",
@@ -16971,6 +16975,10 @@
     "significance": 2,
     "officialConfirmed": true,
     "sources": [
+      {
+        "title": "日本アメリカンフットボール協会 放送案内",
+        "url": "https://americanfootball.jp/top_news/487/"
+      },
       {
         "title": "Xリーグ 開催・中継案内",
         "url": "https://www.xleague.jp/news/game-day-guide-2026ricebowl-panasonic-fujitsu"
