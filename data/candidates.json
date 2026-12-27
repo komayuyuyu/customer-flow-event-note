@@ -9605,7 +9605,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・東京",
     "inPersonEvent": true,
-    "liveReason": "決勝。元日にサッカー日本一を決める決勝を全国生放送・同時配信する。",
+    "liveReason": "決勝。鹿島アントラーズ対ガンバ大阪。元日にサッカー日本一を決める試合を全国生放送・同時配信する。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9613,24 +9613,28 @@
     "significance": 3,
     "impactLevelOverride": "大",
     "officialConfirmed": true,
-    "internalNote": "対戦カードは12月27日の準決勝後に更新する。終了時刻は延長・PK戦を含まない目安。",
+    "internalNote": "終了時刻は延長・PK戦を含まない目安。",
     "sources": [
       {
         "title": "JFA 天皇杯 JFA 第106回全日本サッカー選手権大会 決勝 放送・配信",
         "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html"
+      },
+      {
+        "title": "日刊スポーツ 準決勝結果",
+        "url": "https://www.nikkansports.com/soccer/news/202612240002253.html"
       }
     ]
   },
   {
     "id": "hakone-ekiden-2027-outbound",
-    "title": "陸上 第103回東京箱根間往復大学駅伝競走 往路",
+    "title": "陸上 第103回東京箱根間往復大学駅伝競走",
     "startAt": "2027-01-02T08:00:00+09:00",
     "endAt": "2027-01-02T14:05:00+09:00",
     "broadcast": "日本テレビ系列6:45〜14:05生中継、TVerでライブ配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・東京・神奈川",
     "inPersonEvent": true,
-    "liveReason": "正月恒例の大学駅伝で、往路5区間を全国生中継・無料ライブ配信する。",
+    "liveReason": "往路。正月恒例の大学駅伝で、往路5区間を全国生中継・無料ライブ配信する。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9639,8 +9643,14 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "sources": [
-      {"title": "箱根駅伝公式 メディア観戦情報", "url": "https://www.hakone-ekiden.jp/spectators/index.php"},
-      {"title": "箱根駅伝公式 第103回大会", "url": "https://www.hakone-ekiden.jp/"}
+      {
+        "title": "箱根駅伝公式 メディア観戦情報",
+        "url": "https://www.hakone-ekiden.jp/spectators/index.php"
+      },
+      {
+        "title": "箱根駅伝公式 第103回大会",
+        "url": "https://www.hakone-ekiden.jp/"
+      }
     ]
   },
   {
@@ -9671,14 +9681,14 @@
   },
   {
     "id": "hakone-ekiden-2027-return",
-    "title": "陸上 第103回東京箱根間往復大学駅伝競走 復路",
+    "title": "陸上 第103回東京箱根間往復大学駅伝競走",
     "startAt": "2027-01-03T08:00:00+09:00",
     "endAt": "2027-01-03T14:18:00+09:00",
     "broadcast": "日本テレビ系列6:45〜14:18生中継、TVerでライブ配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・神奈川・東京",
     "inPersonEvent": true,
-    "liveReason": "総合優勝と翌年のシード権が決まる復路5区間を全国生中継・無料ライブ配信する。",
+    "liveReason": "復路。総合優勝と翌年のシード権が決まる復路5区間を全国生中継・無料ライブ配信する。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9687,8 +9697,14 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "sources": [
-      {"title": "箱根駅伝公式 メディア観戦情報", "url": "https://www.hakone-ekiden.jp/spectators/index.php"},
-      {"title": "箱根駅伝公式 第103回大会", "url": "https://www.hakone-ekiden.jp/"}
+      {
+        "title": "箱根駅伝公式 メディア観戦情報",
+        "url": "https://www.hakone-ekiden.jp/spectators/index.php"
+      },
+      {
+        "title": "箱根駅伝公式 第103回大会",
+        "url": "https://www.hakone-ekiden.jp/"
+      }
     ]
   },
   {
@@ -10474,5 +10490,582 @@
         "url": "https://smej.co.jp/topics/?p=1584"
       }
     ]
+  },
+  {
+    "id": "music-award-2026",
+    "title": "音楽 発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜",
+    "startAt": "2026-12-28T17:30:00+09:00",
+    "endAt": "2026-12-28T22:54:00+09:00",
+    "broadcast": "日本テレビ系",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "年間ヒット曲を集めた長時間特番。夕方の放送開始前に帰宅を早める可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 放送予定",
+        "url": "https://www.ntv.co.jp/variety/"
+      },
+      {
+        "title": "出演者公式発表",
+        "url": "https://txt-official.jp/news/d4fa8e5bfe1b"
+      }
+    ],
+    "internalNote": "帰宅準備の目安は15:30〜17:30。"
+  },
+  {
+    "id": "cdtv-countdown-2026",
+    "title": "音楽 CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027",
+    "startAt": "2026-12-31T23:45:00+09:00",
+    "endAt": "2027-01-01T05:00:00+09:00",
+    "broadcast": "TBS系",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "75組出演の年越しライブ。深夜の視聴で元日午前〜昼の外出が遅れる可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 番組表",
+        "url": "https://www.tbs.co.jp/tv/20261231_CC9C.html"
+      },
+      {
+        "title": "オリコンニュース",
+        "url": "https://www.nack5.co.jp/oricon/2501394/"
+      },
+      {
+        "title": "CDTV公式YouTube告知",
+        "url": "https://www.youtube.com/watch?v=_SBzyL8hbfs"
+      }
+    ],
+    "internalNote": "自宅で視聴する場合の帰宅準備目安21:45〜23:45。ショップ閉店後。"
+  },
+  {
+    "id": "super-rizin-6",
+    "title": "格闘技 株式会社トップ presents 超RIZIN.6 師走の尾張名古屋下剋上祭り",
+    "startAt": "2026-12-31T13:00:00+09:00",
+    "endAt": "2026-12-31T23:00:00+09:00",
+    "broadcast": "RIZIN LIVE・ABEMAなど有料PPV",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "大晦日の長時間興行。主要カードの中止と有料配信を考慮し、影響は中。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 1,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "RIZIN 大会概要",
+        "url": "https://jp.rizinff.com/_ct/17870447"
+      },
+      {
+        "title": "RIZIN PPV情報",
+        "url": "https://jp.rizinff.com/_ct/17879202"
+      },
+      {
+        "title": "ABEMA カード変更・返金案内",
+        "url": "https://abema.tv/channels/rizin/slots/9xmg2wsvkjhXyR"
+      }
+    ],
+    "impactLevelOverride": "中",
+    "internalNote": "終了は22〜23時頃。前座は11:30開始予定。"
+  },
+  {
+    "id": "empress-cup-2026-final",
+    "title": "サッカー 皇后杯 JFA 第48回全日本女子サッカー選手権大会",
+    "startAt": "2027-01-01T10:05:00+09:00",
+    "endAt": "2027-01-01T12:00:00+09:00",
+    "broadcast": "NHK総合9:55〜、NHK ONE同時配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "決勝。15年ぶりに天皇杯決勝と同日開催され、午前から視聴が集中する可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 決勝放送・配信",
+        "url": "https://www.jfa.jp/match/news/00037037/"
+      },
+      {
+        "title": "JFA 開催発表",
+        "url": "https://www.jfa.jp/news/00036770/"
+      }
+    ],
+    "internalNote": "終了時刻は目安。"
+  },
+  {
+    "id": "kakuzuke-2027",
+    "title": "テレビ 芸能人格付けチェック！2027お正月スペシャル",
+    "startAt": "2027-01-01T17:00:00+09:00",
+    "endAt": "2027-01-01T21:00:00+09:00",
+    "broadcast": "ABCテレビ・テレビ朝日系",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "元日恒例の全国特番で、開始前に帰宅を早める可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "ABCテレビ",
+        "url": "https://asahi.co.jp/kakuzuke/index.html"
+      },
+      {
+        "title": "オリコンニュース",
+        "url": "https://www.bs11.jp/oricon-news/entertainment/2502214/"
+      },
+      {
+        "title": "ABC公式YouTube告知",
+        "url": "https://www.youtube.com/watch?v=MMMRCyuskNw"
+      }
+    ],
+    "internalNote": "帰宅準備の目安は15:00〜17:00。"
+  },
+  {
+    "id": "ultra-quiz-2027-1",
+    "title": "テレビ アメリカ横断ウルトラクイズ",
+    "startAt": "2027-01-01T17:00:00+09:00",
+    "endAt": "2027-01-01T21:00:00+09:00",
+    "broadcast": "日本テレビ系",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "復活特番の第1夜。夕方の放送開始前に帰宅を早める可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 復活特番",
+        "url": "https://www.ntv.co.jp/ultraquiz/articles/55853izohd6qq89xqrmd.html"
+      },
+      {
+        "title": "日本テレビ 放送時刻",
+        "url": "https://www.ntv.co.jp/jimaku/"
+      }
+    ],
+    "internalNote": "帰宅準備の目安は15:00〜17:00。"
+  },
+  {
+    "id": "ultra-quiz-2027-2",
+    "title": "テレビ アメリカ横断ウルトラクイズ",
+    "startAt": "2027-01-02T17:00:00+09:00",
+    "endAt": "2027-01-02T21:00:00+09:00",
+    "broadcast": "日本テレビ系",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "復活特番の第2夜。夕方の放送開始前に帰宅を早める可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 復活特番",
+        "url": "https://www.ntv.co.jp/ultraquiz/articles/55853izohd6qq89xqrmd.html"
+      },
+      {
+        "title": "日本テレビ 放送時刻",
+        "url": "https://www.ntv.co.jp/jimaku/"
+      }
+    ],
+    "internalNote": "帰宅準備の目安は15:00〜17:00。"
+  },
+  {
+    "id": "kokuho-tv-2027-1",
+    "title": "映画『国宝』テレビ初放送",
+    "startAt": "2027-01-02T21:00:00+09:00",
+    "endAt": "2027-01-02T23:10:00+09:00",
+    "broadcast": "日本テレビ系",
+    "category": "映画放送",
+    "area": "全国",
+    "liveReason": "前編。話題作の初放送で劇場版未公開シーンもあり、閉店前後に帰宅を急ぐ可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 放送時刻",
+        "url": "https://kinro.ntv.co.jp/article/detail/2026112702"
+      },
+      {
+        "title": "クランクイン！",
+        "url": "https://www.crank-in.net/news/196913"
+      }
+    ],
+    "internalNote": "帰宅準備の目安は19:00〜21:00。"
+  },
+  {
+    "id": "kokuho-tv-2027-2",
+    "title": "映画『国宝』テレビ初放送",
+    "startAt": "2027-01-03T21:00:00+09:00",
+    "endAt": "2027-01-03T22:45:00+09:00",
+    "broadcast": "日本テレビ系",
+    "category": "映画放送",
+    "area": "全国",
+    "liveReason": "後編。話題作の初放送で劇場版未公開シーンもあり、閉店前後に帰宅を急ぐ可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 放送時刻",
+        "url": "https://kinro.ntv.co.jp/article/detail/2026112702"
+      },
+      {
+        "title": "クランクイン！",
+        "url": "https://www.crank-in.net/news/196913"
+      }
+    ],
+    "internalNote": "帰宅準備の目安は19:00〜21:00。"
+  },
+  {
+    "id": "university-rugby-2026-semifinals",
+    "title": "ラグビー 第63回全国大学ラグビーフットボール選手権大会",
+    "startAt": "2027-01-02T12:22:00+09:00",
+    "endAt": "2027-01-02T16:30:00+09:00",
+    "broadcast": "NHK総合・NHK ONE、J SPORTS生中継・配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "準決勝2試合。全国中継で昼から夕方にかけて視聴が続く可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JRFU 大会日程",
+        "url": "https://www.rugby-japan.jp/news/54283"
+      },
+      {
+        "title": "J SPORTS 放送・配信",
+        "url": "https://www.jsports.co.jp/rugby/university/"
+      },
+      {
+        "title": "早稲田大学 中継案内",
+        "url": "https://www.waseda.jp/inst/athletic/news/2026/12/21/64307/"
+      }
+    ],
+    "internalNote": "終了時刻は目安。"
+  },
+  {
+    "id": "university-rugby-2026-final",
+    "title": "ラグビー 第63回全国大学ラグビーフットボール選手権大会",
+    "startAt": "2027-01-10T13:16:00+09:00",
+    "endAt": "2027-01-10T15:15:00+09:00",
+    "broadcast": "J SPORTS生中継・オンデマンド",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "決勝。大学日本一を決める試合で昼過ぎの視聴需要が見込まれる。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JRFU 大会日程",
+        "url": "https://www.rugby-japan.jp/news/54283"
+      },
+      {
+        "title": "J SPORTS 放送・配信",
+        "url": "https://www.jsports.co.jp/rugby/university/"
+      },
+      {
+        "title": "JRFU 決勝日程",
+        "url": "https://www.rugby-japan.jp/news/54362"
+      }
+    ],
+    "impactLevelOverride": "中",
+    "internalNote": "終了時刻は目安。"
+  },
+  {
+    "id": "rice-bowl-2027",
+    "title": "アメリカンフットボール 第80回ライスボウル",
+    "startAt": "2027-01-03T15:00:00+09:00",
+    "endAt": "2027-01-03T18:15:00+09:00",
+    "broadcast": "NHK BS 14:50〜、XリーグTVで22:00頃からディレー配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "パナソニック対富士通の日本選手権。午後から夕方にかけて観戦需要。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "Xリーグ 開催・中継案内",
+        "url": "https://www.xleague.jp/news/game-day-guide-2026ricebowl-panasonic-fujitsu"
+      },
+      {
+        "title": "放送番組情報",
+        "url": "https://thetv.jp/program/0001082456/"
+      }
+    ],
+    "impactLevelOverride": "中",
+    "internalNote": "終了時刻は目安。"
+  },
+  {
+    "id": "wrestle-kingdom-21",
+    "title": "プロレス 闘魂55年 WRESTLE KINGDOM 21 in 東京ドーム",
+    "startAt": "2027-01-04T16:30:00+09:00",
+    "endAt": "2027-01-04T21:00:00+09:00",
+    "broadcast": "CSテレ朝・NJPW WORLDで生中継、テレビ朝日系23:15〜地上波特番",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "東京ドームの年始興行。生視聴に加え、地上波特番の深夜視聴による翌朝への影響も限定的に見込む。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "新日本プロレス 放送案内",
+        "url": "https://www.njpw.co.jp/680548"
+      },
+      {
+        "title": "新日本プロレス 対戦カード",
+        "url": "https://sp.njpw.jp/690743"
+      },
+      {
+        "title": "新日本プロレス公式YouTube",
+        "url": "https://www.youtube.com/watch?v=ptf-q--BeeI"
+      }
+    ],
+    "impactLevelOverride": "中",
+    "internalNote": "本戦終了は目安。地上波特番を遅くまで視聴した場合のみ1/5午前の外出が遅れる可能性。"
+  },
+  {
+    "id": "highschool-rugby-2026-final",
+    "title": "ラグビー 第106回全国高等学校ラグビーフットボール大会",
+    "startAt": "2027-01-07T14:00:00+09:00",
+    "endAt": "2027-01-07T15:30:00+09:00",
+    "broadcast": "MBS・TBS系13:55〜、HANAZONO LIVE無料生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "決勝。全国ネットと無料配信に加え、東大阪・花園での観戦もある。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "MBS 放送・配信予定",
+        "url": "https://www.mbs.jp/rugby/onair/"
+      },
+      {
+        "title": "大会特別協賛社 大会案内",
+        "url": "https://www.kobelco.co.jp/notices/2026/1219303_18742.html"
+      }
+    ],
+    "internalNote": "終了時刻は目安。"
+  },
+  {
+    "id": "highschool-soccer-2026-semifinals",
+    "title": "サッカー 第105回全国高校サッカー選手権大会",
+    "startAt": "2027-01-09T12:05:00+09:00",
+    "endAt": "2027-01-09T16:20:00+09:00",
+    "broadcast": "TVer・SPORTS BULLで無料生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "準決勝2試合（12:05、14:20）。土曜昼から夕方にかけて視聴が続く可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 試合日程",
+        "url": "https://www.jfa.jp/match/alljapan_highschool_2026/ticket.html"
+      },
+      {
+        "title": "日本テレビ 無料配信情報",
+        "url": "https://www.ntv.co.jp/soc/105/news/6ug8h9ndplpu6ytb.html"
+      },
+      {
+        "title": "大会公式X",
+        "url": "https://x.com/info_hss"
+      }
+    ],
+    "internalNote": "終了時刻は目安。"
+  },
+  {
+    "id": "haruko-2027-semifinals",
+    "title": "バレーボール ジャパネット杯 春の高校バレー JVA第79回全日本バレーボール高等学校選手権大会",
+    "startAt": "2027-01-09T16:00:00+09:00",
+    "endAt": "2027-01-09T17:30:00+09:00",
+    "broadcast": "フジテレビ系全国ネット",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "男女準決勝の全国放送。高校バレー日本一を争う時間帯に視聴が集まる可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "フジテレビ 放送時刻",
+        "url": "https://www.fujitv.co.jp/sports/haruko/"
+      },
+      {
+        "title": "JVA 大会日程",
+        "url": "https://www.jva.or.jp/topics/20261130-1/"
+      }
+    ],
+    "internalNote": "掲載時刻は地上波全国放送枠。"
+  },
+  {
+    "id": "haruko-2027-women-final",
+    "title": "バレーボール ジャパネット杯 春の高校バレー JVA第79回全日本バレーボール高等学校選手権大会",
+    "startAt": "2027-01-10T13:30:00+09:00",
+    "endAt": "2027-01-10T14:55:00+09:00",
+    "broadcast": "フジテレビ系全国ネット",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "女子決勝の全国放送。高校バレー日本一を争う時間帯に視聴が集まる可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "フジテレビ 放送時刻",
+        "url": "https://www.fujitv.co.jp/sports/haruko/"
+      },
+      {
+        "title": "JVA 大会日程",
+        "url": "https://www.jva.or.jp/topics/20261130-1/"
+      }
+    ],
+    "internalNote": "掲載時刻は地上波全国放送枠。"
+  },
+  {
+    "id": "haruko-2027-men-final",
+    "title": "バレーボール ジャパネット杯 春の高校バレー JVA第79回全日本バレーボール高等学校選手権大会",
+    "startAt": "2027-01-10T16:00:00+09:00",
+    "endAt": "2027-01-10T17:40:00+09:00",
+    "broadcast": "フジテレビ系全国ネット",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "男子決勝の全国放送。高校バレー日本一を争う時間帯に視聴が集まる可能性。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "フジテレビ 放送時刻",
+        "url": "https://www.fujitv.co.jp/sports/haruko/"
+      },
+      {
+        "title": "JVA 大会日程",
+        "url": "https://www.jva.or.jp/topics/20261130-1/"
+      }
+    ],
+    "internalNote": "掲載時刻は地上波全国放送枠。"
+  },
+  {
+    "id": "highschool-womens-soccer-2026-final",
+    "title": "サッカー 第35回全日本高等学校女子サッカー選手権大会",
+    "startAt": "2027-01-10T13:40:00+09:00",
+    "endAt": "2027-01-10T15:30:00+09:00",
+    "broadcast": "TBS系13:30〜全国生中継、TVerでライブ配信",
+    "category": "スポーツ中継",
+    "area": "全国・兵庫",
+    "liveReason": "決勝。ノエビアスタジアム神戸の現地観戦と全国生中継が重なる。",
+    "nationalReach": 3,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 決勝キックオフ時刻",
+        "url": "https://www.jfa.jp/match/highschool_womens_2026/match_page/m47.html"
+      },
+      {
+        "title": "JFA 放送案内",
+        "url": "https://www.jfa.jp/match/highschool_womens_2026/tv.html"
+      },
+      {
+        "title": "TBSスポーツ公式YouTube",
+        "url": "https://www.youtube.com/watch?v=qCGfPWPi2aQ"
+      }
+    ],
+    "internalNote": "終了時刻は延長・PK戦を含まない目安。"
+  },
+  {
+    "id": "laputa-tv-20270108",
+    "title": "映画 天空の城ラピュタ",
+    "startAt": "2027-01-08T21:00:00+09:00",
+    "endAt": "2027-01-08T23:39:00+09:00",
+    "broadcast": "日本テレビ系",
+    "category": "映画放送",
+    "area": "全国",
+    "liveReason": "拡大枠でのノーカット放送。終盤を同時視聴する動機があり、夕方の帰宅準備と夜間視聴を見込む。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 放送情報",
+        "url": "https://kinro.ntv.co.jp/lineup/20270108"
+      },
+      {
+        "title": "スタジオジブリ 放送案内",
+        "url": "https://www.ghibli.jp/info/015671/"
+      }
+    ],
+    "impactLevelOverride": "中",
+    "internalNote": "帰宅準備の目安は19:00〜21:00。日付をまたがず、翌日影響は限定的。"
   }
 ]

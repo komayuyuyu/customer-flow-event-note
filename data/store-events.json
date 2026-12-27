@@ -892,7 +892,7 @@
     "category": "館イベント",
     "area": "勤務先館内",
     "displayOrder": 10,
-    "liveReason": "ショップは通常より30分早く開店し、1時間延長の予定。",
+    "liveReason": "ショップは通常より30分早く開店し、1時間延長。",
     "predictedWindows": [
       {
         "label": "ショップ",
@@ -912,6 +912,10 @@
       },
       {
         "title": "2027年1月勤務カレンダー"
+      },
+      {
+        "title": "マリンピア神戸 公式お知らせ",
+        "url": "https://mitsui-shopping-park.com/mop/kobe/information/"
       }
     ],
     "internalNote": "既存仮登録を公式の年末年始営業時間表で照合し、ショップ9:30〜21:00を確認。"
