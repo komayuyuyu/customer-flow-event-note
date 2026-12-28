@@ -16149,7 +16149,7 @@
     "broadcast": "BS朝日12:00〜14:00生放送、バスケットLIVE・J SPORTSオンデマンドで生配信",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "女子決勝は桜花学園（愛知）対東海大学付属福岡（福岡）。ハーフタイムにRIIZEが大会公式応援ソングを披露。",
+    "liveReason": "女子決勝は東海大学付属福岡が桜花学園に52対51で勝利。ハーフタイムにRIIZEが大会公式応援ソングを披露。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 2,
@@ -16168,6 +16168,10 @@
       {
         "title": "J SPORTS 女子試合日程・結果",
         "url": "https://www.jsports.co.jp/basketball/wintercup/women_schedule/"
+      },
+      {
+        "title": "リセマム 女子決勝結果",
+        "url": "https://resemom.jp/article/2026/12/28/88837.html"
       }
     ],
     "impactScore": 20,
@@ -16310,7 +16314,7 @@
     "title": "音楽 発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜",
     "startAt": "2026-12-28T17:30:00+09:00",
     "endAt": "2026-12-28T22:54:00+09:00",
-    "broadcast": "日本テレビ系17:30〜22:54生放送、TVerでリアルタイム配信",
+    "broadcast": "日本テレビ系17:30〜22:54生放送、TVerでリアルタイム・見逃し配信",
     "category": "音楽特番",
     "area": "全国",
     "liveReason": "M!LK、ちゃんみな、timeleszらが出演。米津玄師のインタビューも放送。",
@@ -16340,6 +16344,14 @@
       {
         "title": "TVer リアルタイム配信",
         "url": "https://tver.jp/live/simul/lejx1sf8na"
+      },
+      {
+        "title": "TVer 見逃し配信",
+        "url": "https://tver.jp/episodes/epgh7lugow"
+      },
+      {
+        "title": "Twittrend 12月29日2時の日本のXトレンド",
+        "url": "https://twittrend.jp/time/23424856"
       }
     ],
     "internalNote": "帰宅準備の目安は15:30〜17:30。",
@@ -16426,6 +16438,49 @@
         "date": "2026-12-28",
         "start": "21:30",
         "end": "23:00"
+      }
+    ]
+  },
+  {
+    "id": "warausalesman-terrestrial-2026-1",
+    "title": "ドラマ 笑ゥせぇるすまん 地上波初放送",
+    "startAt": "2026-12-29T01:50+09:00",
+    "endAt": "2026-12-29T04:20+09:00",
+    "broadcast": "テレ東、TVerなどで見逃し配信",
+    "category": "ドラマ特番",
+    "area": "全国",
+    "liveReason": "第1夜。秋山竜次主演の実写ドラマ第1〜5話を放送。",
+    "nationalReach": 2,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 1,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "テレ東 番組表",
+        "url": "https://www.tv-tokyo.co.jp/warausalesman/lineup/202612/29478_202612282550.html"
+      },
+      {
+        "title": "テレ東 放送発表",
+        "url": "https://www.tv-tokyo.co.jp/plus/drama/entry/202612/20671.html"
+      }
+    ],
+    "impactScore": 13,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "01:50",
+        "end": "04:20"
+      },
+      {
+        "label": "深夜視聴の翌日",
+        "date": "2026-12-29",
+        "start": "10:00",
+        "end": "14:00"
       }
     ]
   },
@@ -16595,6 +16650,43 @@
     ]
   },
   {
+    "id": "girls-keirin-grand-prix-2026",
+    "title": "競輪 ガールズグランプリ2026",
+    "startAt": "2026-12-29T16:05+09:00",
+    "endAt": "2026-12-29T17:00+09:00",
+    "broadcast": "日本テレビ（関東）で16:05〜生中継、TVerでリアルタイム配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "16:30発走。いわき平競輪場の第11レース。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "いわき平競輪 発走・発売時刻表",
+        "url": "https://gp2026.tairakeirin.com/information/timetable/"
+      },
+      {
+        "title": "いわき平競輪 放送案内",
+        "url": "https://gp2026.tairakeirin.com/information/broadcast/"
+      }
+    ],
+    "impactScore": 18,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "16:05",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
     "id": "illuminight-expo-winter-20261229",
     "title": "イルミネーション イルミナイト万博〜2026 WINTER〜",
     "startAt": "2026-12-29T17:00:00+09:00",
@@ -16630,6 +16722,76 @@
         "label": "イベント開催中",
         "date": "2026-12-29",
         "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "banana-sand-hamori-2026",
+    "title": "バラエティ バナナサンド 輝く！ハモリ我慢大賞2026",
+    "startAt": "2026-12-29T18:00+09:00",
+    "endAt": "2026-12-29T21:00+09:00",
+    "broadcast": "TBS系、TVerでリアルタイム配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "年間114人の挑戦から大賞を発表。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 番組表",
+        "url": "https://www.tbs.co.jp/tv/20261229_CBA1.html"
+      },
+      {
+        "title": "TBS公式 年末特番案内",
+        "url": "https://www.youtube.com/watch?v=jkUGmnRPPw4"
+      }
+    ],
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "18:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "tetsuko-50th-year-end-2026",
+    "title": "テレビ 徹子の部屋50周年 今年最後の大感謝祭スペシャル",
+    "startAt": "2026-12-29T18:00+09:00",
+    "endAt": "2026-12-29T21:00+09:00",
+    "broadcast": "テレビ朝日系24局",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "GACKT、大泉洋、鈴木京香、マツコ・デラックスらが出演。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "テレビ朝日 放送案内",
+        "url": "https://post.tv-asahi.co.jp/post-917143/"
+      }
+    ],
+    "impactScore": 21,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-29",
+        "start": "18:00",
         "end": "21:00"
       }
     ]
@@ -16679,7 +16841,7 @@
     "broadcast": "TBS系、TVerでリアルタイム配信",
     "category": "大型特番",
     "area": "全国",
-    "liveReason": "番組最終回の3時間特番。浜田雅功が出演する運試しツアーを放送。",
+    "liveReason": "浜田雅功が運試しツアーに出演。日本テレビ「Golden SixTONES」とのコラボも放送。",
     "nationalReach": 3,
     "liveUrgency": 2,
     "accessibility": 3,
@@ -16690,17 +16852,60 @@
       {
         "title": "TBS 放送予定",
         "url": "https://www.tbs.co.jp/tv/?mode=pc"
+      },
+      {
+        "title": "TBS 最終回の番組表",
+        "url": "https://www.tbs.co.jp/tv/20261229_CBA7.html"
       }
     ],
     "impactScore": 19,
     "impactLevel": "大",
-    "confidence": "中",
+    "confidence": "高",
     "predictedWindows": [
       {
         "label": "リアルタイム視聴",
         "date": "2026-12-29",
         "start": "21:00",
         "end": "00:00"
+      },
+      {
+        "label": "深夜視聴の翌日",
+        "date": "2026-12-30",
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "warausalesman-terrestrial-2026-2",
+    "title": "ドラマ 笑ゥせぇるすまん 地上波初放送",
+    "startAt": "2026-12-30T02:00+09:00",
+    "endAt": "2026-12-30T04:30+09:00",
+    "broadcast": "テレ東、TVerなどで見逃し配信",
+    "category": "ドラマ特番",
+    "area": "全国",
+    "liveReason": "第2夜。第6〜10話を放送。",
+    "nationalReach": 2,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 1,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "テレ東 放送発表",
+        "url": "https://www.tv-tokyo.co.jp/plus/drama/entry/202612/20671.html"
+      }
+    ],
+    "impactScore": 13,
+    "impactLevel": "中",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "02:00",
+        "end": "04:30"
       },
       {
         "label": "深夜視聴の翌日",
@@ -16762,7 +16967,7 @@
     "broadcast": "フジテレビ系9:50〜12:40生中継",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "10:00に富士山本宮浅間大社前をスタート。23チームが7区間43.4kmをつなぐ。",
+    "liveReason": "競技は10:00スタート。富士山本宮浅間大社前から富士総合運動公園陸上競技場までの7区間。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -16788,6 +16993,47 @@
         "date": "2026-12-30",
         "start": "09:50",
         "end": "12:40"
+      }
+    ]
+  },
+  {
+    "id": "keirin-grand-prix-2026",
+    "title": "競輪 KEIRINグランプリ2026",
+    "startAt": "2026-12-30T16:00+09:00",
+    "endAt": "2026-12-30T17:00+09:00",
+    "broadcast": "日本テレビ系・NHK BSで16:00〜生中継、TVerで配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "16:30発走。いわき平競輪場の第11レース。GI優勝者ら9人が出場。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "いわき平競輪 発走・発売時刻表",
+        "url": "https://gp2026.tairakeirin.com/information/timetable/"
+      },
+      {
+        "title": "日本テレビ 放送・配信案内",
+        "url": "https://www.ntv.co.jp/kataseteagetai/20261230/index.html"
+      },
+      {
+        "title": "KEIRIN.JP 放送案内",
+        "url": "https://keirin.jp/pc/dfw/portal/guest/report/graderace/grandprix/2026/winner_data/tv.html"
+      }
+    ],
+    "impactScore": 21,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "16:00",
+        "end": "17:00"
       }
     ]
   },
@@ -16888,11 +17134,15 @@
       {
         "title": "TBS 放送予定",
         "url": "https://www.tbs.co.jp/tv/"
+      },
+      {
+        "title": "TBS 特番の番組表",
+        "url": "https://www.tbs.co.jp/tv/20261230_CBD5.html"
       }
     ],
     "impactScore": 19,
     "impactLevel": "大",
-    "confidence": "中",
+    "confidence": "高",
     "predictedWindows": [
       {
         "label": "リアルタイム視聴",
@@ -16946,6 +17196,79 @@
     ]
   },
   {
+    "id": "tbs-all-star-sports-2026",
+    "title": "バラエティ 大晦日オールスター体育祭",
+    "startAt": "2026-12-31T17:00+09:00",
+    "endAt": "2026-12-31T23:45+09:00",
+    "broadcast": "TBS系",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "トップアスリートが参戦。赤坂5丁目マラソンやパワーウォールなどを実施。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 番組公式",
+        "url": "https://www.tbs.co.jp/onair/taiikusai_tbs/"
+      }
+    ],
+    "impactScore": 19,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-31",
+        "start": "17:00",
+        "end": "23:45"
+      }
+    ]
+  },
+  {
+    "id": "usj-countdown-2027",
+    "title": "花火 USJ NO LIMIT! カウントダウン 2027 ～Discover U!!!～",
+    "startAt": "2026-12-31T19:00+09:00",
+    "endAt": "2027-01-01T21:00+09:00",
+    "broadcast": "",
+    "category": "花火",
+    "area": "大阪",
+    "liveReason": "年越しのカウントダウンで約5,000発の花火を予定。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 1,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "USJ 開催発表",
+        "url": "https://www.usj.co.jp/company/news/2026/0928/"
+      },
+      {
+        "title": "USJ 入場案内",
+        "url": "https://www.usj.co.jp/contentdata/usj/ja/jp/files/documents/usj-pdf-events-countdown-2027-entry-schedule-v2.pdf"
+      }
+    ],
+    "inPersonEvent": true,
+    "impactLevelOverride": "中",
+    "trafficReason": "入場には専用のパーティ・パスが必要。",
+    "impactScore": 17,
+    "impactLevel": "中",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-31",
+        "start": "19:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
     "id": "nhk-kohaku-2026",
     "title": "音楽 第77回NHK紅白歌合戦",
     "startAt": "2026-12-31T19:20:00+09:00",
@@ -16984,6 +17307,79 @@
         "date": "2026-12-31",
         "start": "19:20",
         "end": "23:45"
+      }
+    ]
+  },
+  {
+    "id": "kobe-illuminage-countdown-2026",
+    "title": "イルミネーション 神戸イルミナージュ Kobe New Year Countdown 2026–2027",
+    "startAt": "2026-12-31T20:00+09:00",
+    "endAt": "2027-01-01T02:00+09:00",
+    "broadcast": "",
+    "category": "イルミネーション",
+    "area": "神戸",
+    "liveReason": "年越しにカウントダウンドローンショーを実施。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 1,
+    "buzz": 1,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "神戸イルミナージュ 開催案内",
+        "url": "https://illuminagegroup.com/ja/events/kobe/countdown/"
+      }
+    ],
+    "inPersonEvent": true,
+    "impactLevelOverride": "中",
+    "trafficReason": "会場は道の駅 神戸フルーツ・フラワーパーク大沢。専用チケットが必要。",
+    "impactScore": 14,
+    "impactLevel": "中",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "イベント開催中",
+        "date": "2026-12-31",
+        "start": "20:00",
+        "end": "02:00"
+      }
+    ]
+  },
+  {
+    "id": "kodoku-no-gurume-omisoka-2026",
+    "title": "ドラマ 孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ国へ",
+    "startAt": "2026-12-31T22:00+09:00",
+    "endAt": "2026-12-31T23:30+09:00",
+    "broadcast": "テレ東系",
+    "category": "ドラマ特番",
+    "area": "全国",
+    "liveReason": "松重豊演じる井之頭五郎が佐賀からタイへ向かう、大晦日特番の10作目。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "テレ東 番組公式",
+        "url": "https://www.tv-tokyo.co.jp/kodokunogurume_omisoka2026/"
+      },
+      {
+        "title": "AV Watch 年末年始特番一覧",
+        "url": "https://av.watch.impress.co.jp/docs/topic/2167375.html"
+      }
+    ],
+    "impactScore": 21,
+    "impactLevel": "大",
+    "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-31",
+        "start": "22:00",
+        "end": "23:30"
       }
     ]
   },
