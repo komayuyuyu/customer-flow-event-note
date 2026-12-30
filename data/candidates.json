@@ -9576,7 +9576,7 @@
     "broadcast": "TBS系列で17:30〜22:00生放送、TVerでリアルタイム配信",
     "category": "音楽特番",
     "area": "全国",
-    "liveReason": "大賞と最優秀新人賞が生放送内で決定する年末恒例の音楽賞。",
+    "liveReason": "Mrs. GREEN APPLEが「Brand New」で大賞を受賞し、史上初の4連覇。最優秀新人賞はモナキ。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9596,6 +9596,10 @@
       {
         "title": "TVer リアルタイム配信",
         "url": "https://tver.jp/live/simul/leqfuou7cv"
+      },
+      {
+        "title": "THE FIRST TIMES 受賞結果",
+        "url": "https://www.thefirsttimes.jp/news/0000364086/"
       }
     ]
   },
@@ -9607,7 +9611,7 @@
     "broadcast": "NHK総合・BSP4K・BS8K・ラジオ第1、NHK ONEで同時・見逃し配信",
     "category": "音楽特番",
     "area": "全国",
-    "liveReason": "大みそかの全国生放送で、出演歌手発表時から公式SNSへ多数の反応が集まっている。",
+    "liveReason": "紅組のトリはMISIA。Mrs. GREEN APPLEが白組のトリと大トリを務める。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9616,9 +9620,22 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "sources": [
-      {"title": "NHK 第77回NHK紅白歌合戦 開催・放送予定", "url": "https://www.event.nhk.or.jp/e-portal/detail.html?id=4664"},
-      {"title": "NHK MUSIC公式YouTube 第77回NHK紅白歌合戦告知", "url": "https://www.youtube.com/watch?v=WF5KX9W0mpo"},
-      {"title": "産経 emogram 紅白公式X反応分析", "url": "https://emogram.sankei.com/120420"}
+      {
+        "title": "NHK 第77回NHK紅白歌合戦 開催・放送予定",
+        "url": "https://www.event.nhk.or.jp/e-portal/detail.html?id=4664"
+      },
+      {
+        "title": "NHK MUSIC公式YouTube 第77回NHK紅白歌合戦告知",
+        "url": "https://www.youtube.com/watch?v=WF5KX9W0mpo"
+      },
+      {
+        "title": "産経 emogram 紅白公式X反応分析",
+        "url": "https://emogram.sankei.com/120420"
+      },
+      {
+        "title": "MANTANWEB 曲順発表",
+        "url": "https://mantan-web.jp/article/20261225dog00m200012000a.html"
+      }
     ]
   },
   {
@@ -11603,7 +11620,7 @@
     "broadcast": "日本テレビ系・NHK BSで16:00〜生中継、TVerで配信",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "16:30発走。いわき平競輪場の第11レース。GI優勝者ら9人が出場。",
+    "liveReason": "16:30発走。犬伏湧也がグランプリ初出場で優勝。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -11622,6 +11639,10 @@
       {
         "title": "KEIRIN.JP 放送案内",
         "url": "https://keirin.jp/pc/dfw/portal/guest/report/graderace/grandprix/2026/winner_data/tv.html"
+      },
+      {
+        "title": "けいりんマルシェ レース結果",
+        "url": "https://keirin-marche.jp/watch/race/race634/"
       }
     ]
   },
@@ -11812,6 +11833,320 @@
       {
         "title": "公式番組・配信案内",
         "url": "https://www.tv-tokyo.co.jp/kotougejizoutabi/"
+      }
+    ]
+  },
+  {
+    "id": "quiz-ichinengo-2026",
+    "title": "バラエティ クイズ☆正解は一年後 2026",
+    "startAt": "2026-12-30T23:40:00+09:00",
+    "endAt": "2026-12-31T01:50:00+09:00",
+    "broadcast": "TBS系で生放送",
+    "category": "年末特番",
+    "area": "全国",
+    "liveReason": "年始に予想した出来事を年末の生放送で答え合わせ。視聴者参加企画も実施。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 番組公式",
+        "url": "https://www.tbs.co.jp/quiz_ichinengo/"
+      },
+      {
+        "title": "MediaDogs 放送時間",
+        "url": "https://mediadogs.jp/2026/12/30/seikai-wa-ichinengo-2026-cast-answers/"
+      },
+      {
+        "title": "12月31日5時の公開Xトレンド集計",
+        "url": "https://twittrend.jp/time/23424856/"
+      }
+    ]
+  },
+  {
+    "id": "starto-countdown-2026",
+    "title": "音楽 COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+    "startAt": "2026-12-31T20:00:00+09:00",
+    "endAt": "2027-01-01T00:30:00+09:00",
+    "broadcast": "Netflixで世界独占配信（アーカイブあり）",
+    "category": "音楽特番",
+    "area": "全国",
+    "liveReason": "20:00から特別番組、21:30から現地生配信。コンサート本編は22:15開始予定。",
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 1,
+    "buzz": 2,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "Netflix 出演者・配信スケジュール",
+        "url": "https://about.netflix.com/ja/news/countdown-concert-2026-2027-starto-to-world-artists-trailer"
+      },
+      {
+        "title": "Netflix公式 予告",
+        "url": "https://www.youtube.com/watch?v=stwbZ_r4ZpA"
+      }
+    ]
+  },
+  {
+    "id": "hololive-countdown-2026",
+    "title": "配信 年末ホロライブ ～ゆくホロくるホロ 2026▷2027～ ＆ COUNTDOWN LIVE",
+    "startAt": "2026-12-31T15:30:00+09:00",
+    "endAt": "2027-01-01T00:30:00+09:00",
+    "broadcast": "ホロライブ公式YouTubeで無料配信",
+    "category": "年末特番",
+    "area": "全国",
+    "liveReason": "年末特番は15:30頃、カウントダウンライブは22:30頃開始。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "ホロライブ公式 番組案内",
+        "url": "https://hololive.hololivepro.com/news/20261120-02-87/"
+      },
+      {
+        "title": "ホロライブ公式 無料配信枠",
+        "url": "https://www.youtube.com/watch?v=1hEmuJOxNTI"
+      }
+    ]
+  },
+  {
+    "id": "highschool-soccer-2026-round2",
+    "title": "サッカー 第105回全国高校サッカー選手権大会",
+    "startAt": "2026-12-31T12:05:00+09:00",
+    "endAt": "2026-12-31T16:00:00+09:00",
+    "broadcast": "TVer・SPORTS BULLで全試合無料生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "2回戦。第1試合は12:05、第2試合は14:10開始。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 日程・結果",
+        "url": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/"
+      },
+      {
+        "title": "日本テレビ 全試合配信案内",
+        "url": "https://www.ntv.co.jp/soc/105/news/6ug8h9ndplpu6ytb.html"
+      }
+    ],
+    "internalNote": "終了時刻は試合進行により変動。"
+  },
+  {
+    "id": "highschool-soccer-2026-round3",
+    "title": "サッカー 第105回全国高校サッカー選手権大会",
+    "startAt": "2027-01-02T12:05:00+09:00",
+    "endAt": "2027-01-02T16:00:00+09:00",
+    "broadcast": "TVer・SPORTS BULLで全試合無料生配信",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "liveReason": "3回戦。第1試合は12:05、第2試合は14:10開始。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "JFA 日程・結果",
+        "url": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/"
+      },
+      {
+        "title": "日本テレビ 全試合配信案内",
+        "url": "https://www.ntv.co.jp/soc/105/news/6ug8h9ndplpu6ytb.html"
+      }
+    ],
+    "internalNote": "終了時刻は試合進行により変動。"
+  },
+  {
+    "id": "highschool-rugby-2026-round3",
+    "title": "ラグビー 第106回全国高等学校ラグビーフットボール大会",
+    "startAt": "2027-01-01T10:30:00+09:00",
+    "endAt": "2027-01-01T17:00:00+09:00",
+    "broadcast": "J SPORTSで生中継、HANAZONO LIVEで全試合無料生配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "liveReason": "東大阪市花園ラグビー場で3回戦。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本ラグビーフットボール協会 日程",
+        "url": "https://www.rugby-japan.jp/schedule/highschool?y=2027"
+      },
+      {
+        "title": "J SPORTS 生中継",
+        "url": "https://www.jsports.co.jp/rugby/allhighschool/"
+      },
+      {
+        "title": "日本ラグビーフットボール協会 放送配信案内",
+        "url": "https://www.rugby-japan.jp/news/54349"
+      }
+    ],
+    "inPersonEvent": true,
+    "internalNote": "終了時刻は中継枠に基づく目安。",
+    "impactLevelOverride": "中"
+  },
+  {
+    "id": "kaijinja-hatsumode-2027",
+    "title": "初詣 海神社",
+    "startAt": "2026-12-31T00:00:00+09:00",
+    "endAt": "2027-01-03T23:59:00+09:00",
+    "category": "初詣・現地イベント",
+    "area": "神戸・垂水",
+    "liveReason": "元日0:00に初太鼓。大晦日から1月3日まで境内に露店が出店。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "海神社 令和9年 初詣のご案内",
+        "url": "https://kaijinjya.jp/news/2027-hatsumoude"
+      },
+      {
+        "title": "海神社 年末年始のお知らせ",
+        "url": "https://kaijinjya.jp/"
+      }
+    ],
+    "inPersonEvent": true,
+    "showEachDay": true,
+    "trafficReason": "1月5日まで境内駐車不可。神社は公共交通機関の利用を案内。",
+    "impactLevelOverride": "大",
+    "internalNote": "終了時刻は露店出店最終日の範囲を表す。 大晦日の露店開始時刻は未確認。",
+    "predictedWindows": [
+      {
+        "label": "初詣・露店期間",
+        "date": "2026-12-31",
+        "timeUnknown": true
+      }
+    ],
+    "timeUnknown": true
+  },
+  {
+    "id": "minatogawa-hatsumode-2027",
+    "title": "初詣 湊川神社",
+    "startAt": "2026-12-31T06:00:00+09:00",
+    "endAt": "2027-01-03T19:00:00+09:00",
+    "category": "初詣・現地イベント",
+    "area": "神戸",
+    "liveReason": "大晦日から元日21:00まで夜通し開門。2日は6:30〜20:00、3日は6:30〜19:00。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 1,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "湊川神社 初詣の開門時間",
+        "url": "https://www.minatogawajinja.or.jp/news/10610/"
+      },
+      {
+        "title": "よんチャンTV 神戸の初詣案内",
+        "url": "https://aiyon-kobe.com/features/kobe-station-new-year-2027/"
+      }
+    ],
+    "inPersonEvent": true,
+    "showEachDay": true,
+    "impactLevelOverride": "中",
+    "predictedWindows": [
+      {
+        "label": "参拝",
+        "date": "2026-12-31",
+        "start": "06:00",
+        "end": "24:00"
+      },
+      {
+        "label": "参拝",
+        "date": "2027-01-01",
+        "start": "00:00",
+        "end": "21:00"
+      },
+      {
+        "label": "参拝",
+        "date": "2027-01-02",
+        "start": "06:30",
+        "end": "20:00"
+      },
+      {
+        "label": "参拝",
+        "date": "2027-01-03",
+        "start": "06:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "namba-countdown-2027",
+    "title": "年越し なんばカウントダウン2026-2027",
+    "startAt": "2026-12-31T15:00:00+09:00",
+    "endAt": "2027-01-01T00:15:00+09:00",
+    "area": "大阪",
+    "category": "年越し・現地イベント",
+    "liveReason": "南海なんば駅前のなんば広場で無料開催。21:00から飲食の提供も予定。",
+    "nationalReach": 1,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": false,
+    "inPersonEvent": true,
+    "impactLevelOverride": "中",
+    "sources": [
+      {
+        "title": "カンテレ 開催案内",
+        "url": "https://miyoca.jp/go/5373"
+      },
+      {
+        "title": "クーポンパスポート大阪 開催案内",
+        "url": "https://osaka.couponpassport.jp/archives/recommended_reading/9754"
+      }
+    ]
+  },
+  {
+    "id": "quiz-millionaire-2027",
+    "title": "バラエティ クイズ＄ミリオネア",
+    "startAt": "2027-01-01T17:00:00+09:00",
+    "endAt": "2027-01-01T21:30:00+09:00",
+    "area": "全国",
+    "category": "正月特番",
+    "liveReason": "司会は二宮和也。新庄剛志、松岡茉優、杉咲花ら8人が挑戦。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "broadcast": "フジテレビ系で放送",
+    "sources": [
+      {
+        "title": "フジテレビ 番組公式",
+        "url": "https://www.fujitv.co.jp/quiz_millionaire/index.html"
+      },
+      {
+        "title": "フジテレビ 年末年始編成表",
+        "url": "https://www.fujitv.co.jp/tokuhen/26winter/pdf/lineup.pdf"
       }
     ]
   }
