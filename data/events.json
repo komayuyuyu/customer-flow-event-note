@@ -16615,7 +16615,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・東京",
     "inPersonEvent": true,
-    "liveReason": "年末最後のGⅠとして全国のダート実績馬が集まり、当日生中継・無料ライブ配信がある。",
+    "liveReason": "6番人気の3歳馬フィンガーが戸崎圭太騎手とのコンビで優勝。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -16635,6 +16635,10 @@
       {
         "title": "TCK公式YouTube 東京大賞典ライブ配信告知",
         "url": "https://www.youtube.com/channel/UCPSZn8iMXln9o89SpmeJ6wg"
+      },
+      {
+        "title": "地方競馬情報サイト 競走成績",
+        "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=20&k_raceDate=2026%2F12%2F29&k_raceNo=9"
       }
     ],
     "impactScore": 24,
@@ -16877,6 +16881,45 @@
     ]
   },
   {
+    "id": "kotouge-okitsune-year-end-2026",
+    "title": "バラエティ 小峠地蔵とお狐風磨 年末SP",
+    "startAt": "2026-12-30T01:00:00+09:00",
+    "endAt": "2026-12-30T02:00:00+09:00",
+    "broadcast": "テレ東ほか、TVerで見逃し配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "菊池風磨と小峠英二の年末特番。",
+    "nationalReach": 2,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "公式番組・配信案内",
+        "url": "https://www.tv-tokyo.co.jp/kotougejizoutabi/"
+      }
+    ],
+    "impactScore": 14,
+    "impactLevel": "中",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "01:00",
+        "end": "02:00"
+      },
+      {
+        "label": "深夜視聴の翌日",
+        "date": "2026-12-30",
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
     "id": "warausalesman-terrestrial-2026-2",
     "title": "ドラマ 笑ゥせぇるすまん 地上波初放送",
     "startAt": "2026-12-30T02:00+09:00",
@@ -17082,7 +17125,7 @@
     "title": "音楽 第68回 輝く！日本レコード大賞",
     "startAt": "2026-12-30T17:30:00+09:00",
     "endAt": "2026-12-30T22:00:00+09:00",
-    "broadcast": "TBS系列で17:30〜22:00生放送",
+    "broadcast": "TBS系列で17:30〜22:00生放送、TVerでリアルタイム配信",
     "category": "音楽特番",
     "area": "全国",
     "liveReason": "大賞と最優秀新人賞が生放送内で決定する年末恒例の音楽賞。",
@@ -17101,11 +17144,81 @@
       {
         "title": "TBS 第68回 輝く！日本レコード大賞 放送案内",
         "url": "https://topics.tbs.co.jp/article/detail/?id=23314"
+      },
+      {
+        "title": "TVer リアルタイム配信",
+        "url": "https://tver.jp/live/simul/leqfuou7cv"
       }
     ],
     "impactScore": 24,
     "impactLevel": "大",
     "confidence": "高",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "17:30",
+        "end": "22:00"
+      }
+    ]
+  },
+  {
+    "id": "ametalk-year-end-2026",
+    "title": "バラエティ アメトーーク！年末6時間SP",
+    "startAt": "2026-12-30T17:30:00+09:00",
+    "endAt": "2026-12-30T23:40:00+09:00",
+    "broadcast": "テレビ朝日系、TVerでリアルタイム配信",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "アメトーーク大賞2026のほか、運動神経悪い芸人など全4企画。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 3,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "公式番組・配信案内",
+        "url": "https://tver.jp/live/simul/lej22schr5"
+      }
+    ],
+    "impactScore": 22,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "17:30",
+        "end": "23:40"
+      }
+    ]
+  },
+  {
+    "id": "hachioji-rehome-year-end-2026",
+    "title": "バラエティ ヒロミの八王子リホーム 年末スペシャル",
+    "startAt": "2026-12-30T17:30:00+09:00",
+    "endAt": "2026-12-30T22:00:00+09:00",
+    "broadcast": "日本テレビ系",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "櫻井翔、亀梨和也、橋本環奈らが空き家の改修に参加。",
+    "nationalReach": 3,
+    "liveUrgency": 1,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "公式番組・配信案内",
+        "url": "https://www.ntv.co.jp/hachiojirehome/articles/6316m9bk0w5em9xunmia.html"
+      }
+    ],
+    "impactScore": 17,
+    "impactLevel": "中",
+    "confidence": "中",
     "predictedWindows": [
       {
         "label": "リアルタイム視聴",
@@ -17153,6 +17266,45 @@
     ]
   },
   {
+    "id": "milk-shiyouze-2026",
+    "title": "バラエティ M!LKしようぜ！",
+    "startAt": "2026-12-30T23:00:00+09:00",
+    "endAt": "2026-12-31T00:00:00+09:00",
+    "broadcast": "フジテレビ系",
+    "category": "大型特番",
+    "area": "全国",
+    "liveReason": "M!LKの冠特番。スペシャルライブと本格コントを披露。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 3,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "公式番組・配信案内",
+        "url": "https://www.fujitv.co.jp/b_hp/milkshiyouze/index.html"
+      }
+    ],
+    "impactScore": 18,
+    "impactLevel": "大",
+    "confidence": "中",
+    "predictedWindows": [
+      {
+        "label": "リアルタイム視聴",
+        "date": "2026-12-30",
+        "start": "23:00",
+        "end": "00:00"
+      },
+      {
+        "label": "深夜視聴の翌日",
+        "date": "2026-12-31",
+        "start": "10:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
     "id": "super-rizin-6",
     "title": "格闘技 株式会社トップ presents 超RIZIN.6 師走の尾張名古屋下剋上祭り",
     "startAt": "2026-12-31T13:00:00+09:00",
@@ -17160,7 +17312,7 @@
     "broadcast": "RIZIN LIVE・ABEMAなど有料PPV",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "大晦日の長時間興行。主要カードの中止と有料配信を考慮し、影響は中。",
+    "liveReason": "ルイス・グスタボ対朝倉未来は中止。シェイドゥラエフ対秋元強真のフェザー級タイトルマッチは開催予定。",
     "nationalReach": 2,
     "liveUrgency": 2,
     "accessibility": 1,
@@ -17179,6 +17331,10 @@
       {
         "title": "ABEMA カード変更・返金案内",
         "url": "https://abema.tv/channels/rizin/slots/9xmg2wsvkjhXyR"
+      },
+      {
+        "title": "RIZIN 最新対戦カード",
+        "url": "https://jp.rizinff.com/_ct/17874052?tn=16782696"
       }
     ],
     "impactLevelOverride": "中",
