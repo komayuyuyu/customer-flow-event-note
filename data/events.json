@@ -17713,7 +17713,7 @@
     "title": "テレビ 芸能人格付けチェック！2027お正月スペシャル",
     "startAt": "2027-01-01T17:00:00+09:00",
     "endAt": "2027-01-01T21:00:00+09:00",
-    "broadcast": "ABCテレビ・テレビ朝日系",
+    "broadcast": "ABCテレビ・テレビ朝日系、TVerでリアルタイム配信",
     "category": "テレビ特番",
     "area": "全国",
     "liveReason": "元日恒例の全国特番で、開始前に帰宅を早める可能性。",
@@ -17727,6 +17727,10 @@
       {
         "title": "ABCテレビ",
         "url": "https://asahi.co.jp/kakuzuke/index.html"
+      },
+      {
+        "title": "TVer リアルタイム配信",
+        "url": "https://tver.jp/live/simul/le7o6atbj7"
       },
       {
         "title": "オリコンニュース",
