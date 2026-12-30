@@ -10867,7 +10867,7 @@
     "broadcast": "NHK総合・NHK ONE、J SPORTS生中継・配信",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "準決勝2試合。全国中継で昼から夕方にかけて視聴が続く可能性。",
+    "liveReason": "準決勝。12:22に早稲田大学対帝京大学、14:42に明治大学対京都産業大学。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -10886,6 +10886,10 @@
       {
         "title": "早稲田大学 中継案内",
         "url": "https://www.waseda.jp/inst/athletic/news/2026/12/21/64307/"
+      },
+      {
+        "title": "日本ラグビーフットボール協会 準決勝対戦カード",
+        "url": "https://www.rugby-japan.jp/schedule/university?y=2027"
       }
     ],
     "internalNote": "終了時刻は目安。"
@@ -11727,7 +11731,7 @@
     "title": "ドラマ 孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ国へ",
     "startAt": "2026-12-31T22:00+09:00",
     "endAt": "2026-12-31T23:30+09:00",
-    "broadcast": "テレ東系",
+    "broadcast": "テレ東系、TVerでリアルタイム配信。放送後にLemino・U-NEXTで配信",
     "category": "ドラマ特番",
     "area": "全国",
     "liveReason": "松重豊演じる井之頭五郎が佐賀からタイへ向かう、大晦日特番の10作目。",
