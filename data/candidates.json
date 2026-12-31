@@ -9611,7 +9611,7 @@
     "broadcast": "NHK総合・BSP4K・BS8K・ラジオ第1、NHK ONEで同時・見逃し配信",
     "category": "音楽特番",
     "area": "全国",
-    "liveReason": "紅組のトリはMISIA。Mrs. GREEN APPLEが白組のトリと大トリを務める。",
+    "liveReason": "紅組のトリはMISIA。Mrs. GREEN APPLEが白組のトリと大トリを務める。白組が3年連続で優勝した。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9635,6 +9635,10 @@
       {
         "title": "MANTANWEB 曲順発表",
         "url": "https://mantan-web.jp/article/20261225dog00m200012000a.html"
+      },
+      {
+        "title": "ORICON NEWS 白組優勝の報道",
+        "url": "https://news.livedoor.com/topics/detail/33196575/"
       }
     ]
   },
@@ -9643,11 +9647,11 @@
     "title": "陸上 第71回全日本実業団対抗駅伝競走大会 ニューイヤー駅伝2027",
     "startAt": "2027-01-01T08:30:00+09:00",
     "endAt": "2027-01-01T14:30:00+09:00",
-    "broadcast": "TBS系列で8:30〜生中継（一部地域は7:30〜）",
+    "broadcast": "TBS系8:30〜14:30生中継（関東は7:30〜事前番組）、TVer無料配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・群馬",
     "inPersonEvent": true,
-    "liveReason": "全37チームが実業団駅伝日本一を争う元日の全国生中継。今大会からシード制が始まる。",
+    "liveReason": "競技は9:15スタート。全国37チームが元日の実業団駅伝日本一を争う。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9656,8 +9660,18 @@
     "impactLevelOverride": "大",
     "officialConfirmed": true,
     "sources": [
-      {"title": "TBS ニューイヤー駅伝2027", "url": "https://www.tbs.co.jp/newyearekiden/"},
-      {"title": "TBS陸上ちゃんねる公式YouTube 大会告知", "url": "https://www.youtube.com/watch?v=mTfbixHgG5w"}
+      {
+        "title": "TBS ニューイヤー駅伝2027",
+        "url": "https://www.tbs.co.jp/newyearekiden/"
+      },
+      {
+        "title": "TBS陸上ちゃんねる公式YouTube 大会告知",
+        "url": "https://www.youtube.com/watch?v=mTfbixHgG5w"
+      },
+      {
+        "title": "群馬県公式 開催・放送配信案内",
+        "url": "https://www.pref.gunma.jp/site/houdou/787822.html"
+      }
     ]
   },
   {
@@ -10630,7 +10644,7 @@
     "broadcast": "TBS系",
     "category": "音楽特番",
     "area": "全国",
-    "liveReason": "75組出演の年越しライブ。深夜の視聴で元日午前〜昼の外出が遅れる可能性。",
+    "liveReason": "75組出演の年越しライブ。深夜の視聴で元日午前〜昼の外出が遅れる可能性。元日早朝も番組ハッシュタグが国内Xトレンド入り。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -10649,6 +10663,10 @@
       {
         "title": "CDTV公式YouTube告知",
         "url": "https://www.youtube.com/watch?v=_SBzyL8hbfs"
+      },
+      {
+        "title": "元日5時の国内Xトレンド集計",
+        "url": "https://twittrend.jp/time/23424856/"
       }
     ],
     "internalNote": "自宅で視聴する場合の帰宅準備目安21:45〜23:45。ショップ閉店後。"
@@ -10661,7 +10679,7 @@
     "broadcast": "RIZIN LIVE・ABEMAなど有料PPV",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "ルイス・グスタボ対朝倉未来は中止。シェイドゥラエフ対秋元強真のフェザー級タイトルマッチは開催予定。",
+    "liveReason": "ルイス・グスタボ対朝倉未来は中止。フェザー級タイトルマッチは開催され、シェイドゥラエフが秋元強真に勝利して王座を防衛した。",
     "nationalReach": 2,
     "liveUrgency": 2,
     "accessibility": 1,
@@ -10684,6 +10702,10 @@
       {
         "title": "RIZIN 最新対戦カード",
         "url": "https://jp.rizinff.com/_ct/17874052?tn=16782696"
+      },
+      {
+        "title": "Mニュース 大会結果",
+        "url": "https://www.mnews.jp/events/super-rizin-6"
       }
     ],
     "impactLevelOverride": "中",
@@ -11878,11 +11900,11 @@
     "broadcast": "Netflixで世界独占配信（アーカイブあり）",
     "category": "音楽特番",
     "area": "全国",
-    "liveReason": "20:00から特別番組、21:30から現地生配信。コンサート本編は22:15開始予定。",
+    "liveReason": "20:00から特別番組、21:30から現地生配信。コンサート本編は22:15開始予定。元日1時の国内Xトレンドで番組ハッシュタグが1位。",
     "nationalReach": 2,
     "liveUrgency": 3,
     "accessibility": 1,
-    "buzz": 2,
+    "buzz": 3,
     "significance": 3,
     "officialConfirmed": true,
     "sources": [
@@ -11893,6 +11915,10 @@
       {
         "title": "Netflix公式 予告",
         "url": "https://www.youtube.com/watch?v=stwbZ_r4ZpA"
+      },
+      {
+        "title": "元日1時の国内Xトレンド集計",
+        "url": "https://silklinedata.com/ja/twitter-trends/japan/2027-01-01"
       }
     ]
   },
@@ -12153,5 +12179,112 @@
         "url": "https://www.fujitv.co.jp/tokuhen/26winter/pdf/lineup.pdf"
       }
     ]
+  },
+  {
+    "id": "dream-touzai-2027",
+    "title": "バラエティ 笑いの王者が大集結！ドリーム東西ネタ合戦2027",
+    "startAt": "2027-01-01T21:15:00+09:00",
+    "endAt": "2027-01-02T00:00:00+09:00",
+    "broadcast": "TBS系、TVerリアルタイム配信",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "元日恒例のお笑い特番で、M-1・キングオブコント歴代王者を含む24組が東西に分かれて出演。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS番組公式",
+        "url": "https://www.tbs.co.jp/onair/touzainetagassen/"
+      },
+      {
+        "title": "TVer配信予定",
+        "url": "https://tver.jp/series/srxz0kpx8w"
+      }
+    ]
+  },
+  {
+    "id": "soresnow-friend-park-2027",
+    "title": "バラエティ それSnow Manにやらせて下さい 新春フレンドパーク4時間SP",
+    "startAt": "2027-01-02T17:00:00+09:00",
+    "endAt": "2027-01-02T21:00:00+09:00",
+    "broadcast": "TBS系",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "Snow Manと俳優・芸人のチームが対決する新春特番。ショップの営業中に放送が始まる。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS公式 放送・出演者情報",
+        "url": "https://topics.tbs.co.jp/article/detail/?id=23353"
+      }
+    ]
+  },
+  {
+    "id": "babanuki-2027",
+    "title": "バラエティ BABA抜き最弱王決定戦2027新春SP",
+    "startAt": "2027-01-03T19:00:00+09:00",
+    "endAt": "2027-01-03T21:30:00+09:00",
+    "broadcast": "フジテレビ系",
+    "category": "テレビ特番",
+    "area": "全国",
+    "liveReason": "新春恒例の対決企画。前回最弱王の高橋克実に代わり、安藤優子が参戦する。",
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "フジテレビ番組公式",
+        "url": "https://www.fujitv.co.jp/babanuki/index.html"
+      },
+      {
+        "title": "フジテレビ公式 出演者発表",
+        "url": "https://www.fujitv.co.jp/fujitv/news/20261267.html"
+      }
+    ]
+  },
+  {
+    "id": "highschool-rugby-2026-quarterfinals",
+    "title": "ラグビー 第106回全国高等学校ラグビーフットボール大会",
+    "startAt": "2027-01-03T10:30:00+09:00",
+    "endAt": "2027-01-03T16:00:00+09:00",
+    "broadcast": "J SPORTSで生中継、HANAZONO LIVEで全試合無料生配信",
+    "category": "スポーツ中継・現地イベント",
+    "area": "全国・大阪",
+    "liveReason": "花園で準々決勝4試合。キックオフは10:30、11:55、13:20、14:45。",
+    "nationalReach": 2,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2,
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本ラグビーフットボール協会 日程",
+        "url": "https://www.rugby-japan.jp/schedule/highschool/?y=2027"
+      },
+      {
+        "title": "毎日放送 HANAZONO LIVE",
+        "url": "https://www.mbs.jp/rugby/"
+      },
+      {
+        "title": "年末年始のスポーツ中継・配信案内",
+        "url": "https://www.phileweb.com/sp/review/column/202612/30/3306.html"
+      }
+    ],
+    "inPersonEvent": true,
+    "internalNote": "終了時刻は最終試合の目安。",
+    "impactLevelOverride": "中"
   }
 ]
