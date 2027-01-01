@@ -9683,7 +9683,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・東京",
     "inPersonEvent": true,
-    "liveReason": "決勝。鹿島アントラーズ対ガンバ大阪。元日にサッカー日本一を決める試合を全国生放送・同時配信する。",
+    "liveReason": "決勝は鹿島アントラーズが優勝。早川友基が大会MVP。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -9704,6 +9704,10 @@
       {
         "title": "日刊スポーツ 準決勝結果",
         "url": "https://www.nikkansports.com/soccer/news/202612240002253.html"
+      },
+      {
+        "title": "JFA 決勝結果・MVP",
+        "url": "https://www.jfa.jp/women/news/00037234/"
       }
     ]
   },
@@ -10796,6 +10800,14 @@
       {
         "title": "日本テレビ 放送時刻",
         "url": "https://www.ntv.co.jp/jimaku/"
+      },
+      {
+        "title": "元日の公開Xトレンド集計",
+        "url": "https://jp.trend-calendar.com/trend/2027-01-01.html"
+      },
+      {
+        "title": "日本テレビ 放送スケジュール",
+        "url": "https://www.ntv.co.jp/jimaku/?161215="
       }
     ],
     "internalNote": "帰宅準備の目安は15:00〜17:00。"
@@ -10823,6 +10835,14 @@
       {
         "title": "日本テレビ 放送時刻",
         "url": "https://www.ntv.co.jp/jimaku/"
+      },
+      {
+        "title": "元日の公開Xトレンド集計",
+        "url": "https://jp.trend-calendar.com/trend/2027-01-01.html"
+      },
+      {
+        "title": "日本テレビ 放送スケジュール",
+        "url": "https://www.ntv.co.jp/jimaku/?161215="
       }
     ],
     "internalNote": "帰宅準備の目安は15:00〜17:00。"
@@ -10886,10 +10906,10 @@
     "title": "ラグビー 第63回全国大学ラグビーフットボール選手権大会",
     "startAt": "2027-01-02T12:22:00+09:00",
     "endAt": "2027-01-02T16:30:00+09:00",
-    "broadcast": "NHK総合・NHK ONE、J SPORTS生中継・配信",
+    "broadcast": "NHK総合・NHK ONEは12:15から、J SPORTS 1・オンデマンドは12:00と14:25から生中継・配信",
     "category": "スポーツ中継",
     "area": "全国",
-    "liveReason": "準決勝。12:22に早稲田大学対帝京大学、14:42に明治大学対京都産業大学。",
+    "liveReason": "準決勝。12:22 早稲田大学対帝京大学、14:42 明治大学対京都産業大学。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -10912,6 +10932,10 @@
       {
         "title": "日本ラグビーフットボール協会 準決勝対戦カード",
         "url": "https://www.rugby-japan.jp/schedule/university?y=2027"
+      },
+      {
+        "title": "日本ラグビーフットボール協会 当日情報",
+        "url": "https://www.rugby-japan.jp/news/54403"
       }
     ],
     "internalNote": "終了時刻は目安。"
@@ -11980,7 +12004,7 @@
     "title": "サッカー 第105回全国高校サッカー選手権大会",
     "startAt": "2027-01-02T12:05:00+09:00",
     "endAt": "2027-01-02T16:00:00+09:00",
-    "broadcast": "TVer・SPORTS BULLで全試合無料生配信",
+    "broadcast": "日テレ系で一部試合を中継（地域別）、TVer・SPORTS BULLで全試合無料生配信",
     "category": "スポーツ中継",
     "area": "全国",
     "liveReason": "3回戦。第1試合は12:05、第2試合は14:10開始。",
@@ -12262,7 +12286,7 @@
     "broadcast": "J SPORTSで生中継、HANAZONO LIVEで全試合無料生配信",
     "category": "スポーツ中継・現地イベント",
     "area": "全国・大阪",
-    "liveReason": "花園で準々決勝4試合。キックオフは10:30、11:55、13:20、14:45。",
+    "liveReason": "準々決勝。10:30 大分東明対大阪桐蔭、11:55 佐賀工対天理、13:20 茗溪学園対桐蔭学園、14:45 東福岡対東海大大阪仰星。",
     "nationalReach": 2,
     "liveUrgency": 2,
     "accessibility": 3,
@@ -12281,10 +12305,92 @@
       {
         "title": "年末年始のスポーツ中継・配信案内",
         "url": "https://www.phileweb.com/sp/review/column/202612/30/3306.html"
+      },
+      {
+        "title": "ラグビーリパブリック 準々決勝組み合わせ",
+        "url": "https://rugby-rp.com/2027/01/01/domestic/150079"
       }
     ],
     "inPersonEvent": true,
     "internalNote": "終了時刻は最終試合の目安。",
     "impactLevelOverride": "中"
+  },
+  {
+    "id": "93b6e5d3d50ab56a",
+    "title": "サッカー 第105回全国高校サッカー選手権大会",
+    "startAt": "2027-01-04T12:05:00+09:00",
+    "endAt": "2027-01-04T16:00:00+09:00",
+    "category": "スポーツ中継",
+    "area": "全国",
+    "broadcast": "TVer・SPORTS BULLで全試合無料生配信",
+    "liveReason": "準々決勝4試合。12:05と14:10にキックオフ。",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "日本テレビ 無料ライブ配信",
+        "url": "https://www.ntv.co.jp/soc/105/news/6ug8h9ndplpu6ytb.html"
+      },
+      {
+        "title": "JFA 日程・結果",
+        "url": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/"
+      }
+    ],
+    "nationalReach": 2,
+    "liveUrgency": 3,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2
+  },
+  {
+    "id": "33b94c3914295dd9",
+    "title": "バラエティ 新春ドリームバトル2027 木梨憲武のスポーツKING！",
+    "startAt": "2027-01-02T17:00:00+09:00",
+    "endAt": "2027-01-02T23:00:00+09:00",
+    "category": "特番",
+    "area": "全国",
+    "broadcast": "テレビ朝日系",
+    "liveReason": "サッカー日本代表や八村塁、錦織圭らが出演する新春特番。",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "テレビ朝日 番組公式",
+        "url": "https://www.tv-asahi.co.jp/kinashi_sports_king/"
+      },
+      {
+        "title": "番組表.Gガイド",
+        "url": "https://bangumi.org/tv_events/AmgAQoYisAM"
+      }
+    ],
+    "nationalReach": 3,
+    "liveUrgency": 2,
+    "accessibility": 3,
+    "buzz": 2,
+    "significance": 2
+  },
+  {
+    "id": "f43d17e1b881fdf6",
+    "title": "ドラマ 九条の大罪 地上波初放送・映画公開記念3夜連続イッキ見SP",
+    "startAt": "2027-01-02T01:10:00+09:00",
+    "endAt": "2027-01-02T04:30:00+09:00",
+    "category": "特番",
+    "area": "全国",
+    "broadcast": "TBSの放送時刻。系列局は地域により放送日時が異なる",
+    "liveReason": "Netflixで話題になったドラマの地上波初放送。第1〜4話。",
+    "officialConfirmed": true,
+    "sources": [
+      {
+        "title": "TBS 第一夜",
+        "url": "https://www.tbs.co.jp/tv/20270101_CC9E.html"
+      },
+      {
+        "title": "TBS 番組発表",
+        "url": "https://topics.tbs.co.jp/article/detail/?id=23331"
+      }
+    ],
+    "nationalReach": 2,
+    "liveUrgency": 1,
+    "accessibility": 2,
+    "buzz": 2,
+    "significance": 2
   }
 ]
