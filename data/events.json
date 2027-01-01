@@ -17931,7 +17931,7 @@
     "category": "スポーツ中継・現地イベント",
     "area": "全国・群馬",
     "inPersonEvent": true,
-    "liveReason": "競技は9:15スタート。全国37チームが元日の実業団駅伝日本一を争う。",
+    "liveReason": "GMOインターネットグループが2連覇。強風により屋外表彰式とゴール地点のTBSリポート・インタビューを中止。",
     "nationalReach": 3,
     "liveUrgency": 3,
     "accessibility": 3,
@@ -17951,6 +17951,18 @@
       {
         "title": "群馬県公式 開催・放送配信案内",
         "url": "https://www.pref.gunma.jp/site/houdou/787822.html"
+      },
+      {
+        "title": "群馬県 強風被害報告",
+        "url": "https://www.pref.gunma.jp/site/houdou/788921.html"
+      },
+      {
+        "title": "報知新聞社 優勝結果と表彰式中止",
+        "url": "https://news.livedoor.com/article/detail/33201082/"
+      },
+      {
+        "title": "デイリースポーツ TBS現地リポート中止",
+        "url": "https://news.livedoor.com/article/detail/33200322/"
       }
     ],
     "impactScore": 24,
